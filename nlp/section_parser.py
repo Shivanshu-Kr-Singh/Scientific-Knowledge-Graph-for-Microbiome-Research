@@ -300,40 +300,38 @@ class SectionParser:
             STRUCTURED_ABSTRACT_LABELS.keys(),
             key=len, reverse=True
         )
-        label_pattern = r"(" + "|".join(re.escape(k) for k in sorted_labels) + r")[:\s]+"
+        # A label must start a word and end with a colon ("METHODS: ..."). Without
+        # the colon requirement, ordinary words such as "patients" or "design" in
+        # running text were treated as section headers.
+        label_pattern = (
+            r"(?:(?<=\s)|^)(" + "|".join(re.escape(k) for k in sorted_labels) + r")\s*:\s*"
+        )
         flags = re.IGNORECASE
 
         sections = []
-        parts = re.split(f"({label_pattern})", abstract, flags=flags)
+        # label_pattern has exactly one capture group (the label), so re.split
+        # returns [text_before, label1, text1, label2, text2, ...].
+        # Previously the pattern was wrapped in a second group, which produced
+        # extra items and misaligned labels with their text.
+        parts = re.split(label_pattern, abstract, flags=flags)
 
-        i = 0
-        while i < len(parts):
-            part = parts[i].strip()
-            if not part:
-                i += 1
-                continue
+        # Text before the first label (e.g. an unlabeled opening sentence)
+        lead = parts[0].strip()
+        if len(lead) > 20:
+            sections.append(ParsedSection(section_type="abstract", content=lead))
 
-            label_match = re.match(label_pattern, part, flags=flags)
-            if label_match and i + 1 < len(parts):
-                label_text   = parts[i].strip().rstrip(":")
-                content      = parts[i + 1].strip() if i + 1 < len(parts) else ""
-                section_type = STRUCTURED_ABSTRACT_LABELS.get(
-                    label_text.lower(), "other"
-                )
-                if content:
-                    sections.append(ParsedSection(
-                        section_type=section_type,
-                        header=label_text,
-                        content=content,
-                    ))
-                i += 2
-            else:
-                if len(part) > 20:
-                    sections.append(ParsedSection(
-                        section_type="abstract",
-                        content=part,
-                    ))
-                i += 1
+        for i in range(1, len(parts) - 1, 2):
+            label_text   = parts[i].strip().rstrip(":")
+            content      = parts[i + 1].strip()
+            section_type = STRUCTURED_ABSTRACT_LABELS.get(
+                label_text.lower(), "other"
+            )
+            if content:
+                sections.append(ParsedSection(
+                    section_type=section_type,
+                    header=label_text,
+                    content=content,
+                ))
 
         return sections if sections else [ParsedSection(
             section_type="abstract", content=abstract.strip()

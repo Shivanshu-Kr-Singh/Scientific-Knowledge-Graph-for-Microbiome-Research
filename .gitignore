@@ -61,3 +61,6 @@ htmlcov/
 Thumbs.db
 desktop.ini
 
+
+# ── Streamlit secrets — NEVER commit ──────────────────────────────
+.streamlit/secrets.toml

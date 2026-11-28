@@ -1,0 +1,183 @@
+{
+  "_note": "SYNTHETIC papers written for the demo. They are not real publications and the findings are illustrative only. DOIs use the reserved 10.0000 prefix.",
+  "papers": [
+    {
+      "doi": "10.0000/demo.001",
+      "pmid": "90000001",
+      "source": "pubmed",
+      "title": "Gut microbiota composition in adults with type 2 diabetes: a 16S rRNA sequencing study",
+      "abstract": "Altered gut microbiota have been linked to type 2 diabetes. We performed 16S rRNA sequencing on stool samples from 120 adults with type 2 diabetes and 120 healthy controls on an Illumina MiSeq platform. Faecalibacterium prausnitzii was significantly decreased in patients with type 2 diabetes compared with healthy controls (p < 0.01). Akkermansia muciniphila was significantly increased in type 2 diabetes (p = 0.03). Butyrate-producing bacteria are depleted in type 2 diabetes. Data availability: raw sequencing reads are available in NCBI SRA under accession PRJNA900001.",
+      "journal": "Journal of Demo Microbiome Research",
+      "publication_year": 2024,
+      "publication_date": "2024-03-15",
+      "article_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Humans",
+        "Adult",
+        "Gastrointestinal Microbiome",
+        "Diabetes Mellitus, Type 2"
+      ],
+      "keywords": [
+        "gut microbiome",
+        "type 2 diabetes",
+        "16S rRNA"
+      ]
+    },
+    {
+      "doi": "10.0000/demo.002",
+      "pmid": "90000002",
+      "source": "pubmed",
+      "title": "Shotgun metagenomics reveals gut microbiome shifts in type 2 diabetes: a cohort study",
+      "abstract": "The taxonomic changes of the gut microbiome in type 2 diabetes remain unclear. We applied shotgun metagenomics to fecal samples from 85 patients with type 2 diabetes and 90 healthy controls using an Illumina NovaSeq platform. Faecalibacterium prausnitzii was significantly decreased in type 2 diabetes (p < 0.001). Akkermansia muciniphila was significantly decreased in type 2 diabetes versus healthy controls (p = 0.02). Loss of anti-inflammatory taxa characterises type 2 diabetes. Data availability: data have been deposited in the European Nucleotide Archive (ENA) under accession PRJEB80002.",
+      "journal": "Demo Journal of Metagenomics",
+      "publication_year": 2025,
+      "publication_date": "2025-01-20",
+      "article_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Humans",
+        "Aged",
+        "Metagenomics",
+        "Gastrointestinal Microbiome",
+        "Diabetes Mellitus, Type 2"
+      ],
+      "keywords": [
+        "metagenomics",
+        "type 2 diabetes"
+      ]
+    },
+    {
+      "doi": "10.0000/demo.003",
+      "pmid": "90000003",
+      "source": "pubmed",
+      "title": "Randomized controlled trial of Lactobacillus probiotics in patients with type 2 diabetes",
+      "abstract": "Probiotics may modulate the gut microbiota in metabolic disease. In this randomized controlled trial, 150 patients with type 2 diabetes received a Lactobacillus probiotic or placebo for 12 weeks, and stool microbiota were profiled by 16S rRNA sequencing. Lactobacillus acidophilus was significantly increased after probiotic supplementation (p < 0.01). Faecalibacterium prausnitzii was significantly increased in the probiotic group (p = 0.04). Probiotic supplementation increased beneficial taxa in type 2 diabetes. Data availability: sequencing data are available in NCBI SRA under accession PRJNA900003.",
+      "journal": "Demo Clinical Nutrition",
+      "publication_year": 2025,
+      "publication_date": "2025-06-02",
+      "article_types": [
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Humans",
+        "Adult",
+        "Probiotics",
+        "Gastrointestinal Microbiome",
+        "Diabetes Mellitus, Type 2"
+      ],
+      "keywords": [
+        "probiotics",
+        "RCT",
+        "type 2 diabetes"
+      ]
+    },
+    {
+      "doi": "10.0000/demo.004",
+      "pmid": "90000004",
+      "source": "pubmed",
+      "title": "Mucosal microbiota in Crohn's disease: 16S rRNA profiling of ileal biopsies",
+      "abstract": "BACKGROUND: Dysbiosis is a hallmark of Crohn's disease. METHODS: We profiled mucosal biopsies from 60 patients with Crohn's disease and 40 healthy controls by 16S rRNA sequencing. RESULTS: Escherichia coli was significantly increased in Crohn's disease compared with healthy controls (p < 0.01). Faecalibacterium prausnitzii was significantly decreased in Crohn's disease (p < 0.001). CONCLUSIONS: Crohn's disease is characterised by expansion of Escherichia coli and loss of Faecalibacterium prausnitzii.",
+      "journal": "Demo Gastroenterology Reports",
+      "publication_year": 2024,
+      "publication_date": "2024-09-10",
+      "article_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Humans",
+        "Adult",
+        "Gastrointestinal Microbiome",
+        "Crohn Disease",
+        "Dysbiosis"
+      ],
+      "keywords": [
+        "Crohn's disease",
+        "dysbiosis"
+      ]
+    },
+    {
+      "doi": "10.0000/demo.005",
+      "pmid": "90000005",
+      "source": "pubmed",
+      "title": "Fecal microbiota in pediatric Crohn's disease: a multi-center shotgun metagenomics study",
+      "abstract": "BACKGROUND: Pediatric Crohn's disease has distinct microbial features. METHODS: Shotgun metagenomics was applied to stool from 70 children with Crohn's disease and 55 healthy controls. RESULTS: Escherichia coli was significantly decreased in Crohn's disease in this cohort (p = 0.04). Faecalibacterium prausnitzii was significantly decreased in Crohn's disease (p < 0.01). CONCLUSIONS: Results for Escherichia coli differ from adult cohorts. DATA AVAILABILITY: Data are available upon reasonable request from the corresponding author.",
+      "journal": "Demo Pediatric Gastroenterology",
+      "publication_year": 2025,
+      "publication_date": "2025-04-18",
+      "article_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Humans",
+        "Child",
+        "Metagenomics",
+        "Gastrointestinal Microbiome",
+        "Crohn Disease"
+      ],
+      "keywords": [
+        "pediatric",
+        "Crohn's disease",
+        "metagenomics"
+      ]
+    },
+    {
+      "doi": "10.0000/demo.001",
+      "pmid": "90000001",
+      "source": "europepmc",
+      "title": "Gut microbiota composition in adults with type 2 diabetes: a 16S rRNA sequencing study",
+      "abstract": "BACKGROUND: Altered gut microbiota have been linked to type 2 diabetes. (Duplicate record of demo.001 returned by a second source.)",
+      "journal": "Journal of Demo Microbiome Research",
+      "publication_year": 2024,
+      "article_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [],
+      "keywords": []
+    },
+    {
+      "doi": "10.0000/demo.007",
+      "pmid": "90000007",
+      "source": "pubmed",
+      "title": "High-fat diet alters the gut microbiota of C57BL/6 mice",
+      "abstract": "BACKGROUND: Diet shapes the murine gut microbiota. METHODS: Mice were fed a high-fat diet for 8 weeks and cecal microbiota were profiled by 16S rRNA sequencing. RESULTS: Akkermansia muciniphila was significantly decreased in high-fat diet mice (p < 0.01).",
+      "journal": "Demo Animal Models",
+      "publication_year": 2024,
+      "publication_date": "2024-05-05",
+      "article_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [
+        "Animals",
+        "Mice",
+        "Gastrointestinal Microbiome",
+        "Diet, High-Fat"
+      ],
+      "keywords": [
+        "mouse model",
+        "high-fat diet"
+      ]
+    },
+    {
+      "doi": "10.0000/demo.008",
+      "pmid": "90000008",
+      "source": "pubmed",
+      "title": "Perovskite solar cell efficiency under thermal cycling",
+      "abstract": "We report the efficiency of perovskite solar cells under repeated thermal cycling and propose an encapsulation layer that reduces degradation.",
+      "journal": "Demo Materials Letters",
+      "publication_year": 2025,
+      "publication_date": "2025-02-11",
+      "article_types": [
+        "Journal Article"
+      ],
+      "mesh_terms": [],
+      "keywords": [
+        "solar cells",
+        "perovskite"
+      ]
+    }
+  ]
+}

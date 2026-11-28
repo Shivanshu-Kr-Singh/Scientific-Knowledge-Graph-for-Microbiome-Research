@@ -1,0 +1,14 @@
+streamlit>=1.50
+neo4j>=5.20,<6
+pydantic>=2.7,<3
+pandas>=2.0
+# Imported by the real Layer 1/2/3 modules used in the pipeline walkthrough
+loguru>=0.7
+pyyaml>=6.0
+filelock>=3.12
+python-dotenv>=1.0
+requests>=2.31
+certifi
+tqdm>=4.66
+numpy>=1.24
+scikit-learn>=1.4

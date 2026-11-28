@@ -2,6 +2,30 @@
 
 A scientific knowledge graph system that transforms microbiome research literature into a queryable graph database enabling evidence-based discovery. The system extracts semantic relationships with complete provenance tracking, aggregates evidence across studies, and answers specific research questions about disease-microbiome associations, intervention effectiveness, and data availability.
 
+<!-- TODO: replace with a real screenshot or GIF -->
+![Demo screenshot or GIF](docs/demo.gif)
+
+**Live demo:** [https://your-app-name.streamlit.app](https://your-app-name.streamlit.app) <!-- TODO: replace with the URL Streamlit Cloud gives you -->
+
+The demo is a Streamlit app in [`demo/`](demo/streamlit_app.py) with two modes:
+
+- **Pipeline walkthrough** (no database needed): runs the real Layer 1, Layer 2 and Layer 3 code on a set of synthetic papers, or a paper you paste in. It shows each layer's output, the resulting knowledge graph with provenance, reified claims, conflicts, and queries over the graph.
+- **Live Neo4j queries**: runs the five research queries against a Neo4j database you connect.
+
+See [Deploy the demo](#deploy-the-demo).
+
+## Features
+
+- Collects papers from PubMed, Europe PMC, Semantic Scholar, and bioRxiv with hybrid relevance filtering
+- NLP enrichment: article classification, entity recognition, and section parsing
+- Semantic edges with full provenance (source sentence, method, confidence)
+- Evidence aggregation across papers, normalized to NCBI Taxonomy and MeSH
+- Five research queries exposed through a rate-limited REST API
+
+## Tech Stack
+
+Python, Neo4j, FastAPI, Transformers (BioBERT), Pydantic, Biopython, Docker.
+
 ---
 
 ## What this project does
@@ -478,6 +502,41 @@ curl -X POST http://localhost:8000/query/conflicting-evidence \
 
 ---
 
+## Deploy the demo
+
+**Pipeline walkthrough** works without any database or API keys:
+
+```bash
+pip install -r demo/requirements.txt
+streamlit run demo/streamlit_app.py
+```
+
+The first load takes a while because the Layer 1 and Layer 2 components initialize. What runs:
+
+| Layer | Real code used | Left out of the demo |
+|-------|----------------|----------------------|
+| 1 Collection | DOI/PMID dedup, `MetadataFilter` (MeSH), `RelevanceFilter` Stage 2 (rules) | Network collectors, ML, embedding and LLM filter stages |
+| 2 NLP | `ArticleClassifier`, `SectionParser`, rule-based `NERExtractor`, `DataAvailabilityExtractor`, study design and evidence extractors | Full-text fetching, BioBERT, LLM NER, ontology grounding |
+| 3 Graph | `SemanticRelationshipExtractor`, `ProvenanceMetadata`, `RelationshipReifier` (claims and conflicts) | Neo4j loader (an in-memory graph is used instead) |
+
+The sample papers in `demo/sample_papers.json` are synthetic. They are not real publications.
+
+**Live Neo4j queries** mode needs a Neo4j database that contains your graph. Neo4j AuraDB Free works.
+
+1. **Create the database.** Create a free instance at [Neo4j Aura](https://neo4j.com/cloud/aura-free/). Save the connection URI (`neo4j+s://<id>.databases.neo4j.io`) and the generated password.
+2. **Load the graph into Aura.** Set the `NEO4J_ENHANCED_*` variables in `.env` to the Aura URI and credentials, then run `python -m graph.enhanced_kg_pipeline`. Aura Free has only the default `neo4j` database, so set `NEO4J_ENHANCED_DATABASE=neo4j`.
+3. **Try it locally.**
+   ```bash
+   mkdir -p .streamlit && cp demo/secrets.toml.example .streamlit/secrets.toml   # then edit the values
+   streamlit run demo/streamlit_app.py
+   ```
+
+**Deploy to Streamlit Community Cloud.** Push to GitHub. On [share.streamlit.io](https://share.streamlit.io) create a new app from this repo with main file `demo/streamlit_app.py`. Under Advanced settings, choose Python 3.11. The pipeline walkthrough works with no secrets. To enable the Neo4j mode, paste the contents of `demo/secrets.toml.example` (with real values) into Secrets. Then copy the app URL into the **Live demo** line at the top of this README.
+
+Aura Free pauses after a few days of inactivity, so resume it from the Aura console if the Neo4j mode shows a connection error.
+
+---
+
 ## Configuration
 
 All settings are in `config.py`:
@@ -685,6 +744,13 @@ Cache hit rate: ~75% for common queries (24-hour TTL)
 | `biopython` | PubMed E-utilities |
 | `requests` + `tenacity` | HTTP with retry |
 | `loguru` | Structured logging |
+
+---
+
+## What I'd Add Next
+
+- A web UI for exploring the graph and running the five queries without writing code
+- Full-text coverage for more papers, plus automatic periodic re-collection to keep the graph current
 
 ---
 

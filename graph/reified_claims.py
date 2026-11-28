@@ -16,7 +16,7 @@ Requirements Addressed:
 from typing import List, Optional
 from pydantic import BaseModel, Field, field_validator
 from enum import Enum
-from datetime import datetime
+from datetime import datetime, timezone
 from loguru import logger
 
 
@@ -184,6 +184,12 @@ class ScientificClaim(BaseModel):
         try:
             first = datetime.fromisoformat(self.first_reported)
             last = datetime.fromisoformat(self.last_updated)
+            # A bare date such as "2024-03-15" parses as naive while "now" is
+            # timezone-aware; comparing them raises TypeError. Treat naive as UTC.
+            if first.tzinfo is None:
+                first = first.replace(tzinfo=timezone.utc)
+            if last.tzinfo is None:
+                last = last.replace(tzinfo=timezone.utc)
             if first > last:
                 raise ValueError(
                     f"first_reported ({self.first_reported}) must be <= last_updated ({self.last_updated})"

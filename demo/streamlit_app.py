@@ -27,6 +27,7 @@ from pathlib import Path
 
 import pandas as pd
 import streamlit as st
+import streamlit.components.v1 as components
 
 ROOT = Path(__file__).resolve().parent.parent
 for _p in (str(ROOT), str(ROOT / "demo")):
@@ -225,13 +226,29 @@ def pipeline_page():
     # ── Knowledge graph ──────────────────────────────────────────────────────
     with tabs[3]:
         st.markdown(
-            "Green ellipses are taxa, red boxes diseases, grey notes papers, orange "
-            "hexagons methods. Red arrows mean *increased*, blue arrows *decreased*."
+            "Drag nodes, scroll to zoom, **click a node** to see what it connects to and "
+            "**click an edge** to read the evidence sentences behind it. Red edges mean "
+            "*increased*, blue *decreased*. Edge width shows how many papers agree."
         )
-        rels = ["REPORTS_ASSOCIATION", "REPORTS_INTERVENTION_EFFECT", "USES_METHODOLOGY"]
-        chosen = st.multiselect("Show", rels, default=["REPORTS_ASSOCIATION", "REPORTS_INTERVENTION_EFFECT"], key="kg_rel")
+        o1, o2, o3 = st.columns(3)
+        show_assoc = o1.checkbox("Disease associations", value=True)
+        show_interv = o2.checkbox("Intervention effects", value=True)
+        show_papers = o3.checkbox("Show papers and methods", value=False)
         generic = st.checkbox("Include generic terms such as 'gut microbiota'", value=False)
-        st.graphviz_chart(pdemo.to_dot(kg, papers_by_key, chosen, generic), width="stretch")
+        chosen = []
+        if show_assoc:
+            chosen.append("REPORTS_ASSOCIATION")
+        if show_interv:
+            chosen.append("REPORTS_INTERVENTION_EFFECT")
+        if show_papers:
+            chosen.append("USES_METHODOLOGY")
+        if not chosen:
+            st.info("Select at least one relationship type.")
+        else:
+            components.html(
+                pdemo.to_vis_html(kg, papers_by_key, chosen, generic, show_papers, height=660),
+                height=680, scrolling=False,
+            )
 
     # ── Queries ──────────────────────────────────────────────────────────────
     with tabs[4]:

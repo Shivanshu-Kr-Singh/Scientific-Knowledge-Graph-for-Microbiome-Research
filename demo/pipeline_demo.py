@@ -387,3 +387,209 @@ def to_dot(
             )
     lines.append("}")
     return "\n".join(lines)
+
+
+# ── Interactive graph (vis-network) ──────────────────────────────────────────
+
+_GENERIC_TERMS = {"gut microbiota", "fecal microbiota", "dysbiosis", "microbiota", "microbiome"}
+
+_VIS_TEMPLATE = """<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
+<style>
+  html, body { margin:0; height:100%; font-family: -apple-system, Segoe UI, Helvetica, Arial, sans-serif; }
+  #wrap { display:flex; height:__HEIGHT__px; border:1px solid #e0e0e0; border-radius:8px; overflow:hidden; }
+  #net { flex:1 1 auto; background:#fafbfc; }
+  #side { width:320px; flex:0 0 320px; border-left:1px solid #e0e0e0; padding:12px; overflow:auto; font-size:13px; line-height:1.4; background:#fff; }
+  #side h3 { margin:0 0 6px 0; font-size:15px; }
+  .tag { display:inline-block; padding:1px 8px; border-radius:10px; font-size:11px; color:#fff; margin-right:4px; }
+  .ev { border-left:3px solid #ccc; padding:4px 8px; margin:8px 0; background:#f6f7f9; }
+  .ev i { color:#444; }
+  .muted { color:#777; }
+  #legend { position:absolute; margin:8px; padding:6px 10px; background:rgba(255,255,255,.92); border:1px solid #ddd; border-radius:6px; font-size:12px; z-index:5; }
+  #legend span { display:inline-block; width:10px; height:10px; margin:0 4px 0 8px; border-radius:50%; }
+  #bar { position:absolute; right:340px; margin:8px; z-index:5; }
+  #bar button { border:1px solid #ccc; background:#fff; border-radius:6px; padding:3px 10px; cursor:pointer; font-size:12px; }
+</style></head>
+<body>
+<div id="wrap">
+  <div style="position:relative; flex:1 1 auto; display:flex;">
+    <div id="legend">
+      <span style="background:#7bc47f"></span>taxon
+      <span style="background:#e57373"></span>disease
+      <span style="background:#ba68c8"></span>intervention
+      <span style="background:#ffb74d"></span>method
+      <span style="background:#9fa8da"></span>paper
+    </div>
+    <div id="bar"><button onclick="network.fit({animation:true})">Fit</button>
+      <button onclick="togglePhysics()">Freeze / unfreeze</button></div>
+    <div id="net"></div>
+  </div>
+  <div id="side"><h3>Click a node or an edge</h3>
+    <div class="muted">Drag nodes to rearrange, scroll to zoom. Edge width shows how many papers support it.
+    Click an edge to read the evidence and its provenance.</div></div>
+</div>
+<script>
+const DATA = __DATA__;
+const nodes = new vis.DataSet(DATA.nodes);
+const edges = new vis.DataSet(DATA.edges);
+const network = new vis.Network(document.getElementById('net'), {nodes, edges}, {
+  nodes: { font: { size: 14 }, borderWidth: 1.5 },
+  edges: { smooth: { type: 'dynamic' }, arrows: { to: { enabled: true, scaleFactor: 0.6 } },
+           font: { size: 11, align: 'middle', strokeWidth: 3, strokeColor: '#ffffff' }, selectionWidth: 2 },
+  physics: { solver: 'forceAtlas2Based', forceAtlas2Based: { gravitationalConstant: -60, springLength: 140 },
+             stabilization: { iterations: 200 } },
+  interaction: { hover: true, tooltipDelay: 150, navigationButtons: false }
+});
+let physicsOn = true;
+function togglePhysics() { physicsOn = !physicsOn; network.setOptions({ physics: { enabled: physicsOn } }); }
+network.once('stabilizationIterationsDone', () => network.fit({ animation: true }));
+
+const side = document.getElementById('side');
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const COLORS = { taxon:'#7bc47f', disease:'#e57373', intervention:'#ba68c8', method:'#ffb74d', paper:'#9fa8da' };
+
+function evidenceHtml(list) {
+  return list.map(e => '<div class="ev"><i>&ldquo;' + esc(e.sentence) + '&rdquo;</i><br>' +
+    '<span class="muted">paper ' + esc(e.paper) + (e.section ? ' &middot; ' + esc(e.section) : '') +
+    (e.p_value != null ? ' &middot; p=' + esc(e.p_value) : '') +
+    ' &middot; confidence ' + esc(e.confidence) + ' &middot; ' + esc(e.method) + '</span></div>').join('');
+}
+
+network.on('click', params => {
+  if (params.edges.length && !params.nodes.length) {
+    const e = edges.get(params.edges[0]);
+    const from = nodes.get(e.from), to = nodes.get(e.to);
+    side.innerHTML = '<h3>' + esc(from.label) + ' &rarr; ' + esc(to.label) + '</h3>' +
+      '<span class="tag" style="background:' + esc(e.color.color) + '">' + esc(e.relation) + '</span>' +
+      (e.detail ? '<p>' + esc(e.detail) + '</p>' : '') +
+      '<b>' + e.evidence.length + ' supporting record(s)</b>' + evidenceHtml(e.evidence);
+  } else if (params.nodes.length) {
+    const n = nodes.get(params.nodes[0]);
+    const conn = network.getConnectedNodes(n.id);
+    side.innerHTML = '<h3>' + esc(n.label) + '</h3>' +
+      '<span class="tag" style="background:' + COLORS[n.group] + '">' + esc(n.group) + '</span>' +
+      '<p>' + esc(n.info || '') + '</p><b>Connected to</b><ul>' +
+      conn.map(id => '<li>' + esc(nodes.get(id).label) + '</li>').join('') + '</ul>';
+    network.selectNodes([n.id, ...conn]);
+  } else {
+    side.innerHTML = '<h3>Click a node or an edge</h3>';
+  }
+});
+</script></body></html>
+"""
+
+
+def to_vis_html(
+    kg: KGResult,
+    papers: Dict[str, EnrichedPaperRecord],
+    relations: Optional[List[str]] = None,
+    include_generic_taxa: bool = False,
+    show_papers: bool = False,
+    height: int = 640,
+) -> str:
+    """
+    Self-contained interactive graph (vis-network) with a click-to-inspect panel.
+
+    Association edges (taxon -> disease) and intervention edges (intervention ->
+    taxon) are merged across papers; the edge width grows with the number of
+    supporting papers and the side panel lists each paper's source sentence.
+    Paper and method nodes are added when `show_papers` is True.
+    """
+    relations = relations or ["REPORTS_ASSOCIATION", "REPORTS_INTERVENTION_EFFECT"]
+    nodes: Dict[str, Dict[str, Any]] = {}
+    merged: Dict[Tuple[str, str, str, str], Dict[str, Any]] = {}
+
+    def paper_label(paper_id: str) -> str:
+        p = papers.get(paper_id)
+        return (p.doi if p and p.doi else paper_id)
+
+    def add_node(node_id: str, group: str, label: Optional[str] = None, info: str = "") -> None:
+        shape = {"taxon": "dot", "disease": "box", "intervention": "diamond",
+                 "method": "hexagon", "paper": "square"}[group]
+        color = {"taxon": "#7bc47f", "disease": "#e57373", "intervention": "#ba68c8",
+                 "method": "#ffb74d", "paper": "#9fa8da"}[group]
+        nodes.setdefault(node_id, {
+            "id": node_id, "label": label or node_id, "group": group, "shape": shape,
+            "color": {"background": color, "border": "#555555",
+                      "highlight": {"background": color, "border": "#000000"}},
+            "info": info, "size": 18,
+        })
+
+    def add_edge(src: str, dst: str, relation: str, key_extra: str, color: str, label: str,
+                 evidence: Dict[str, Any], dashes: bool = False, detail: str = "") -> None:
+        k = (src, dst, relation, key_extra)
+        m = merged.setdefault(k, {
+            "from": src, "to": dst, "relation": relation, "color": color, "label": label,
+            "dashes": dashes, "evidence": [], "detail": detail,
+        })
+        m["evidence"].append(evidence)
+
+    def evidence_of(e: KGEdge) -> Dict[str, Any]:
+        pv = e.properties.get("p_value")
+        return {
+            "paper": paper_label(e.paper_id),
+            "sentence": e.provenance.get("source_sentence", ""),
+            "section": e.provenance.get("section_type", ""),
+            "confidence": round(e.provenance.get("confidence_score", 0), 2),
+            "method": e.provenance.get("extraction_method", ""),
+            "p_value": pv,
+        }
+
+    for e in kg.edges:
+        if e.relation not in relations:
+            continue
+        if e.relation == "REPORTS_ASSOCIATION":
+            if not include_generic_taxa and e.subject.lower() in _GENERIC_TERMS:
+                continue
+            direction = e.properties.get("direction", "associated")
+            color = {"increased": "#c0392b", "decreased": "#2471a3"}.get(direction, "#7f8c8d")
+            arrow = {"increased": "↑ ", "decreased": "↓ "}.get(direction, "")
+            add_node(e.subject, "taxon", info="Taxon extracted by the Layer 2 NER module.")
+            add_node(e.object, "disease", info="Disease entity extracted by the Layer 2 NER module.")
+            add_edge(e.subject, e.object, e.relation, direction, color, f"{arrow}{direction}",
+                     evidence_of(e), detail=f"{e.subject} is reported as {direction} in {e.object}.")
+            if show_papers:
+                add_node(paper_label(e.paper_id), "paper", info="Source paper.")
+                add_edge(paper_label(e.paper_id), e.subject, "REPORTED_IN", direction, "#c5c5c5", "",
+                         evidence_of(e), detail="Paper that reports this taxon.")
+        elif e.relation == "REPORTS_INTERVENTION_EFFECT":
+            if not include_generic_taxa and e.object.lower() in _GENERIC_TERMS:
+                continue
+            itype = e.properties.get("intervention_type", "intervention")
+            direction = e.properties.get("effect_direction", "")
+            arrow = {"increased": "↑ ", "decreased": "↓ "}.get(direction, "")
+            add_node(itype, "intervention", info="Intervention type extracted from the methods.")
+            add_node(e.object, "taxon", info="Taxon extracted by the Layer 2 NER module.")
+            add_edge(itype, e.object, e.relation, direction, "#8e44ad", f"{arrow}{direction}",
+                     evidence_of(e), dashes=True,
+                     detail=f"{itype} is reported to have {direction} {e.object}.")
+        elif e.relation == "USES_METHODOLOGY" and show_papers:
+            add_node(paper_label(e.paper_id), "paper", info="Source paper.")
+            add_node(e.object, "method", info="Method or platform used by the paper.")
+            add_edge(paper_label(e.paper_id), e.object, e.relation, "", "#d68910", "uses",
+                     evidence_of(e), dashes=True,
+                     detail=(f"Sample size: {e.properties.get('sample_size')}; "
+                             f"data availability: {e.properties.get('data_availability')}"))
+
+    edge_list = []
+    degree: Dict[str, int] = defaultdict(int)
+    for i, m in enumerate(merged.values()):
+        n = len(m["evidence"])
+        degree[m["from"]] += n
+        degree[m["to"]] += n
+        sigs = {ev["paper"] for ev in m["evidence"]}
+        edge_list.append({
+            "id": i, "from": m["from"], "to": m["to"], "label": m["label"] + (f" ({len(sigs)})" if len(sigs) > 1 else ""),
+            "relation": m["relation"], "color": {"color": m["color"], "highlight": m["color"]},
+            "width": 1.5 + 1.5 * (len(sigs) - 1), "dashes": m["dashes"],
+            "evidence": m["evidence"], "detail": m["detail"],
+            "title": f"{m['label']}: {len(sigs)} paper(s). Click for evidence.",
+        })
+    for nid, node in nodes.items():
+        node["size"] = 16 + 5 * min(degree.get(nid, 0), 6)
+        node["title"] = f"{node['label']} ({node['group']})"
+
+    data = json.dumps({"nodes": list(nodes.values()), "edges": edge_list}, default=str)
+    data = data.replace("</", "<\\/")
+    return _VIS_TEMPLATE.replace("__DATA__", data).replace("__HEIGHT__", str(height))

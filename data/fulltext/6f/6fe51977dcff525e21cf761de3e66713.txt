@@ -1,0 +1,2349 @@
+# **Regulation of schistosomiasis by the host gut microbiome** 
+
+### **Thabo Mpotje** 
+
+International Centre for Genetic Engineering and Biotechnology 
+
+### **Martin Gael Oyono** 
+
+Ministry of Scientific Research and Innovation 
+
+### **Leonel Meyo Kamguia** 
+
+Ministry of Scientific Research and Innovation 
+
+### **Mireille Kameni** 
+
+Ministry of Scientific Research and Innovation 
+
+### **Leonel Javeres Mbah Ntepe** 
+
+Ministry of Scientific Research and Innovation 
+
+### **Moise Wokam** 
+
+Ministry of Scientific Research and Innovation 
+
+### **Bernard Marie Zambo Bitye** 
+
+Ministry of Scientific Research and Innovation 
+
+### **Vanessa Ornella Alactio Tangueu** 
+
+Ministry of Scientific Research and Innovation 
+
+### **Severin Donald Kamdem** 
+
+International Centre for Genetic Engineering and Biotechnology 
+
+### **Paballo Mosala** 
+
+University of Cape Town 
+
+### **Nada Abdel Aziz** 
+
+International Centre for Genetic Engineering and Biotechnology 
+
+### **Donald D. Nyangahu** 
+
+University of Cape Town 
+
+### **Fungai Musaigwa** 
+
+University of Pennsylvania 
+
+### **Erve Martial Kuemkon** 
+
+Catholic University of Central Africa 
+
+### **Francis Konhawa** 
+
+Catholic University of Central Africa 
+
+### **Gladys K. Tchanana** 
+
+Catholic University of Central Africa 
+
+### **Frungwa Nche** 
+
+University of Yaoundé I 
+
+### **Alim Oumarou** 
+
+Ministry of Public Health 
+
+### **René Ghislain Essomba** 
+
+Catholic University of Central Africa 
+
+### **Michel Kengne** 
+
+Catholic University of Central Africa 
+
+### **Marie Claire Okomo Assoumou** 
+
+Ministry of Public Health 
+
+### **Katie Lennard** 
+
+University of Cape Town 
+
+### **Claudia Demarta-Gatsi** 
+
+Merck (Germany) Merck (Germany) 
+
+### **Thomas Spangenberg** 
+
+### **Frank Brombacher** 
+
+International Centre for Genetic Engineering and Biotechnology 
+
+**Justin Komguep Nono** 
+
+
+
+Ministry of Scientific Research and Innovation 
+
+### **Research Article** 
+
+**Keywords:** Schistosomiasis, Gut microbiome, Biomarkers, Fecal microbiota transfer, Purine metabolism 
+
+**Posted Date:** August 14th, 2026 
+
+**DOI:** https://doi.org/10.21203/rs.3.rs-8904686/v1 
+
+**License:**   This work is licensed under a Creative Commons Attribution 4.0 International License. Read Full License 
+
+**Additional Declarations:** Competing interest reported. The authors, through the present, hereby declare that authors TS and CD-G were employed by the company Ares Trading S.A., a subsidiary of Merck KGaA, Darmstadt, Germany during the present study. All remaining authors attested that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest. 
+
+### 1 **Regulation of schistosomiasis by the host gut microbiome** 
+
+- 2 
+
+- 3 Thabo Mpotje,<sup>1,2,3,*</sup> Martin Gael Oyono,<sup>4,*</sup> Leonel Meyo Kamguia,<sup>4,5,*</sup> Mireille Kameni,<sup>4,6</sup> 
+
+- 4 Leonel Javeres Mbah Ntepe,<sup>4</sup> Moise Wokam,<sup>4</sup> Bernard Marie Zambo Bitye,<sup>4</sup> Vanessa 
+
+- 5 Ornella Alactio Tangueu,<sup>4</sup> Severin Donald Kamdem,<sup>1</sup> Paballo Mosala,<sup>1,2</sup> Nada Abdel 
+
+- 6 Aziz,<sup>1,2,7</sup> Donald D. Nyangahu,<sup>2,8,9</sup> Fungai Musaigwa,<sup>1,2,10</sup> Erve Martial Kuemkon<sup>11</sup> , 
+
+- 7 Francis Konhawa<sup>11</sup> , Gladys K. Tchanana<sup>11</sup> , Frungwa Nche<sup>12</sup> , Alim Oumarou<sup>13</sup> , René 
+
+- 8 Ghislain Essomba<sup>11,12,13</sup> , Michel Kengne<sup>11</sup> , Marie Claire Okomo Assoumou,<sup>13</sup> Katie 
+
+- 9 Lennard,<sup>14</sup> Claudia Demarta-Gatsi<sup>15</sup> , Thomas Spangenberg<sup>15</sup> , Frank Brombacher,<sup>1,2</sup> 
+
+- 10 Justin Komguep Nono,<sup>2,4,#</sup> 
+
+- 11 
+
+- 12 1Cytokines and Diseases Group, International Centre for Genetic Engineering and Biotechnology, Cape 13 Town Component, Cape Town, South Africa. 
+
+- 14 2Division of Immunology, Health Science Faculty, University of Cape Town, Cape Town, South Africa. 
+
+- 15 3Africa Health Research Institute, Durban, Kwazulu-Natal, South Africa. 
+
+- 16 4Institute of Medical Research and Medicinal Plant Studies (IMPM), Ministry of Scientific Research and 17 Innovation, Yaoundé, Cameroon. 
+
+- 18 5Ecole Doctorale Régionale (EDR) d'Afrique Centrale en Infectiologie Tropicale, Université des Sciences 19 et Techniques de Masuku (USTM), Franceville, Gabon. 
+
+- 20 6Department of Microbiology and Parasitology, University of Bamenda, Bamenda, Cameroon 
+
+- 21 7Immuno-Biotechnology Group, Biotechnology Department, Faculty of Science, Cairo University, Cairo, 22 Egypt. 
+
+- 23 8Center for Advanced Biotechnology and Medicine, Rutgers University, Piscataway, NJ, USA 
+
+- 24 9Department of Human Pathology, Egerton University, Nakuru, Kenya. 
+
+- 25 10 <mark>Department of Pathobiology, School of Veterinary Medicine, University of Pennsylvania, Philadelphia,</mark> 26 <mark>Pennsylvania, United States of America.</mark> 
+
+- 27 11School of Health Sciences, Catholic University of Central Africa, Yaoundé, Cameroon 
+
+- 28 12Faculty of medicine and biomedical sciences, University of Yaoundé 1, Yaoundé, Cameroon 
+
+- 29 
+
+   - 13Ministry of Public health, Yaoundé, Cameroon 
+
+- 30 14Department of Integrated Biomedical Sciences, Division of Chemical and Systems Biology, Faculty of 
+
+- 31 Health Sciences, University of Cape Town, Cape Town, South Africa. 
+
+- 32 15Global Health R&D of the healthcare business of Merck KGaA, Darmstadt, Germany; Ares Trading S.A. 33 (an affiliate of Merck KGaA, Darmstadt, Germany), Eysins, Switzerland. 
+
+- 34 
+
+- 35 
+
+   - These authors contributed equally 
+
+- 36 # Correspondence: justkoms@yahoo.fr 
+
+- 37 
+
+- 38 
+
+1 
+
+### 39 **ABSTRACT** 
+
+- 40 **Background** : Host responses to helminth infections, such as schistosomiasis, are 
+
+- 41 influenced by genetic factors and the microbiome, which play crucial roles in shaping 
+
+- 42 immune response. This study investigates the interplay between host genetics and the 
+
+- 43 gut microbiome during chronic schistosomiasis. 
+
+- 44 **Results** : Using two genetically different murine models (SPF1 C57BL/6 and SPF2 
+
+- 45 C57BL/6), with different susceptibility to chronic schistosomiasis, we found that the gut 
+
+- 46 microbial profile is vital for the host resistance. Fecal microbiota transfer from the resistant 
+
+- 47 SPF1 C57BL/6 strain to the susceptible SPF2 C57BL/6 strain reduced key pathological 
+
+- 48 features and extended survival. In humans, shotgun metagenomics sequencing and 
+
+- 49 qPCR analysis of stool DNA from school-aged children in _S. mansoni_ -endemic areas 50 revealed significant and consensual alterations in gut microbiome composition of 
+
+- 51 schistosomiasis-affected individuals. Notably, we identified two gut bacterial species as 
+
+- 52 reliable biomarkers of schistosomiasis: _Bacteroides ovatus_ negatively associated with _S._ 
+
+- 53 _mansoni_ infection, and _Turicibacter sanguinis_ correlated positively with liver fibrosis. 
+
+- 54 Multi-omics integration analysis links these bacterial species to distinct altered 
+
+- 55 metabolic pathways, especially the heavy solicitation by both of the purine metabolism 
+
+- 56 and signaling pathway, aligning with the known dependence on the salvage pathway of 
+
+- 57 the _de novo_ synthesis of purines by schistosomes during the infection of human hosts. 
+
+- 58 **Conclusion** Overall, our findings position the gut microbiome as both determinant of 
+
+- 59 schistosomiasis outcomes and a promising source of biomarkers for the monitoring of 
+
+- 60 infection and morbidity. 
+
+2 
+
+- 61 **Keywords** : Schistosomiasis, Gut microbiome, Biomarkers, Fecal microbiota transfer, 
+
+- 62 Purine metabolism 
+
+- 63 
+
+- 64 
+
+### 65 **BACKGROUND** 
+
+- 66 Schistosomiasis, caused by trematode worms known as _Schistosoma_ [1], affects over 
+
+- 67 250 million people worldwide, 90% of whom in Africa [2, 3], and leads to more than 200 
+
+- 68 000 deaths annually [2, 3]. The disease caused by _Schistosoma mansoni_ is, in majority 
+
+- 69 of cases, associated with hepato-intestinal inflammation and fibrosis [1]. In severe cases, 
+
+- 70 it can  evolve to portal hypertension which can result in death if not treated [1]. A key 
+
+- 71 feature of the pathophysiology is the host immune-driven granulomatous inflammation 
+
+- 72 that develops around the parasite eggs lodged in host tissues. As the infection persists, 
+
+- 73 the inflammatory response becomes modulated, leading to the chronic phase 
+
+- 74 characterized by a state of hypo responsiveness as well as reduced granulomatous 
+
+- 75 immunopathology [4-6]. Inadequate regulation of immune responsiveness and 
+
+- 76 pathological cellular infiltration over time might exacerbate granulomatous inflammation 
+
+- 77 and cause tissue damage [4-7]. This poorly regulated process can further culminate in 
+
+- 78 tissue destruction and impaired organ function [4-7]. Although not necessarily sequential, 
+
+- 79 these pathological processes collectively lead to tissue destruction in infected hosts, a 
+
+- 80 progression that current control tools still fail to adequately monitor [8] and manage[9]. 
+
+- 81 In recent years, host gut microbiota has been identified as an important factor influencing 
+
+- 82 the progression of numerous infectious diseases [10] such as schistosomiasis. A seminal 
+
+3 
+
+- 83 study by Holzscheiter _et al_ [11] demonstrated that administration of a broad-spectrum 
+
+- 84 antibiotic cocktail to reduce gut bacteria resulted in reduced intestinal granulomatous 
+
+- 85 inflammation during _S. mansoni_ infection in mice. This suggested that the commensal 
+
+- 86 bacteria could act as regulators of the host pathological response during schistosomiasis. 
+
+- 87 In fact, Osakunor _et al_ ., [12] revealed specific gut microbiome changes in preschool-aged 
+
+- 88 children (1–5 years) infected with _S. haematobium_ in Zimbabwe. _S. japonicum_ infection 
+
+- 89 was reported to be associated with specific gut microbiota changes as well, that robustly 
+
+- 90 prevailed in infected individuals[13]. However, the specifics of the contribution of the 91 microbiome to the pathological processes of schistosomiasis are still superficially 
+
+- 92 appraised until date. We indeed noted that all current studies on the gut microbiota 
+
+- 93 signatures during human schistosomiasis are quite limited in the inclusion of true negative 
+
+- 94 controls (i.e. infection controls that do not excrete eggs and morbidity controls that do not 
+
+- 95 present with tissue fibrogranulomatous sequelae among individuals living in the same 96 parasite-endemic areas), conducted with poorly matched cases versus controls and 
+
+- 97 poorly functional in their designs[14-16]. Consequently, further evidence is required to 
+
+- 98 better define the role of the gut microbiota during schistosomiasis both at the infection 
+
+- 99 and disease levels [15]. 
+
+- 100 In this study, we aimed to address such a role of the host gut microbiome during 101 schistosomiasis using: 
+
+- 102 i- experimental chronic infections of mice i.e. with different genetic make-ups and levels 
+
+- 103 of susceptibility to the disease to functionally assess, by fecal microbiota transfer by 
+
+- 104 cohousing, the role of the gut microbiota in the progression of chronic schistosomiasis- 
+
+- 105 associated fibrogranulomatous disease despite different genetic backgrounds, and 
+
+4 
+
+- 106 ii- shotgun metagenomics screening of stool DNA from school-aged children from _S._ 
+
+- 107 _mansoni_ endemic areas followed by validation of identified candidate microbial species 
+
+- 108 by qPCR and multi-omics integration to identify consensus microbial and metabolite 
+
+- 109 signatures that might associate, beyond host genetic differences, with _S. mansoni_ - 
+
+- 110 infection and/or associated liver pathology. 
+
+- 111 
+
+- 112 
+
+- 113 **METHODS** 
+
+- 114 **Ethics statement.** 
+
+- 115 
+
+### **_i) Mouse studies_** 
+
+- 116 Authorization to conduct experiments on animals was granted by the University of Cape 
+
+- 117 Town Animal Ethics Committee (AEC Protocols no. 016/027 and 018/029). All animal 
+
+- 118 experiments were performed to minimize animal suffering in accordance with the 
+
+- 119 guidelines of the Animal Research Ethics committee of the Faculty of Health Science of 
+
+- 120 the University of Cape Town, the South African Veterinary Council (SAVC) and the South 121 African National Standard (SANS 10386:2008). 
+
+- 122 **_ii) Human studies_** 
+
+- 123 Ethical approval for human studies was granted by the Cameroon National Ethics 
+
+- 124 committee for Human Health Research (Approval no. 2018/02/976/CE/CNERSH/SP). 
+
+- 125 Authorization to conduct the study was also granted by the Ministries of Basic Education 
+
+- 126 (Approval no. 3/105/L/MINEDUB/DREB-C/SDAG/IMS) and Public Health of Cameroon 
+
+- 127 (Approval no. 030-571/L/MINSANTE/SG/DROS/CRC/NPN/TMC/ 631–12.18). The study 
+
+- 128 was conducted with authorization from local, regional and school authorities. Children and 
+
+- 129 parents’/legal guardians were informed of the objectives and the methodology of the study 
+
+5 
+
+- 130 with assistance from schoolteachers. Participation was voluntary and all children and 
+
+- 131 parents/legal guardians gave informed written consent prior to the study. All collected 
+
+- 132 data were de-identified before downstream analyses to ensure the confidentiality of the 
+
+- 133 participating school children. All school children from the enrolled schools, participant or 
+
+- 134 not, were treated with PZQ as recommended by the Cameroon National program for the 
+
+- 135 control of Schistosomiasis and Soil-transmitted Helminthiasis, regardless of their 
+
+- 136 parasitological status. 
+
+- 137 
+
+- 138 **Mouse husbandry and species.** 
+
+- 139 The mice that were used in the study were housed and maintained in specific pathogen 
+
+- 140 free facility using ventilated cages containing sterile wood shavings for bedding, in Bio- 
+
+- 141 Safety level 2 (BSL2) facility of the University of Cape Town. Each cage was housing a 
+
+- 142 maximum of 8 mice. The experimental work was conducted according to the 
+
+- 143 recommendations from the University of Cape Town and South African national 144 guidelines for use of procedures for handling of laboratory animals. All efforts were 
+
+- 145 performed to reduce suffering on the animals. A total of 110 wildtype C57BL/6N mice and 
+
+- 146 110 wildtype C57BL/6J mice were maintained in BSL2 facility and used for the 
+
+- 147 experiments. A sample size of 10 mice per group was utilized in each experiment with a 
+
+- 148 percentage power of 95% and an effect size of 2.5 using a one tail t test. These were to 
+
+- 149 potentially detect with confidence a difference between two independent means that will 
+
+- 150 provide a significance level of p < 0.05 as calculated using a statistical tool called G. 
+
+- 151 power 3.0.10 (Franz Faul, Universitat Kiel, Germany). Each experiment included both 
+
+- 152 male and female mice aging between 7 and 10 weeks, and the animals were sex and age 
+
+6 
+
+- 153 matched across each group of interest using an initial body weight of approximately 15 
+
+- 154 grams. Furthermore, the animals were subjected to the same food source containing a 
+
+- 155 similar diet with a decontaminated water source. 
+
+- 156 
+
+- 157 **Maintenance of** **_S. mansoni_ life cycle.** 
+
+- 158 The S _. mansoni_ parasites were maintained and grown using both _Biomphalaria glabrata_ 
+
+- 159 snails and the BALB/c female mice which were monitored in a Bio-Safety level 2 facility, 
+
+- 160 University of Cape Town. 
+
+- 161 
+
+- 162 **Co-housing protocol for FMT** 
+
+- 163 Fecal microbiota transfer (FMT) was established by co-housing 10 wildtype C57BL/6N 
+
+- 164 mice with 10 wildtype C57BL/6J mice for a total number of 8 mice per cage at a 1:1 ratio. 
+
+- 165 The cohorts included 6- to 7-week-old male and female mice, with C57BL/6N mice 
+
+- 166 sourced from the SPF1 facility (referred to as SPF1 C57BL/6 mice) and age- and sex- 
+
+- 167 matched C57BL/6J mice from the SPF2 facility (referred to as SPF2 C57BL/6 mice). The 
+
+- 168 mice were co-housed for 7 days prior to _S. mansoni_ infection to ensure effective 
+
+- 169 microbiota exchange via coprophagy, as previously established[17]. Chronic 
+
+- 170 schistosomiasis was then induced by infecting the mice percutaneously with a dose of 35 
+
+- 171 _S. mansoni_ cercariae. 
+
+- 172 
+
+- 173 **Chronic** **_S. mansoni infection_** 
+
+- 174 In the first series of experimental chronic schistosomiasis tests, a total of 20 wildtype 
+
+- 175 C57BL/6N mice versus 20 wildtype C57BL/6J mice were used for chronic mortality study. 
+
+7 
+
+- 176 These are two different rooms within the same animal unit where animals are bred prior 
+
+- 177 to transfer to the similar experimental room in BSL2 where acclimatization and infections 
+
+- 178 take place. Practically, for chronic mortality studies, the mice were infected 
+
+- 179 percutaneously with a low dose of 35 _S. mansoni_ cercariae to establish a chronic infection 
+
+- 180 of Schistosomiasis which occurs from week 10 post infection. Mice were sex and age 
+
+- 181 matched in each independent experiment. The experimental endpoint was characterized 
+
+- 182 by mice showing body weight loss of up to 20% of the original body weight, or physical 
+
+- 183 impairments resulting in irreversible loss of grip force and motility. Each animal was 
+
+- 184 subcutaneously administered an anesthetic cocktail prior to infestation by live _S. mansoni_ 
+
+- 185 infection. The cocktail comprised ketamine (100 mg/ml; 1.2 ml) and xylazine (10 mg/ml; 
+
+- 186 0.8 ml), diluted in 1× PBS. All procedures were performed in accordance with approved 
+
+- 187 standard protocols under the supervision of a qualified veterinary specialist. Animals were 
+
+- 188 euthanized via halothane gas exposure in a closed chamber for 5 minutes. Death was 
+
+- 189 subsequently confirmed by cervical dislocation prior to downstream procedures. 
+
+- 190 
+
+- 191 **Egg burden quantification in mice.** 
+
+- 192 The parasite burden from each mouse was calculated by quantifying the number of eggs 
+
+- 193 present in liver tissue affected by the _S. mansoni_ parasites as follows; each tissue sample 
+
+- 194 (liver) was first weighed and recorded prior to processing. The samples were then 
+
+- 195 transferred into 15 mL falcon tubes containing 5 mL of 5% potassium hydroxide (KOH) 
+
+- 196 and incubated at 37°C incubator overnight. The samples were then centrifuged for 10 
+
+- 197 minutes at 2000 rpm and 3 mL of the supernatant was discarded to ensure a total volume 
+
+- 198 of 2ml remained in each tube. The samples were then re-suspended by vortex. An aliquot 
+
+8 
+
+- 199 of 50μl was used to calculate the number of _S. mansoni_ eggs present in each sample 
+
+- 200 using an inverted microscope. The total number of eggs in each sample was then 
+
+- 201 calculated to determine the egg burden. 
+
+- 202 
+
+### 203 **Histological analysis.** 
+
+- 204 The liver samples were placed in neutral buffered formalin solution to fix them and were 
+
+- 205 then processed. About 5μm sections were stained with hematoxylin and eosin (H&E) or 
+
+- 206 Chromotrope aniline blue (CAB) staining. The diameters of each granuloma that had a 
+
+- 207 single egg were quantified using a morphometry analysis program. The egg diameter was 
+
+- 208 subtracted from the diameter of the whole granuloma. A total of 100 granulomas per group 
+
+- 209 of mice were measured for analysis. 
+
+- 210 
+
+- 211 **Human observational study design.** 
+
+- 212 A cross-sectional study was conducted in five public schools in the vicinity of a _S. mansoni_ 
+
+- 213 infested rivers in 5 different villages namely Yoro 1, Yoro 2, Bongando, Ediolomo and 
+
+- 214 Kedia in Bokito, a rural town located about 100 km from Yaoundé, the capital of 
+
+- 215 Cameroon. This study area and the surveyed _Maquisard_ cohort have been previously 
+
+- 216 described [18]. A total of 1002 children were initially recruited in the _Maquisard_ cohort and 
+
+- 217 thereafter selection was enforced based on the exclusion of those infected with malaria, 
+
+- 218 hepatitis B/C and other geohelminths. Parasitological and pathological features of _S._ 
+
+- 219 _mansoni_ infection were determined by Kato Katz and ultrasonography, respectively, as 
+
+- 220 previously described [18]. Four clusters were defined based on the presence or absence 
+
+- 221 of _S. mansoni_ infection and the presence/absence of liver fibrosis as a proxy for pathology 
+
+9 
+
+- 222 i.e. SAC presenting with _S. mansoni_ infection and liver fibrosis (KK+US-), SAC presenting 
+
+- 223 with _S. mansoni_ infection but with no signs of liver fibrosis (KK+US-), SAC without _S._ 
+
+- 224 _mansoni_ infection and presenting with liver fibrosis (KK-US+) and SAC without _S._ 
+
+- 225 _mansoni_ infection and with no signs of liver fibrosis (KK-US-). A selection of 10 individuals 
+
+- 226 per cluster was done to ensure age and gender matching from whom stool sample were 
+
+- 227 collected and kept frozen dry in cryotube at -80<sup>o</sup> C until processing. 
+
+- 228 
+
+### 229 **Human stool DNA shotgun metagenomics screening and bioinformatics.** 
+
+- 230 A total of 40 stool samples i.e. 10 per cluster were used for DNA isolation as per the 
+
+- 231 manufacturer’s instructions (ZymoBIOMICS DNA Miniprep Kit, Zymo Research, CA, 
+
+- 232 USA). DNA samples were validated for quantity (Nanodrop) and integrity (Agarose Gel 
+
+- 233 electrophoresis) prior to shipment to a service provider (Beijing Genomics Institute, 234 HongKong) for library preparation with magnetic beads and shotgun metagenomics 
+
+- 235 sequencing on Illumina HiSeq PE150-Xten at a 30X depth. From the obtained sequences, 
+
+- 236 quality control was performed to filter out low quality sequences and adapter sequences 
+
+- 237 prior to downstream bioinformatics analyses. High quality reads obtained were 
+
+- 238 assembled by MEGAHIT prior to gene prediction and generation of high-quality gene 
+
+- 239 catalogs using MetaGeneMark and CD-hit. These analyses were conducted sequentially 
+
+- 240 at BGI and the University of Cape Town Computational Biology Hub (CBIO). These 
+
+- 241 catalogs are used for Venn analyses to depict the number of overlapping genes of 
+
+- 242 different groups of individuals. Public catalogues including eggNOG (v5.0, KEGG (89.1), 
+
+- 243 BacMet, Card, COG, CAZy, Swiss-Port and NR were used to annotate the gene 
+
+- 244 catalogues. Taxonomy annotation was then performed to define abundance from gene 
+
+10 
+
+- 245 abundance table and further used for comparative studies on the four groups (difference 
+
+- 246 analyses, barplots, heatmaps, dimension reduction analyses…). Diversity Analysis was 
+
+- 247 then performed, i.e. with regards to richness for alpha and differences between groups 
+
+- 248 for the beta diversity and finally model prediction was performed on the data. Linear 
+
+- 249 Discriminant Analysis (LDA) was used for differential abundance testing (LEfSe 250 (https://huttenhower.sph.harvard.edu/lefse/)[19]. Additional analysis including diversity 
+
+- 251 analyses was performed in R using established microbiome analysis packages (phyloseq, 
+
+- 252 ggplot2). Specifically in the CBIO metagenomics pipeline: Metagenomics raw reads 
+
+- 253 (.fastq format) were quality checked, filtered, adapter-removed and decontaminated, 
+
+- 254 followed by taxonomic profiling with MetaPhlAn2 [20], using the Nextflow-based pipeline 
+
+- 255 https://github.com/kviljoen/YAMP, which was adapted [21] for implementation on the Ilifu 
+
+- 256 cloud computing facility (https://www.ilifu.ac.za/). Differential abundance testing was 
+
+- 257 performed on the Galaxy implementation of LEfSe [19]. All other downstream analyses 
+
+- 258 were performed in R, using the packages phyloseq [22, 23] and custom microbiome259 related functions available here: 
+
+- 260 https://gist.github.com/kviljoen/97d36c689c5c9b9c39939c7a100720b9 
+
+- 261 
+
+- 262 **Bacterial species-specific qPCR optimization.** 
+
+- 263 Bacteria-specific primers and the bacterial housekeeping gene (conservative fragments 
+
+- 264 in bacterial 16S rRNA genes) were designed by PrimerQuest™ Tool. Briefly, genes 
+
+- 265 specific sequences of each bacterial were downloaded from online databases (NCBI 
+
+- 266 GeneBank, Ensembl bacteria, NBRC and RIKEN BCR) and aligned using the multiple 
+
+- 267 sequence alignment (MSA) tool (BioEdit) to obtain a consensus sequence. The latter was 
+
+11 
+
+- 268 uploaded to PrimerQuest™ Tool to design specific primers. The PCR amplification 
+
+- 269 specificity of the designed primers (single band) was confirmed _In Silico_ using BLASTN 
+
+- 270 form NCBI, followed by gradient PCR performed in a 25 µL reaction of OneTaq Quick271 Load 2X Master Mix with Standard Buffer (New England Biolabs) containing 0.5 µL of 
+
+- 272 each primer, 2 µL of the template DNA, 12.5 µL of OneTaq Quick-Load 2X Master Mix 273 and 9.5 µL of Nuclease-free water. Thermal cycler parameters were 94°C for 30 seconds, 
+
+- 274 (94°C 15 seconds, 50-55°C 15 seconds and 68°C 15 seconds) x 30 cycles, and final 
+
+- 275 elongation 68°C 5 minutes. PCR product size were confirmed by agarose gel 276 electrophoresis to ensure a single band product per amplification. 
+
+- 277 
+
+- 278 **Quantitative Polymerase chain reaction** 
+
+- 279 Real-time qPCR was performed using Luna Universal qPCR Master Mix (New England 
+
+- 280 Biolabs).  The qPCR mixture consisted at 10μl of Luna Universal qPCR Master mix, 0.5μl 
+
+- 281 forward primer, 0.5μl reverse primer, 1μl of normalized stool DNA and 8μl of Nuclease- 
+
+- 282 free water in 96-well plates with adhesive sealing; a negative control (H2O as template) 
+
+- 283 was included within every experiment. The quantitative PCR(qPCR) was performed using 
+
+- 284 SYBR Green I on CFX-96 (Bio-Rad) and the amplification conditions were: (1) initial 
+
+- 285 denaturation at 95° for 60 sec; (2) 40 cycles of denaturation at 95° for 15 s, annealing at 
+
+- 286 53°C for 15s and extension at 68°C for 15s; and Melt Curve (default setting). Primer 
+
+- 287 efficiency was determined using serial dilutions of a template DNA sample. Ct values 288 (cycle threshold) obtained from each dilution were plotted against the logarithm of the 
+
+- 289 dilution factor to generate a standard curve. The slope of this curve was subsequently 
+
+- 290 used to calculate primer efficiency, the acceptable values was ranging from 85% to 110%. 
+
+12 
+
+- 291 The abundance of each microbial species biomarker was determined and then 
+
+- 292 normalized by the concentration of the 16S reference gene (normalized abundance of 
+
+- 293 target = concentration of the target/concentration of 16S). Changes of relative abundance 
+
+- 294 of each microbial species between clusters were plotted on GraphPad Prism (8.0.1) and 
+
+- 295 statistical differences were determined by unpaired t-test, Kruskal-Wallis test or Mann- 
+
+- 296 Whitney test as relevant using R software. 
+
+- 297 
+
+### 298 **Metabolomics extraction, detection and data processing** 
+
+- 299 To identify initial candidate biomarkers of schistosomiasis infection and associated liver 
+
+- 300 morbidity, liquid chromatography combined to mass spectrometry (LC-MS) analyses 
+
+- 301 were performed. Firstly, sample were subjected to metabolite extraction by organic 
+
+- 302 reagent precipitation protein method, and quality control (QC) samples were prepared at 
+
+- 303 the same time (by mixing prepared experimental samples), and the extracted samples 
+
+- 304 were tested on the machine. The QC sample obtained was used for the monitoring of the 
+
+- 305 state of the instrument during liquid chromatography (LC 2777C UPLC system, Waters, 
+
+- 306 UK) and mass spectrometry (MS Xevo G2-XS QTOF, Waters UK) (interspersed per 10 
+
+- 307 test samples in general). 
+
+- 308 
+
+### 309 **Metabolomics liquid chromatography phase** 
+
+- 310 All chromatographic separations were performed using an ultra-performance liquid 
+
+- 311 chromatography (UPLC) system (Waters, UK). An ACQUITY UPLC HSS T3 column 
+
+- 312 (100mm*2.1mm, 1.8μm, Waters, UK) was used for the reversed phase separation. The 
+
+- 313 column oven was maintained at 50°C. The flow rate was 0.4 ml/min and the mobile phase 
+
+13 
+
+- 314 consisted of solvent A (water + 0.1% formic acid) and solvent B (methanol + 0.1% formic 
+
+- 315 acid). Gradient elution conditions were set as follows: 0~2 min, 100% phase A; 2~11 min, 
+
+- 316 0% to 100% B; 11~13 min, 100% B; 13~15 min, 0% to 100%. The injection volume for 
+
+- 317 each sample was 5 µL. 
+
+- 318 
+
+### 319 **Metabolomics mass spectrometry phase** 
+
+- 320 A high-resolution tandem mass spectrometer Xevo G2 XS QTOF (Waters, UK) was used 
+
+- 321 to detect metabolites eluted form the column. The Q-TOF was operated in both positive 
+
+- 322 and negative ion modes. For Positive ion mode, the capillary and sampling cone voltages 
+
+- 323 were set at 3.0 kV and 40.0 V, respectively. For Negative ion mode, the capillary and 
+
+- 324 sampling cone voltages were set at 2.0 kV and 40.0 V, respectively. The mass 
+
+- 325 spectrometry data were acquired in Centroid MSE mode. The TOF mass range was from 
+
+- 326 50 to 1200 Da and the scan time was 0.2 s. For the MS/MS detection, all precursors were 
+
+- 327 fragmented using 20-40 eV, and the scan time was 0.2 s. During the acquisition, the LE 
+
+- 328 signal was acquired every 3s to calibrate the mass accuracy. Furthermore, in order to 
+
+- 329 evaluate the stability of the LC-MS during the whole acquisition, a quality control sample 
+
+- 330 (pool of all samples) was acquired after every 10 samples. 
+
+- 331 
+
+- 332 **Metabolite annotation and analysis** 
+
+- 333 The KEGG database (https://www.genome.jp/kegg/pathway.html), HMDB database 334 (https://hmdb.ca/metabolites), and LIPIDMaps database (http://www.lipidmaps.org/) were 
+
+- 335 used for metabolite annotation. For multivariate analysis, metaX software was used to 
+
+- 336 perform data transformation and subsequently conducted principal component analysis 
+
+14 
+
+- 337 (PCA) and Partial least squares discrimination analysis (PLS-DA) to classify distinct 
+
+- 338 groups and determine the variable importance in the projection (VIP) associated with 
+
+- 339 each metabolite. In univariate analysis, a t-test was used to determine the statistical 
+
+- 340 significance (P-value) of each metabolite between KK-US- and KK+US- (infection) and 
+
+- 341 between KK+US- and KK+US+ ( _S. mansoni_ -associated liver fibrosis), while fold change 
+
+- 342 (FC) of each metabolite was calculated. The conditions for screening differential 
+
+- 343 metabolites included Variable Importance in Projection (VIP) scores ≥1.5, Fold Change 
+
+- 344 (FC) ≥1.2 or FC< 0.83 and P-value< 0.05. This approach identified 82 significantly 
+
+- 345 expressed metabolites for non-morbid infections and 33 metabolites for _S. mansoni_ - 
+
+- 346 associated liver fibrosis (Figure S1). 
+
+- 347 
+
+- 348 **Bioinformatics Pipeline** 
+
+- 349 Raw data were processed according to the bioinformatics pipeline step (Figure S1). 
+
+- 350 
+
+- 351 **AMON tool** 
+
+- 352 AMON tool was used to relate the stool microbiome assessed with shotgun 
+
+- 353 metagenomics sequencing to the plasma metabolome assessed with untargeted LC/MS, 
+
+- 354 in two cohorts namely _S. mansoni_ infected school-aged children with liver morbidity 
+
+- 355 (KK+US+) compared to _S. mansoni_ -infected SAC without liver morbidity (KK+US-) and 
+
+- 356 the later compared to _S. mansoni_ -negative control (KK-US-). AMON tool determined the 
+
+- 357 degree to which annotated compounds in the plasma metabolome of our study cohorts 
+
+- 358 may have been produced by bacteria present in fecal samples, the host, either (i.e. both 
+
+- 359 are capable of production), or neither (i.e. neither the human or the fecal microbiome are 
+
+15 
+
+360 predicted to be capable of producing the observed metabolites)[24], as described herein 
+
+361 (Figure S1). 
+
+362 
+
+
+
+363 **Figure S1. Workflow for cross-cohort integration analysis of fecal metagenomics and plasma** 
+
+364 **metabolomics in** **_S. mansoni_ infected SAC.** Figure represents a comprehensive analytical pipeline for 365 integrating metabolomics and metagenomics data to elucidate host-microbe metabolic interactions. The 366 process begins with raw mass spectrometry data (KK-US⁻, KK⁺US⁻, KK⁺US⁺) that undergoes 367 preprocessing through xMSanalyzer, including format conversion, noise filtering, peak matching and 
+
+16 
+
+368 extraction, followed by quality control via PCA and total ion current normalization. Statistical analysis is then 369 performed using Polyomics integrated Metabolomics Pipeline (PiMP), employing both PCA and PLS-DA to 370 identify differential metabolites based on stringent criteria (fold change ≥1.2 or <0.83, VIP≥1.5, and P- 371 value<0.05). The identified differential metabolites are subsequently analyzed using the AMON tool, which 372 integrates three key data sources: KEGG orthology identifiers from identified _Schistosoma mansoni_ 373 metagenome biomarkers (bacteria), KEGG orthology identifiers from the Homo sapiens metabolome (host), 374 and KEGG compound IDs of the differential metabolites obtained from LC/MS Untargeted metabolomics. 375 A Venn diagram analysis determines the origin of compounds by comparing metabolite presence across 376 bacterial and host metabolomes, distinguishing which metabolites are uniquely microbial, host-derived, or 377 potentially produced by either organism. Finally, MetaboAnalyst 6.0 performs metabolic pathway analysis 378 to provide functional interpretation, revealing which biological pathways are significantly affected. KEGG 379 organism identifiers: 
+
+- 380 <u>T06584 tsg;</u> _T. sanguinis_ MOL361 (Scheme A- _S. mansoni_ related fibrosis); T04113 boa; _B. ovatus_ ATCC 381 8483; T01001 hsa; _Homo sapiens_ (human)  (Scheme C- _S. mansoni_ asymptomatic infection). 
+
+- 382 
+
+- 383 
+
+### 384 **RESULTS** 
+
+- 385 **Gut microbiota determines chronic schistosomiasis outcomes** 
+
+- 386 To mechanistically explore how the gut microbiome might regulate schistosomiasis and 
+
+- 387 its associated immunopathological responses, mice from 2 genetically distinct breeds[25] 
+
+- 388 were used , i.e. SPF2 C57BL/6 and  SPF1 C57BL/6. These animals were percutaneously 
+
+- 389 infected with a low dose of 35 _S. mansoni_ cercaria and monitored until they reached 
+
+- 390 experimental endpoint as described in methods sections. An increased susceptibility of 
+
+- 391 the SPF2 C57BL/6 when compared to SPF1 C57BL/6 was observed to chronic 
+
+- 392 schistosomiasis (Figure 1). Specifically, our findings revealed premature mortality among 
+
+- 393 SPF2 C57BL/6 ( _P_ ≤ 0.01) (Figure 1A), despite similar egg burdens in livers (Figure 1B) 
+
+- 394 and comparable hepatomegaly (Figure 1C). This higher susceptibility of SPF2 C57BL/6 
+
+- 395 was associated with augmented peri-ova granulomatous inflammation in the livers ( _P_ ≤ 396 0.001) (Figures 1D-E). 
+
+17 
+
+- 397 Fecal microbiota transfer (FMT) by transient co-housing of a group of susceptible strain 
+
+- 398 (SPF2-CH C57BL/6) with a group of resistant strain (SPF1-CH C57BL/6) prior to chronic 
+
+- 399 schistosomiasis infection (Figure 1F) rescued the susceptible group (SPF2-CH C57BL/6) 
+
+- 400 from premature mortality without increasing susceptibility in the formerly resistant SPF1- 
+
+- 401 CH C57BL/6 animals (Figure 1G). Liver histology revealed a significant reduction of the 
+
+- 402 peri-ova granulomatous inflammation in SPF2-CH C57BL/6 when compared to the non- 
+
+- 403 co-housing SPF2-C57BL/6 (Figure 1H). Notably, SPF1-CH C57BL/6 did not show 
+
+- 404 increased peri-ova inflammation in livers when compared to the resistant non-co-housing 
+
+- 405 SPF1-C57BL/6 (Figure 1I). 
+
+18 
+
+406 
+
+
+
+407 **Figure 1. Transfer of the gut microbiome by transient co-housing with resistant mice rescues** 408 **susceptible mice from chronic schistosomiasis morbidity and mortality.** ( **A** ) Survival curves of _S._ 409 _mansoni_ -infected SPF1 C57BL/6 and SPF2 C57BL/6 mice. SPF1 C57BL/6, n = 10; SPF2 C57BL/6, n = 10. 410 ( **B** ) Quantification of egg burdens from livers from culled animals during the follow-up. ( **C** ) Liver weight 411 indexes after death during the 30 weeks follow up. The p-values were determined in B and C using Mann 412 Whitney U test. ( **D** ) Image scans of H&E-stained liver sections from chronic _S. mansoni_ -infected mice (scale 
+
+19 
+
+2 413 bar = 100 µm). ( **E** ) Computed measurements of granulomas (mm ) surrounding trapped _S. mansoni_ eggs 414 observed in the liver tissues of chronically infected SPF1 C57BL/6 (n = 10 mice for 100 granulomas 415 measured), and SPF2 C57BL/6 (n = 10 mice for 100 granulomas measured) mice. p-values were 416 determined using the Student’s t test.  ( **F** ) Experimental layout for co-housing SPF1 C57BL/6N and SPF2 417 C57BL/6J mice for 7 days prior to _S. mansoni_ infection. This was done by placing mice from each group at 418 a 1:1 ratio in the same cage i.e. 4 x SPF1 C57BL/6 + 4 x SPF2 C57BL/6 into a typical 8-mice cage. The 419 mice were housed together for 7 days to allow enough time for microbial reprograming/acclimatization in 420 each group. This was then followed by a low dose infection of 35 _S. mansoni_ infection. ( **G** ) Survival curve 421 of _S. mansoni_ -infected SPF1 C57BL/6, SPF2 C57BL/6, SPF1-CH C57BL/6 (SPF1 C57/BL6 mice co422 housed with SPF2 C57/BL6 mice) and SPF2-CH C57BL/6 mice (SPF2 C57/BL6 mice co-housed with SPF1 423 C57/BL6 mice). SPF1 C57BL/6, n = 10; SPF2 C57BL/6, n = 10; SPF1-CH C57BL/6, n = 10; SPF2-CH 424 C57BL/6J, n = 10. p-values were determined using log-rank test for G. ( **H** ) Image scans of H&E-stained 425 liver sections from chronic _S. mansoni_ -infected mice after the co-housing experiment (scale bar = 100 µm). 2 426 ( **I** ) Computed measurements of granulomas (mm ) surrounding trapped _S. mansoni_ eggs observed in the 427 liver tissues of chronically infected mice (n = 10 mice for 100 granulomas measured for each group). p- 428 values were determined using ANOVA followed by Bonferroni correction for multiple comparisons. All 429 figures are representatives from two or more independent experiments with two batches of distinct mouse 430 breeds. Data are presented as means ± SEM. *, p≤0.05; ***, p≤0.01; ****, p≤0.001. ns; non-significant. 
+
+431 
+
+### 432 **_S. mansoni_ -infection and associated liver pathology consensually alters the gut** 
+
+### 433 **microbiome of school-aged children living in endemic areas** 
+
+- 434 To clinically translate the regulatory role of the gut microbiome in chronic schistosomiasis, 435 as suggested by our preclinical outcomes, we recruited school-aged children (SAC), aged 
+
+- 436 7 to 16 years old, from the _S. mansoni_ -endemic rural areas of Bokito, Cameroon, to 
+
+- 437 undergo a staircase selection procedure of gut microbial typing (Figure 2). 
+
+- 438 
+
+20 
+
+439 
+
+
+
+440 **Figure 2: Experimental design of Human Study -  the Maquisard cohort.** 1002 school-aged children 441 were screened in a rural area of Cameroon centre region endemic for _S. mansoni_ . Questionnaires were 442 administered for collection of basic socio-demographical data and stool samples were collected twice over 443 a 5 days period for colposcopy by Kato Katz technique to identify egg-positive participants (KK+) and egg444 negative participants (KK-). Abdominal ultrasonography was performed on consenting SAC and classified 445 as presenting with liver fibrosis traits (Image pattern score ≥ 2, i.e. US+) or with no definitive signs of liver 446 fibrosis (Image Pattern score =0). Blood and stool samples from participants further consenting were 447 screened for additional infections such as hepatitis B virus (HBV), hepatitis C virus (HCV) and soil448 transmitted helminth (STH) and excluded from the study when found positive for any of these. From the 449 remaining SAC, clusters were classified as presenting with _S. mansoni_ eggs in the stools (KK+) or not (KK450 ) and/or presenting with traits of liver fibrosis (US ≥ 2, i.e. US+) or with no signs of liver image pattern 451 alterations (US=0 i.e. US-) to define 4 clusters i.e. KK+US+, KK+US-, KK-US+ and KK-US-. Ten 452 representative SAC per cluster were selected with similar age and gender distribution across the 4 clusters 
+
+21 
+
+- 453 and their stool samples were used for DNA isolation and shotgun metagenomics sequencing for 454 comparative assessment of the gut microbial profiles between clusters. 
+
+- 455 
+
+- 456 Selected SAC were clustered in groups according to the selection protocol that separated 
+
+- 457 egg-excreting individuals i.e. infected (KK+) from non-excreting individuals i.e. non- 
+
+- 458 infected (KK-). Children were further separated based on liver texture (indicative of liver 
+
+- 459 fibrosis), using an image pattern score and following the WHO Niamey protocol [26] into 
+
+- 460 two sub-groups: (1) Those with altered liver texture (liver fibrosis) who had an image 
+
+- 461 pattern score of at least 2 (US+) or (2) Those without signs of liver fibrosis who had an 
+
+- 462 image pattern score of 0 (US-). Overall, a composite of 4 different clusters defined based 
+
+- 463 on the infectious status (KK+, KK-) and the pathology status (US+, US-) was obtained i.e. 
+
+- 464 KK+US+ ( _S. mansoni_ -infected and presenting with liver fibrosis), KK+US- ( _S. mansoni_ - 
+
+- 465 infected and with no signs of liver fibrosis), KK-US+ ( _S. mansoni_ -egg negative and 
+
+- 466 presenting with liver fibrosis) and KK-US- ( _S. mansoni_ -egg negative and with no signs of 467 liver fibrosis). 
+
+- 468 For the discovery phase, a subset of 40 age/gender-matched participants (10 participants 469 per cluster) was selected across the four clusters (Figure 2) and whole genome shotgun 
+
+- 470 metagenomics sequencing of the gut microbial populations was performed for discovery 
+
+- 471 of microbial signatures (Table S1and Supplementary Material 1). 
+
+- 472 
+
+- 473 
+
+- 474 
+
+22 
+
+475 **Table S1** : **Characteristics of the selected participants for the discovery phase by whole genome** 
+
+476 **shotgun metagenomics sequencing.** 
+
+477 
+
+
+
+478 KK(+): Kato katz positive ( _S. mansoni_ eggs-positive); KK(-): Kato Katz negative ( _S. mansoni_ eggs479 negative); US(+): Positive for ultrasonography (clearly defined hepatic fibrosis); US(-): Negative for 480 ultrasonography (No hepatic fibrosis); BMI: Body Mass Index; PPF: Periportal fibrosis; SD: standard 481 deviation; Freq: Frequency; n: number; PPF: Periportal fibrosis; NA: Not applicable. 
+
+482 
+
+483 Metagenomics analyses identified a total of 3490 taxa spanning 4 kingdoms, 42 phyla, 484 64 classes, 118 orders, 238 families, 710 genera, and 2313 species. Among these, 485 Bacteria were the most represented kingdom across samples (Figure 3A), with Firmicutes 
+
+486 and Bacteroidetes emerging as the dominant phyla (Figure 3B). At the species level, the 
+
+487 top 10 taxa across the four clinical phenotypes included _Prevotella copri_ , 
+
+23 
+
+488 _Faecalibacterium prausnitzii_ , _Eubacterium rectale_ , _Prevotella_ sp. CAG_520, _Prevotella_ 489 sp. AM42_24, _Prevotella_ sp. 885, _Roseburia inulinivorans Prevotella stercorea_ , 
+
+490 _Roseburia intestinalis_ and _Phascolarctobacterium succinatutens_ (Figure 3C) _._ 
+
+491 
+
+24 
+
+492 
+
+
+
+25 
+
+493 **Figure 3: Compositional analysis of the gut microbiome by clinical phenotype in SAC from** **_S._** 494 **_mansoni_ -endemic area** . Relative abundance of gut microbial Kingdoms ( **A** ), Phyla ( **B** ), and Species level 495 ( **C** ) among the four clinical phenotypes. Colours of rectangles correspond to the taxa in the legend. ( **D** ) 496 Alpha diversity (Shannon diversity index) among the four clinical phenotypes at [shown as bar graphs]. ( **E** ) 497 Principal Coordinates Analysis (PCoA) based on Bray–Curtis distance. Data points in different shapes and 498 colours represent for individuals in different phenotypic clusters. **(F, G** ) Linear Discriminant Analysis bar 499 plots showing biomarkers whose LDA scores are greater than pre-set value (default value: 2, _P_ < 0.05) 500 between egg-positive cluster (KK+US-) and egg-negative cluster (KK-US-) as determinants of _S. mansoni_ 501 infection for ( **F** ) and Egg-positive & liver fibrosis positive cluster (KK+US+) and Egg-positive & Liver fibrosis 502 negative cluster (KK+US-) as determinants of liver fibrosis during _S. mansoni_ infection for ( **G** ). 
+
+- 503 
+
+- 504 Shannon diversity index revealed a modest decrease in microbial diversity at the species 
+
+- 505 level across the four cluster (median values: KK+US+, 2.782; KK+US-,2.884; KK- 
+
+- 506 US+,2.835; KK-US-, 2.893), although the differences were not statistically significant 
+
+- 507 (Figure 3D; _P_ = 0.596). In contrast, principal coordinates analysis (PCoA) based on Bray- 
+
+- 508 Curtis distances (Figure 3E, _P_ = 0.0005) demonstrated clear clustering of sample into 
+
+- 509 four distinct groups. The greatest divergence was observed between KK+US+ and KK- 
+
+- 510 US- clusters, highlighting pronounced differences in gut microbiome composition 
+
+- 511 between _S. mansoni_ -infected individuals with liver fibrosis and uninfected controls. 
+
+- 512 KK+US- and KK-US+ clusters formed distinct yet partially overlapping profiles, potentially 
+
+- 513 reflecting transitional microbial states. Together, these findings support the presence of 
+
+- 514 phenotype-specific microbial signatures. 
+
+- 515 To deeply explore gut microbial community changes that might occur during infection 
+
+- 516 and/or at the onset of infection-related liver fibrosis, two distinct comparisons were 
+
+- 517 conducted:  KK-US- vs KK+US- (Figure 3F) and KK+US- vs KK+US+ (Figure 3G). Linear 
+
+- 518 discriminant effect size analysis (LefSe, Figures 3F & 3G) revealed significant and 
+
+26 
+
+- 519 biological relevant dissimilarities between clusters _adj P_ < 0.05; logFC > 2). Infection- 
+
+- 520 enriched taxa included _Ruminococcus_ sp _., Lactococcus virus_ and _Brachyspira_ sp., while 
+
+- 521 infection-depleted taxa comprised _Bacteroides vulgatus, Candidatus Gastranaeorphilales_ 
+
+- 522 _bacterium, Parabacteroides distasonis, Bacteroides ovatus, Bacteroides dorei_ and 
+
+- 523 _Odoribacter splanchnicus_ (Figure 3F). In _S. mansoni_ -infected individuals with liver 
+
+- 524 fibrosis, species such as _Rothia mucilaginosa, Turicibacter sanguinis, Veillonella atypica,_ 
+
+- 525 _Veillonella infantium, Lactococcus petaurid,_ and _Holdemanella biformis_ were enriched, 
+
+- 526 whereas _Roseburia hominis_ and _Clostridium disporicum_ were depleted (Figure 3G). 
+
+- 527 These findings indicate that distinct abundances of 17 candidate gut microbial species 
+
+- 528 are associated with _S. mansoni_ infection and the resulting liver fibrosis, demonstrating a 529 consistent pattern across genetically diverse individuals. 
+
+- 530 
+
+- 531 
+
+- 532 **Two gut bacterial species as reliable biomarkers of** **_S. mansoni_ infection and** 533 **associated liver fibrosis in Humans** 
+
+- 534 We next evaluated the accuracy and stability of the 17 candidate microbial biomarkers 
+
+- 535 associated with _S. mansoni_ infection and liver fibrosis (Figures 3F & 3G) by quantified the 
+
+- 536 abundance of these microbial candidate by targeted qPCR-based quantification in stool 
+
+- 537 DNA samples from an independent validation cohort of age- and gender-matched SAC 
+
+- 538 (KK+US+, n = 7; KK+US-, n=9; KK-US-, n=11; Table S2 and Supplementary Material 2). 
+
+- 539 
+
+- 540 
+
+- 541 
+
+27 
+
+542 **Table S2** : **Characteristics of the selected participants for the validation phase by species-specific** 
+
+543 **real-time quantitative PCR.** 
+
+
+
+544 545 KK(+): Kato katz positive ( _S. mansoni_ eggs-positive); KK(-): Kato katz negative ( _S. mansoni_ eggs-negative); 546 US(+): Positive for ultrasonography (clearly defined hepatic fibrosis); US(-): Negative for ultrasonography 547 (No hepatic fibrosis); BMI: Body Mass Index; PPF: Periportal fibrosis; SD: standard deviation; Freq: 548 Frequency; n: number; PPF: Periportal fibrosis; NA: Not applicable. 
+
+549 
+
+550 Species-specific primers (Table S3) were designed and optimized for single-band 551 amplification with efficiencies of 87-105% and normalized to 16srRNA as a bacterial 
+
+28 
+
+552 housekeeping gene to relatively quantify bacterial abundance in normalized amounts of 
+
+- 553 stool DNA between participants and groups (as reported [27]). 
+
+554 
+
+555 **Table S3** : **Microbial species-specific primers used for qPCR-based quantification of the candidate** 
+
+- 556 **microbes in stool DNA samples for validation.** Amplification optimal annealing temperature and qPCR 
+
+557 efficiency values are provided. 
+
+
+
+558 
+
+559 
+
+29 
+
+- 560 Species-specific qPCR quantification was consistent with metagenomic sequencing for 
+
+- 561 two gut microbial species, which emerged as robust biomarkers of gut microbiome 
+
+- 562 alterations during schistosomiasis (Figure 4). _B. ovatus_ maintained its infection- 
+
+- 563 associated profile, showing a significant reduction in infected SAC compared to 
+
+- 564 uninfected controls ( _P_ = 0.01; Figures 4A & 4B). Conversely, _T. sanguinis_ exhibited a 
+
+- 565 fibrosis-associated profile, with significantly increased abundance in infected SAC with 
+
+- 566 liver fibrosis compared to those without liver fibrosis ( _P_ = 0.02) (Figures 4C & 4D, and 
+
+- 567 Supplementary Material 3). Species-specific qPCR-based quantification did not confirm 
+
+- 568 significant abundance changes for 15 of the candidate microbes initially identified by 
+
+- 569 metagenomics sequencing at the discovery phase (Figure S2). Although some bacterial 
+
+- 570 taxa showed trends consistent with the discovery shotgun metagenomics dataset, these 
+
+- 571 did not reach statistical significance, likely reflecting reduced effect sizes in the validation 
+
+- 572 cohort. 
+
+- 573 
+
+30 
+
+574 
+
+
+
+575 **Figure S2** : **qPCR-based validation of candidate biomarking gut microbes on a second cohort of** 576 **SAC.** Upper panels represent the relative abundance of the microbes previously identified by 577 metagenomics sequencing as differentially represented between healthy (KK-US-) and infected SAC 
+
+31 
+
+578 (KK+US-) without liver fibrosis i.e. **A.** pro-infection candidate biomarkers: ( _Ruminococcus sp CAG 330_ ; 579 _Brachyspira sp CAG 700_ ); **B.** Anti-infection candidate biomarkers: ( _Bacteroides vulgatus; Candidatus_ 580 _gastranaerophilales Bacterium HUM9; Parabacteroides distasonis; Bacteroides dorei; Odoribacter_ 581 _splanchnicus_ ).  Lower panels represent the relative abundance of the microbes previously identified by 582 metagenomic sequencing as differentially represented between _S. mansoni_ -infected (KK+US-) and infected 583 with liver fibrosis SAC (KK+US+) **C** . Pro-fibrosis candidate biomarkers: ( _Rothia mucilaginosa; Veillonella_ 584 _atypica; Veillonella infantum; Lactococcus petauri; Holdemanella biformis_ ); **D.** Anti-fibrosis candidate 585 biomarkers: ( _Roseburia hominis; Clostridium disporicum_ ). Validation qPCR were done with species-specific 586 primers on a second subset of stool DNA from SAC termed validation cohort. 
+
+- 587 
+
+- 588 To exclude confounding effects of concomitant infections [28] we assessed _B. ovatus_ and 
+
+- 589 _T. sanguinis_ relative abundance of in stool DNA from SAC with malaria, hepatitis, or soil- 
+
+- 590 transmitted helminthiases (Figures 4E & 4F).  Neither condition significantly altered _B._ 
+
+- 591 _ovatus_ levels ( _P_ = 0.24; Figure 4E) as observed with _S. mansoni_ infection. Likewise, 
+
+- 592 enrichment of _T. sanguinis_ was observed only in _S. mansoni_ -associated liver fibrosis, but 
+
+- 593 not in fibrosis linked to other infections. Taken together, these results suggested that the 
+
+- 594 two identified gut microbial changes are specific to _S. mansoni_ infection ( _B. ovatus_ ) and 
+
+- 595 _S. mansoni_ -associated associated liver fibrosis ( _T. sanguinis_ ). 
+
+- 596 Using the qPCR quantification data from validation cohort, we generated the Receiver 
+
+- 597 Operating Characteristic curve to assess the predictive accuracy of _B. ovatus_ and _T._ 
+
+- 598 _sanguinis_ .  Both biomarkers showed strong performance, with AUC values of 0.78 for _B._ 
+
+- 599 _ovatus_ (Figure 4G) and 0.82 for _T. sanguinis_ (Figure 4H). These findings highlight their 
+
+- 600 clinical potential as robust biomarkers of schistosomiasis infection and associated 601 morbidity in SAC. 
+
+32 
+
+
+
+602 
+
+33 
+
+603 **Figure 4: Validation of** **_Bacteroides ovatus_ and** **_Turicibacter sanguinis_ as biomarkers of** **_S. mansoni_** 604 **infection and/or liver pathology by qPCR on a secondary SAC cohort.** Relative abundance of _B. ovatus_ 605 **(A** ) and gel electrophoresis confirmation of single band product after qPCR ( **B** ) amplification of the target 606 _B. ovatus_ specific gene and housekeeping bacterial 16s rRNA gene. Relative abundance of _T. sanguinis_ 607 ( **C)** and gel electrophoresis confirmation of single band product after qPCR ( **D** ) amplification of the target 608 _T. sanguinis_ specific gene and housekeeping bacterial 16s rRNA gene. **(E** ) Assessment of disease 609 specificity of gut levels of _B. ovatus_ as biomarker of _S. mansoni_ infection in settings of other infections with 610 malaria, hepatitis and/or STH. ( **F** ) Assessment of disease specificity of gut levels of _T. sanguinis_ as 611 biomarker of _S. mansoni_ infection-associated liver fibrosis in settings of liver fibrosis associated with other 612 diseases i.e. malaria, hepatitis and/or STH infections. ( **G** ) Diagnostic performance of gut microbial levels of 613 _B. ovatus_ for _S. mansoni_ infection in SAC. ( **H** ) Diagnostic performance of gut microbial levels of _T. sanguinis_ 614 for _S. manson_ i-associated liver fibrosis among _S. mansoni_ infected SAC. ROC:  Receiver Operating 615 Characteristic; AUC: Area Under the Curve; CI: Confidence Interval; SAC: School-aged Children; MWM: 616 Molecular Weight Marker; Bp: base pairs; ns= non-significant i.e. p<0.05 
+
+- 617 
+
+### 618 **Comparable metabolomic profiles of** **_S. mansoni_ -infected children and identified** 
+
+### 619 **gut signature microbes** 
+
+- 620 To investigate gut microbiome regulation of schistosomiasis, we analysed the microbial 621 metabolome of identified reliable biomarkers in relation to host plasma metabolites. 
+
+- 622 Untargeted LC/MS metabolomics of SAC from the discovery cohort revealed distinct 
+
+- 623 metabolic signatures associated with _S. mansoni_ infection and associated liver fibrosis 
+
+- 624 (Figure S3, and Supplementary Material 4 and 5). In the infection model (KK+US- vs KK- 
+
+- 625 US-), integration of volcano plot and VIP selections identified 82 high-confidence 
+
+- 626 biomarkers meeting both statistical and multivariate discrimination criteria (Figure S3A- 
+
+- 627 v). In the fibrosis model (KK+US+ vs KK+US-), volcano plot and VIP integration identified 
+
+- 628 33 high-confidence biomarkers (Figures S23-vii, viii). These high-confidence biomarkers 
+
+- 629 represent priority candidates for further investigation through network-based metabolic 
+
+- 630 source attribution. 
+
+34 
+
+631 
+
+
+
+632 **Figure S3. Plasma metabolite changes during schistosomiasis: (A) Infection model (KK+US- vs KK-** 633 **US-).** (i) Volcano plot of plasma metabolite profiles comparing infected without liver fibrosis versus unifected 634 SAC. (ii) PCA - PERMANOVA showed no significant differences ( _P_ = 0.588) between infected without liver 
+
+35 
+
+635 fibrosis (KK+US-) and healthy control group (KK-US-). **(iii)** PLS-DA distinguished infected SAC without liver 636 fibrosis from controls. **(iv)** VIP analysis highlighted 15 key metabolites (VIP scores >1.5) **(v)** Venn diagram 637 showed overlap between volcano and VIP-selected features (185 metabolites). **(B) Fibrosis model** 638 **(KK+US+ vs KK+US-)** . (vi) Volcano plot of plasma metabolite profiles comparing SAC infected with liver 639 fibrosis (KK+US+) versus infected without liver fibrosis (KK+US-). (vii) PCA - PERMANOVA showed no 640 significant differences (P = 0.433) in plasma metabolite changes between the two groups (viii) PLS-DA 641 distinguished fibrosis cases from non-fibrosis infections. (ix) VIP analysis highlighted 15 key metabolites 642 (VIP scores >1.5). (x) Venn diagram showed overlap between volcano and VIP-selected features (169 643 metabolites). The intensity of the colored boxes on the right represents the relative abundance of the 644 corresponding metabolite in each group. 
+
+- 645 
+
+- 646 Reasoning that the identified high-confidence biomarkers could be produced by the 
+
+- 647 human host, commensal microbes or the both, we extended our framework to  plasma 
+
+- 648 metabolites, partitioned by predicted origin using  AMON analysis tool to refine organism- 
+
+- 649 specific metabolic interplay[24] (Figure S4). In the _S. mansoni_ infection model, 82 
+
+- 650 metabolic peaks yielded 1,961 metabolic features (Figure S4A), of which 250 were 
+
+- 651 uniquely attributable to _B. ovatus_ (gene set 1), 1,166 to the human host (gene set 2), and 
+
+- 652 499 shared between human host and _B. ovatus_ . In _S. mansoni_ -associated liver fibrosis,33 
+
+- 653 peaks corresponded to 1,867 metabolic features (Figure S4B), including 184 exclusives 
+
+- 654 to _T. sanguinis_ , 1,274 human host-derived, and 391 shared. An additional 18 metabolic 
+
+- 655 features fell outside the predicted origin, suggesting alternative sources such as diet, 
+
+- 656 environment, or uncharacterized microbial activity. To investigate the metabolic interplay 
+
+- 657 between gut microbes and the host during _S. mansoni_ infection and its associated liver 
+
+- 658 fibrosis, we performed KEGG-based pathways analysis on metabolites predicted to 
+
+- 659 originate exclusively from _B. ovatus_ and _T. sanguinis_ as well as those attributed solely to 
+
+- 660 host in each context (Figure S4, [24, 29]). 
+
+36 
+
+661 
+
+
+
+662 **Figure S4** . **Venn Diagram illustrating overlaps in compound sets following AMON analysis. (A)** The 663 Venn diagram displays overlaps among compound sets potentially generated by _Bacteroides ovatus_ (gene 664 set 1), Homo sapiens (gene set 2), both, and the measured metabolites in KK+US- and KK-US- plasma 665 groups. Totally, 1961 compounds were measured form plasma metabolomics analysis. Predicted partitions 666 include: 250 compounds uniquely attributable to _B. ovatus_ , 1,166 to the host, 499 to both organisms 667 (indicative of shared metabolic pathways), and 46 compounds uniquely present among measured 668 metabolites but not predicted by either gene set, pointing to alternative origins. **(B)** The Venn diagram 669 depicts overlaps among compound sets potentially attributable to _Turicibacter sanguinis_ (gene set 1), _Homo_ 670 _sapiens_ (gene set 2), both, and the total pool of metabolites actually measured in the plasma by untargeted 671 LC/MS with KEGG annotation (distinguishing KK+US+ from KK+US- samples). The analysis focuses on 672 compounds present in the measured metabolite list submitted, integrating gene set predictions to enable 673 pathway analysis. The segment labeled “Compounds measured” represents the full set of detected plasma 674 metabolites (n = 1,867), comprising those solely produced by gene set 1 (184), those overlapping with gene 675 set 1 and gene set 2 (391), those specific to gene set 2 (1,274), and those unique to the measured set but 676 not predicted by either gene set (18), the latter possibly indicating environmental, dietary, or unknown 677 microbial sources. 
+
+37 
+
+- 678 In the infection model, _B. ovatus_ contributed 250 exclusive metabolic features with broad 
+
+- 679 enrichment across core metabolic pathways (Figure 5A). The most enriched pathway was 
+
+- 680 purine metabolism, which remained dominant (52/70 matched, _p_ = 1.18 × 10⁻18, impact 
+
+- 681 = 0.95). Additional highly enriched pathways included glycolysis/gluconeogenesis (p = 
+
+- 682 2.38 × 10⁻¹⁰, impact = 0.89), and lipoic acid metabolism ( _p_ = 2.91 × 10⁻¹⁰, impact = 0.87). 
+
+- 683 Other pathways of significant enrichment encompassed arginine biosynthesis ( _p_ = 1.58 × 
+
+- 684 10⁻⁷, impact = 1.0), glyoxylate and dicarboxylate metabolism ( _p_ = 2.12 × 10⁻⁷, impact = 
+
+- 685 0.79), and the tricarboxylic acid (TCA) cycle ( _p_ = 3.70 × 10⁻⁷, impact = 0.72). 
+
+686 
+
+38 
+
+687 
+
+
+
+688 **Figure 5: Comparative microbiome/host-specific metabolic pathway analyses.** (A) _B. ovatus_ pathway 689 analysis, (B) Host-Exclusive Metabolic Pathways During Asymptomatic _S. mansoni_ Infection ( _Infection_ 690 Model), (A, B) The size and colour intensity of dots represent the magnitude of enrichment and statistical 691 significance, respectively. (C) Heatmaps showing the _p_ -values associated with both corresponding pathway 692 enrichment analyses with KEGG pathways. The first column is respectively p-values for enrichment of 693 KEGG pathways in compounds that were detected via untargeted LC/MS of plasma and predicted 694 generated by members of the fecal microbiome _(Bacteriodes ovatus) (left column) and the human host_ 695 _(right column)._ (D) Individual metabolites analysis. 
+
+696 
+
+697 
+
+39 
+
+- 698 Carbohydrate-related pathways such as starch and sucrose metabolism ( _p_ = 3.90 × 10⁻⁶, 
+
+- 699 impact = 0.99) and fructose and mannose metabolism (p = 3.73 × 10⁻⁶, impact = 0.97) 
+
+- 700 were also significantly enriched (Table S4 and Supplementary Material 6). Individual 
+
+- 701 metabolites analysis from _B. ovatus_ (Figure 5D) revealed significant decreases in 
+
+- 702 hypoxanthine ( _p_ = 0.049), L-arginine ( _p_ = 0.042) and pyruvaldehyde ( _p_ = 0.024), 
+
+- 703 alongside an increase in L-Dopa (p = 0.09). 
+
+#### 704 **Table S4.** **_B. ovatus_ pathway analysis showing the top 10 enriched pathways** 
+
+705 
+
+
+
+- 706 KEGG-based pathways analysis of the184 metabolic features attributed exclusively to _T._ 
+
+- 707 _sanguinis_ revealed significant enrichment of nucleotide metabolism (Figure 6). Purine 
+
+- 708 metabolism emerged as the top enriched pathway, with 49 of 70 matched, a highly 
+
+- 709 significant _P_ =1.6137E-21 and the highest impact score (0.96). Pyrimidine metabolism 
+
+- 710 was also strongly enriched (28/29 matches, _P_ = 5.0636E-13, impact = 0.82). 
+
+- 711 Carbohydrate-related pathways showed marked enrichment. Galactose metabolism 
+
+- 712 (20/27 matches, _P_ = 5.4967E-10, impact = 0.68) and glycolysis/gluconeogenesis (19/26 
+
+- 713 matches, _P_ = 2.2544E-09, impact = 0.80) were significantly impacted. Starch and sucrose 
+
+40 
+
+- 714 metabolism also reached significance ( _P_ = 1.1715E-06) with the highest possible impact 715 score (1.0). 
+
+- 716 Folate-associated pathways were consistently enriched. Both folate biosynthesis (18/27 
+
+- 717 matches, _P_ = 6.0897E-08, impact = 0.85) and the one-carbon pool by folate (16/26 
+
+- 718 matches, _P_ = 1.7348E-06) were significantly perturbed. Lipid metabolism was also 
+
+- 719 affected, with glycerolipid metabolism (13/16 matches, _P_ = 1.1121E-07) showing strong 
+
+- 720 enrichment. 
+
+721 
+
+41 
+
+722 
+
+
+
+723 **Figure 6. Comparative microbiome/host-specific metabolic pathway analyses: (A)** _T. sanguinis_ 724 pathways analysis, **(B)** Host-exclusive metabolic pathways during _S. mansoni_ -associated liver fibrosis 725 ( _Liver fibrosis_ Model). **(A, B)** The size and color intensity of dots represent the magnitude of enrichment 726 and statistical significance, respectively. **(C)** Heatmaps showing the _p_ -values associated with both 727 corresponding pathway enrichment analyses with KEGG pathways. The first column is respectively p- 728 values for enrichment of KEGG pathways in compounds that were detected via untargeted LC/MS of 729 plasma and predicted generated by members of the fecal microbiome _(T. sanguinis)_ (left column) and the 730 human host (right column). 
+
+731 
+
+42 
+
+732 Finally, amino acid metabolism was represented by alanine, aspartate, and glutamate 
+
+- 733 metabolism (16/28 matches, _P_ = 6.8279E-06) (Table S5 and Supplementary Material 7). 
+
+- 734 
+
+- 735 **Table S5.** **_T: sanguinis_ pathway analysis showing the top 10 enriched pathways** 
+
+736 
+
+
+
+- 737 Collectively, these findings demonstrate that Exclusive metabolic features from _B. ovatus_ 
+
+- 738 and _T. sanguinis_ span nucleotide, carbohydrate, folate, lipid, and amino acid pathways, 
+
+- 739 highlighting complementary microbial roles in reshaping host metabolism during _S._ 
+
+- 740 _mansoni_ infection and associated liver pathology. 
+
+- 741 
+
+- 742 
+
+### 743 **DISCUSSION** 
+
+- 744 Schistosomiasis remains a major cause of morbidity,  with increasing evidence indicating 
+
+- 745 that its regulation may be influenced by the gut microbiome.[15, 30]. The gut microbiome 
+
+43 
+
+- 746 is composed of a complex and dynamic community of microorganisms that significantly 
+
+- 747 impacts the host’s health both during homeostasis and disease such as 
+
+- 748 schistosomiasis[31]. However, the depth of schistosomiasis regulation by the gut 
+
+- 749 microbiome is still poorly and inconclusively known.  The comprehensive assessment of 
+
+- 750 all reports, making use of fragmented and mutually exclusive pieces of either 
+
+- 751 experimental animal studies [30] or field surveys on humans [15, 30], only agreed, until 
+
+- 752 date, to the fact that schistosomiasis presents with a significant alteration of the structure 753 and composition of the host gut microbiome leading to dysbiosis[15]. 
+
+- 754 To build on this foundational knowledge, we explored the interrelationship between the 
+
+- 755 commensal microbiota, the host, and the parasitic helminth _S. mansoni_ during chronic 756 schistosomiasis through animal and human investigations. First, we demonstrated that a 
+
+- 757 transferable gut microbiota plays a causal role in regulating the pathogenesis of _S._ 
+
+- 758 _mansoni_ in mouse breeds with varying susceptibility to chronic schistosomiasis.  We then 
+
+- 759 found that SAC, despite genetic differences, exhibit gut microbial profiles that are 760 characteristic of either _S. mansoni_ infection or the development of liver fibrosis following 761 the infection. 
+
+- 762 The combination of animal model with human data, effectively addressing several 
+
+- 763 challenges faced by previous research on schistosome-microbiome interactions. [15, 30] 
+
+- 764 [30]. Past studies were confounded by the fact that in the laboratory, animal models, 
+
+- 765 although mechanistically flexible, cannot offer a direct reflection of the human gut 
+
+- 766 microbiome dynamics [16]; and in the field, most human studies do usually rely on non- 
+
+- 767 validated high-throughput sequencing-based investigations on highly variable and 
+
+- 768 superficially phenotyped individuals (age, gender, BMI etc.) [30, 32] that are too unstable 
+
+44 
+
+- 769 to ensure careful inferences and reproducibility. Our approach combines the use of well- 
+
+- 770 controlled mouse breeds with carefully phenotyped age- gender-matched carefully 
+
+- 771 phenotyped human cohorts (repeated stool microscope-based examinations for _S._ 
+
+- 772 _mansoni_ infection status and abdomen ultrasonography for liver pathology), which 
+
+- 773 mitigates of most of the above limitations, enabling a robust appraisal of the gut 
+
+- 774 microbiome’s role during schistosomiasis. Building on this methodological strategy, we 
+
+- 775 have taken existing knowledge a step further by testing 3 postulates to unequivocally 776 address the role of the host gut microbiome during schistosomiasis. 
+
+- 777 
+
+- 778 **<u>Postulate 1: Gut microbiome plays a causal role in regulating schistosomiasis</u>** 
+
+- 779 **<u>pathophysiology, as inspired by literature</u> [33]** .  We made use of the known 
+
+- 780 coprophagic nature of mice [34] to test how FMT, through co-housing [25, 35] of 781 genetically different breeds of mice with differential susceptibility to schistosomiasis, 
+
+- 782 would affect the course of experimental chronic schistosomiasis. Our findings show that 
+
+- 783 susceptible SPF2 C57BL/6 mice became more resistant to _S. mansoni_ infection, after co- 
+
+- 784 housing with resistant SPF1 C57BL/6 mice, confirming the gut microbiome’s causal role 
+
+- 785 in reducing schistosomiasis morbidity. Notably, resistant SPF1 C57BL/6 mice did not 
+
+- 786 become more susceptible, indicating that resistance is mediated by transferable gut 
+
+- 787 microbes, while susceptibility arises from their absence. This unidirectional pheno- 
+
+- 788 conversion strongly argues for resistance to schistosomiasis as being mediated by the 
+
+- 789 presence of (a) specific gut microbe(s) that can be transferred to a recipient host whereas 
+
+- 790 susceptibility, that does not appear to be transferable, to occur as a result of the absence 
+
+- 791 of this(ese) protective microbe(s). These results support the development of  microbiome- 
+
+45 
+
+- 792 based therapeutics [30] for schistosomiasis and highlight the importance of interpreting 
+
+- 793 discrepancies in experimental studies, where genetic identicality may not guarantee 
+
+- 794 consistent susceptibility due to varying husbandry conditions [36, 37]. Establishing a gut 
+
+- 795 microbiome normalization framework is essential for comparability across studies. Future 
+
+- 796 research involving diverse mouse breeds with humanized microbiomes or large human 
+
+- 797 datasets could identify microbes that control schistosomiasis morbidity. Such studies 
+
+- 798 should assess  gut microbial  changes and correlated them with specific microbial profiles, 
+
+- 799 [38, 39]. While environmental factors could explain the increased resistance observed, 
+
+- 800 the controlled husbandry conditions (BSL2 units for small animal experimentation 
+
+- 801 whereby diet, husbandry, light cycles, temperature are all similar for hosted animals kept 
+
+- 802 under individually ventilated cages at the same animal density i.e. 8/cage in our settings) 
+
+- 803 strongly suggest that fecal microbiota transfer (FMT) from coprophagy drives the changes 
+
+- 804 in disease course. Follow-up studied on gut microbial profile changes before and after co- 
+
+- 805 housing would certainly help identify specific microbes responsible for resistance transfer. 
+
+- 806 The differential genetic backgrounds of the tested mouse breeds indicate that FMT can 
+
+- 807 override genetic susceptibility, aligning with findings in other conditions such as type 1 
+
+- 808 diabetes [40-42], autism spectrum disorder[43-45], which further support microbiome809 based therapeutics against schistosomiasis. 
+
+- 810 The associated pathognomonic feature of microbiome regulation was peri-ova 
+
+- 811 granulomatous inflammation, consistent with previous reports that the gut microbiome 
+
+- 812 depletion by antibiotics and anti-mycotics reduced intestinal granuloma development[11]. 
+
+- 813 In fact, the exacerbated liver peri-ova granulomatous inflammation observed in 
+
+- 814 susceptible animals, which improve after co-housing with resistant mice, suggests an 
+
+46 
+
+- 815 immunomodulatory role of the transferable gut microbe(s) on the granulomatous 816 response(s). This is consistent with the established fact that hosts that immunoregulate 
+
+- 817 schistosomiasis-induced inflammatory responses cope better with the disease [4-7]. 
+
+- 818 Identifying these microbes and their produced metabolites and immune pathways will 
+
+- 819 enhance our understanding of microbiome-based strategies against schistosomiasis. 
+
+- 820 To translate these findings into clinical applications,  validating results  in outbred mice 
+
+- 821 or humanized mice is crucial, as they better resemble human genetic and microbiota 
+
+- 822 diversity more closely mimicking the elevated diversity in the human population [46] than 
+
+- 823 inbred mice.  Additionally, using human samples with similar disease phenotype 
+
+- 824 alterations will provide a robust platform for exploring commensals linked to host 
+
+- 825 resistance against infection and pathology. This warranted our next series of 826 investigations in this study and the second postulate. 
+
+- 827 
+
+- 828 **<u>Postulate 2: Specific gut microbe(s) associate significantly and robustly with</u>** 
+
+- 829 **<u>schistosomiasis in humans</u>** . To address, through this postulate, our quest to uncover 
+
+- 830 the role of the gut microbiome during human schistosomiasis, we analyzed gut microbial 
+
+- 831 communities in school-aged children from an endemic area. Study participants were 
+
+- 832 strictly phenotyped and clustered by _S. mansoni_ infection, co-occurring diseases (malaria, 
+
+- 833 hepatitis, STH), and liver fibrosis grade.  Age- gender-matching of the clustered 
+
+- 834 individuals uniquely enabled here the circumvention of hitherto overlooked confounding 
+
+- 835 factors. Altogether, these measures also resulted in a relative cultural compactness of the 
+
+- 836 enrolled participants to ensure comparable feeding habits[47]. Screening involved 
+
+- 837 shotgun metagenomics sequencing of a subset of participants’ DNA samples (discovery 
+
+47 
+
+- 838 cohort), further validated in a second subset (validation cohort) by qPCR and finally 
+
+- 839 confirmed for specificity of candidate gut microbe profiles in participants harboring other 
+
+- 840 concomitant infections (malaria, hepatitis, STH). This is an unprecedentedly stringent 
+
+- 841 staircase approach that does ensure only the most robust and reliable biomarkers 
+
+- 842 consistently appear as significantly different between the clustered participants’ groups 
+
+- 843 of interest. 
+
+- 844 Notably, our study revealed for the first time the depletion of _B. ovatus_ in the gut of _S._ 845 _mansoni_ -infected SAC and an enrichment of _T. sanguinis_ in the gut of _S. mansoni_ - 846 infected SAC that developed liver fibrosis. The uniqueness of our findings likely stems 
+
+- 847 from the stringent enrolment, testing and validation processes compared to previous 
+
+- 848 human studies[15, 30]. Our validation approach excludes biases from age/gender 
+
+- 849 variability, erroneous significant differences from strictly sequencing-based studies and 
+
+- 850 lack of specificity by inclusion of changes due to other infections likely to occur in the 
+
+- 851 studied sites. By ruling out such caveats, gut microbial signature of schistosomiasis and 
+
+- 852 its associated liver fibrosis in SAC is robust, though not necessarily exhaustive. In fact, 
+
+- 853 as the present results are from a limited sampling through a cross-sectional study, it is 
+
+- 854 difficult to completely rule out false negative cases. A larger longitudinal study with similar 
+
+- 855 levels of selection, tracking changes in _S. mansoni_ infection status and liver fibrosis 
+
+- 856 grades change over time, would better address this limitation. 
+
+- 857 Our findings identify _B. ovatus_ as a gut microbe biomarker negatively associated with _S._ 
+
+- 858 _mansoni_ (depletion in _S. mansoni_ -infected SACs). Consistent with that is the fact that the 
+
+- 859 gut health is usually compromised during _S. mansoni_ infections [2, 48], and _B. ovatus_ is 
+
+- 860 known to have a beneficial role in maintaining a healthy gut ecosystem[49]. It helps digest 
+
+48 
+
+- 861 complex carbohydrates, produces short-chain fatty acids (SCFAs) like butyrate, interacts 
+
+- 862 with the immune system while regulating the release of intestinal neurotransmitters[49] 
+
+- 863 such as the elevation of the schistosomicidal neurotransmitter GABA[50]. The reduced 
+
+- 864 abundance of such a gut protective bacterium, with schistosomicidal potential therefore 
+
+- 865 stands to reason as a pathognomonic feature of _S. mansoni_ -infected individuals. Yet, 
+
+- 866 whether depletion of _B. ovatus_ promotes susceptibility of S. mansoni or is actively 867 suppressed by parasites remains unclear. 
+
+- 868 The exciting observation that another gut microbe, _T. sanguinis_ , can reliably help 
+
+- 869 differentiate _S. mansoni_ -infected SAC from _S. mansoni_ -infected SAC presenting with 
+
+- 870 morbidity in the form of liver fibrosis is intriguing and unprecedented in its reach. In fact, 
+
+- 871 _T. sanguinis_ is responsible for several key processes but importantly lipid metabolism[51]. 
+
+- 872 Of note, _T. sanguinis_ fosters bile acid metabolism to release their unconjugated forms[51] 
+
+- 873 which, when accumulating, can contribute to liver damage and fibrosis[52, 53]. This 
+
+- 874 supports its role as a liver fibrosis biomarking bacterium during _S. mansoni_ infection and 
+
+- 875 provides ground to assess the needed steps for its longitudinal / causal validation. Such 
+
+- 876 a confirmation could set the stage for the development thereafter of a novel non-invasive 
+
+- 877 morbidity gut microbial biomarker to reliably monitor the onset/disappearance of liver 
+
+- 878 fibrosis in _S. mansoni_ cases and in so doing help the unequivocal appraisal of elimination 
+
+- 879 of the disease as a public health problem. This bears the prospect of a unique 
+
+- 880 programmatic value as a possible alternative to the sole use of the limited indicator that 
+
+- 881 is the excreted egg burden to reliably monitor the level of schistosomiasis pathology in 882 the field[8]. 
+
+883 
+
+49 
+
+- 884 **<u>Postulate 3: Gut microbiome drives schistosomiasis via systemic metabolic shifts</u>** 885 _B. ovatus_ -derived metabolites, including hypoxanthine, L-arginine, and pyruvaldehyde 886 appear to be associated with _S. mansoni_ infection. Hypoxanthine, is a substrate for 887 efficient purine nucleotide biogenesis[54] and a source of energy for intestinal epithelial 888 cells and enhance the ability of intestinal barrier recovery by decreasing oxygen 889 consumption[55].  During S. _mansoni_ infection, intestinal depletion of _B. ovatus_ lead to 890 significant drop of plasma hypoxanthine levels. This disrupts the energy supply for 891 epithelial cell and weakens the intestinal barrier, driving the intestinal inflammation seen 892 in active _S. mansoni_ infection[56]. L-arginine, a semi-essential amino acid, plays a critical 893 role in immune system through its involvement in polyamine metabolism, T-cell activity 894 and the production nitric oxide (NO). <mark>NO has been associated with the defense against</mark> 
+
+- 895 _<mark>Schistosoma</mark>_ <mark>: in</mark> _<mark>S. mansoni,</mark>_ <mark>it disrupts mitochondrial ultrastructure and aerobic energy</mark> 896 <mark>metabolism[57], while in</mark> _S. japonicum_ , it inhibits mitochondrial respiration, reducing worm 897 survival and  egg production[58]. During _S. mansoni_ infection, intestinal depletion of _B._ 898 _ovatus_ and the resulting drop in plasma L‑arginine compromise host immunity, increasing 899 susceptibility and promoting parasite persistence. Pyruvaldehyde (methylglyoxal/2900 oxopropanal) is a byproduct of cellular metabolism implicated in chronic diseases such 901 as diabetes, neurodegenerative disorders (Alzheimer and Parkinson diseases), and 902 cardiovascular diseases. In _S. mansoni_ , elevated pyruvaldehyde impairs parasite viability 
+
+- 903 by disrupting protein function, damaging DNA, and compromising essential processes 
+
+- 904 like replication, protein synthesis and energy production. Consistent with intestinal _B._ 905 _ovatus_ depletion, plasma pyruvaldehyde levels drop significantly during _S. mansoni_ 906 infection. 
+
+50 
+
+- 907 Conversely, _T. sanguinis_ displays a focused, high-impact metabolic profile, with 908 significantly enrichment in purine and pyrimidine metabolism. Consistently elevated 909 pathway impact scores highlight profound disruption of specific metabolic networks. Such 
+
+- 910 robust profiles likely drive  metabolic competition and stress that exacerbates fibrotic 
+
+- 911 responses[59], whereas broader metabolic versatility with extensive host integration 
+
+- 912 supports complementation that maintains commensal homeostasis during parasitic 913 infection[60-62]. 
+
+- 914 In _S mansoni_ infection-associated liver fibrosis, reduced L-cysteine links _T. sanguinis_ 915 activity to fibrotic progression via disrupted bile acid-taurine fuels bile acid conjugation in 
+
+- 916 hepatocytes[63]. However, _T. sanguinis_ strains possess bile salt hydrolase activity that 
+
+- 917 deconjugates taurine-conjugated bile acids[51], liberating free taurine and unconjugated 
+
+- 918 bile acids in the intestinal lumen[64], and creating a futile cycle: hepatic L-cysteine is 919 repeatedly consumed for taurine  resynthesis, depleting hepatic L-cysteine reserves. This 
+
+- 920 depletion cascades into disturbing liver fibrosis by bile acids homeostasis and 921 cysteine/glutathione metabolism through FXR-mediated suppression of cysteine 
+
+- 922 dioxygenase 1 (CDO1)[65, 66]. Indeed, schistosomiasis infection disrupts FXR signaling 
+
+- 923 and bile acid homeostasis, with FXR deficiency exacerbating liver damage in _S._ 
+
+- 924 _japonicum_ -infected mice[67]. L-cysteine is the rate-limiting substrate for glutathione 
+
+- 925 (GSH) synthesis[68], and its depletion impairs antioxidant defenses against oxidative 
+
+- 926 stress in chronic schistosomiasis[69]. Glutathione deficiency further disrupts hepatic lipid 
+
+- 927 metabolism, lowering the expression of lipogenic regulators such as SREBP-1c and 
+
+- 928 triglyceride synthesis[70], contributing to the lipid metabolic alterations documented in 
+
+- 929 schistosomal liver fibrosis. The observed L-cysteine reduction in _S. mansoni_ infection - 
+
+51 
+
+- 930 associated liver fibrosis emerges as a convergent metabolic signature linking _T. sanguinis_ 
+
+- 931 activity with bile acid modification, impaired antioxidant capacity, dysregulated lipid 932 metabolism, and fibrogenic progression. 
+
+- 933 Significant enrichment of purine and pyrimidine metabolism in _T. sanguinis_ -specific 
+
+- 934 metabolites positions nucleotide metabolism as a central axis linking gut microbiome 
+
+- 935 composition to liver fibrosis in schistosomiasis. Near-maximal pathway impact scores 
+
+- 936 highlight profound disruption of nucleotide homeostasis with direct relevance to 
+
+- 937 fibrogenesis. Hepatic stellate cell activation and transdifferentiation into myofibroblasts 
+
+- 938 requires abundant nucleotide precursors for DNA synthesis, creating competition 939 between bacterial replication and host tissue repair[59, 71, 72]. Likewise,, immune 940 responses to _S. mansoni_ infection-including granuloma formation and Th2 polarization - 
+
+- 941 depend on lymphocyte clonal expansion, which may be impaired by bacterial 
+
+- 942 consumption of nucleotide precursors[4, 59, 73-75]. Extracellular purines also act as 
+
+- 943 signalling molecules via purinergic receptors (P2X, P2Y, adenosine receptors), with ATP 
+
+- 944 driving pro-inflammatory responses and adenosine exerting context-dependent pro- or 
+
+- 945 anti-fibrotic effects[76, 77]. Perturbation of this network by _T. sanguinis_ may shift the 
+
+- 946 ATP/adenosine balance toward pro-fibrotic signalling[78], consistent with elevated 
+
+- 947 expression of Purine/pyrimidine in plasma metabolome and prior evidence linking 
+
+- 948 nucleotide metabolism disturbances to fibrosis[79]. Furthermore, the L‑cysteine–taurine– 
+
+- 949 bile acid axis and nucleotide metabolism are interlinked: glutathione, synthesized from 
+
+- 950 L‑cysteine, protects DNA integrity during stellate cell proliferation. Thus, concurrent 
+
+- 951 L‑cysteine depletion and nucleotide metabolism perturbation by _T. sanguinis_ represent 
+
+52 
+
+- 952 synergistic metabolic stress that amplifies fibrogenic progression in chronic 953 schistosomiasis. 
+
+- 954 Analysis of host-specific metabolites revealed consistent enrichment in primary bile acid 
+
+- 955 biosynthesis, glycosphingolipid biosynthesis, arachidonic acid metabolism, and 
+
+- 956 cytochrome P450-mediated xenobiotic metabolism across both comparison schemes, 957 validating AMON's accuracy in distinguishing eukaryotic metabolic capabilities. The 958 enrichment of bile acid and arachidonic acid metabolism has direct mechanistic relevance 
+
+- 959 to fibrosis, as disrupted bile acid homeostasis promotes hepatic stellate cell activation 960 through FXR and TGR5 signaling[80, 81], while arachidonic acid-derived eicosanoids 961 orchestrate inflammatory responses that can either promote or resolve fibrosis[80]. These 
+
+- 962 findings have translational implications: targeting _T. sanguinis_ through selective 963 antimicrobials or promoting _B. ovatus_ through prebiotics/probiotics could prevent fibrosis 964 progression, while modulating nucleotide metabolism (adenosine receptor 965 agonists/antagonists, inhibitors of bacterial purine biosynthesis) or one-carbon 966 metabolism (folate supplementation to reduce metabolic competition) represents 967 pathway-targeted therapeutic strategies. Critically, our findings suggest effective 968 interventions must address metabolic functionality rather than taxonomic composition 969 alone, as functional redundancy among bacteria means eliminating one species may 970 simply allow another with similar metabolic characteristics to fill the niche. Several 
+
+- 971 limitations warrant acknowledgment: AMON predictions reflect genetic capacity rather 972 than actual enzyme expression or metabolic flux, requiring future validation through 973 isotope tracing or metatranscriptomics; our focus on two specific bacteria necessarily 974 excludes contributions from other microbiome members; plasma metabolomics captures 
+
+53 
+
+- 975 only metabolites that cross intestinal barriers and survive hepatic metabolism, potentially 
+
+- 976 missing important gut-localized metabolites; and cross-sectional design precludes causal 
+
+- 977 inference, as we cannot distinguish whether _T. sanguinis's_ metabolic profile drives fibrosis 
+
+- 978 or whether fibrotic environments select for this metabolic phenotype. Longitudinal studies 
+
+- 979 tracking metabolic changes during disease progression and experimental interventions 
+
+- 980 using gnotobiotic models are needed to establish causality. 
+
+- 981 Thus, multi-cohort probing of candidate biosignatures, through integrated analyses of 
+
+- 982 multi-omics profiles provide superior insights for potential biomarker development and 
+
+- 983 targeted therapies, specifically for gut microbial determinants of schistosomiasis in our 
+
+- 984 present study (Figure S5). 
+
+
+
+985 
+
+986 **Figure S5: Overview of the human study workflow** . **(1)** School-aged children were recruited, screened, 
+
+54 
+
+987 and clustered based on _S. mansoni_ infection and liver pathology. **(2)** Stool DNA was extracted for 988 metagenomic analysis and plasma sample for metabolomics profiling. **(3)** Shotgun metagenomic 989 sequencing and bioinformatics analysis identified gut microbial candidates, which were validated by 990 species-specific qPCR quantification in independent cohort and tested for specificity against other 991 infections. **(4)** Multi-omics integration refined organism-specific metabolic interactions between host and 992 microbiome. 
+
+- 993 
+
+- 994 Taken together, a conclusive case, through validation of the above 3 canonical postulates 
+
+- 995 on preclinical causality, further tested through association and mechanistic studies in 
+
+- 996 clinical settings, is therefore provided in this study, to unprecedentedly demonstrate the 997 core regulation of schistosomiasis by the host gut microbiome. 
+
+- 998 
+
+- 999 
+
+### 1000 **CONCLUSION** 
+
+- 1001 This study establishes the gut microbiome as a functional regulator of host susceptibility 
+
+- 1002 and morbidity during chronic schistosomiasis. Using genetically distinct murine models, 
+
+- 1003 we show that fecal microbiota transfer from resistant to susceptible hosts mitigates 
+
+- 1004 pathological features and prolongs survival, underscoring the functional role of microbial 
+
+- 1005 communities in shaping host responses. In humans, shotgun metagenomics and targeted 
+
+- 1006 qPCR analyses identified consistent microbiome alterations associated with _Schistosoma_ 
+
+- 1007 _mansoni_ infection and morbidity. Notably, _Bacteroides ovatus_ emerged as a negative 
+
+- 1008 biomarker of infection, while _Turicibacter sanguinis_ was positively associated with liver 
+
+- 1009 fibrosis. Multi-omics integration linked these taxa to altered purine metabolism and 
+
+55 
+
+- 1010 signaling pathways, highlighting mechanistic connections between microbial activity and 
+
+- 1011 parasite biology. These findings highlight the translational potential of microbiome-based 
+
+- 1012 biomarkers for monitoring schistosomiasis outcomes in endemic populations. 
+
+- 1013 
+
+- 1014 
+
+### 1015 **LIST OF ABBREVIATIONS** 
+
+- 1016 AMON – Annotation of Metabolite Origins via Networks 
+
+- 1017 ANOVA – Analysis of Variance 
+
+- 1018 AUC – Area Under the Curve 
+
+- 1019 BacMet - Antibacterial Biocide and Metal Resistance Genes database 
+
+- 1020 BMI – Body Mass Index 
+
+- 1021 BLASTN – Basic Local Alignment Search Tool (Nucleotide) 
+
+- 1022 BSL2 - Biosafety level 2 
+
+- 1023 CAB – Chromotrope Aniline Blue 
+
+- 1024 CAZy – Carbohydrate-Active enZYmes database 
+
+- 1025 CBIO - Cape Town Computational Biology Hub 
+
+- 1026 CDO1 – Cysteine Dioxygenase 1 
+
+- 1027 CH – Co-housing 
+
+- 1028 CIDRI-Africa – Wellcome Centre for Infectious Diseases Research in Africa 
+
+- 1029 CFA – Complete Freund’s Adjuvant 
+
+- 1030 CFA – Carbohydrate-Active enZYmes database 
+
+- 1031 COG – Clusters of Orthologous Groups 
+
+- 1032 Da – Dalton 
+
+56 
+
+- 1033 DNA – Deoxyribonucleic Acid 
+
+- 1034 eggNOG – Evolutionary Genealogy of Genes: Non-supervised Orthologous Groups 
+
+- 1035 FC – Fold Change 
+
+- 1036 FMT – Fecal Microbiota Transfer 
+
+- 1037 FXR – Farnesoid X Receptor 
+
+- 1038 GABA – Gamma-Aminobutyric Acid 
+
+- 1039 GSH – Glutathione 
+
+- 1040 H&E – Hematoxylin and Eosin 
+
+- 1041 HMDB – Human Metabolome Database 
+
+- 1042 KEGG – Kyoto Encyclopedia of Genes and Genomes 
+
+- 1043 KK – Kato Katz 
+
+- 1044 LC/MS – Liquid Chromatography / Mass Spectrometry 
+
+- 1045 LDA – Linear Discriminant Analysis 
+
+- 1046 LefSe – Linear Discriminant Analysis Effect Size 
+
+- 1047 MS/MS – Tandem Mass Spectrometry 
+
+- 1048 MSA - Multiple Sequence Alignment 
+
+- 1049 NBRC – National BioResource Project 
+
+- 1050 NCBI – National Center for Biotechnology Information 
+
+- 1051 NR – Non-Redundant (protein database) 
+
+- 1052 OVA – Ovalbumin 
+
+- 1053 PCoA – Principal Coordinates Analysis 
+
+- 1054 PCA – Principal Component Analysis 
+
+- 1055 PiMP – Polyomics Integrated Metabolomics Pipeline 
+
+57 
+
+- 1056 PLS-DA – Partial Least Squares Discriminant Analysis 
+
+- 1057 PPF – Periportal Fibrosis 
+
+- 1058 PZQ – Praziquantel 
+
+- 1059 qPCR – Quantitative Polymerase Chain Reaction 
+
+- 1060 rRNA – Ribosomal RNA 
+
+- 1061 ROC – Receiver Operating Characteristic 
+
+- 1062 SAC – School-Aged Children 
+
+- 1063 SANS – South African National Standard 
+
+- 1064 SAVC – South African Veterinary Council 
+
+- 1065 SCFA – Short-Chain Fatty Acids 
+
+- 1066 SD – Standard Deviation 
+
+- 1067 SPF – Specific Pathogen Free 
+
+- 1068 SREBP1c – Sterol Regulatory Element-Binding Protein 1c 
+
+- 1069 STH – Soil-Transmitted Helminths 
+
+- 1070 TGR5 – Takeda G Protein-Coupled Receptor 5 
+
+- 1071 UPLC – Ultra-Performance Liquid Chromatography 
+
+- 1072 US – Ultrasonography 
+
+- 1073 VIP – Variable Importance in Projection 
+
+- 1074 YAMP – Yet Another Metagenomic Pipeline 
+
+- 1075 
+
+- 1076 
+
+### 1077 **SUPPLEMENTARY INFORMATION** 
+
+- 1078 **Supplementary tables** 
+
+58 
+
+- 1079 <u>Table S1: Characteristics of the selected participants for the discovery phase by whole</u> 
+
+- 1080 genome shotgun metagenomics sequencing. 
+
+- 1081 <u>Table S2: Characteristics of the selected participants for the validation phase by species-</u> 
+
+- 1082 specific real-time quantitative PCR. 
+
+- 1083 <u>Table S3: Microbial species-specific primers used for qPCR-based quantification of the</u> 
+
+- 1084 candidate microbes in stool DNA samples for validation. 
+
+- 1085 <u>Table S4:</u> _B. ovatus_ pathway analysis showing the top 10 enriched pathways 
+
+- 1086 <u>Table S5:</u> _T: sanguinis_ pathway analysis showing the top 10 enriched pathways 
+
+- 1087 
+
+- 1088 **Supplementary figures** 
+
+- 1089 <u>Figure S1.</u> Workflow for cross-cohort integration analysis of fecal metagenomics and 
+
+- 1090 plasma metabolomics in _S. mansoni_ infected SAC 
+
+- 1091 <u>Figure S2. qPCR-based validation of candidate biomarking gut microbes on a second</u> 
+
+- 1092 cohort of SAC. 
+
+- 1093 <u>Figure S3. Plasma metabolite changes during schistosomiasis</u> 
+
+- 1094 <u>Figure S4. Venn Diagram illustrating overlaps in compound sets following AMON</u> 
+
+- 1095 analysis. 
+
+- 1096 <u>Figure S5. Overview of the human study workflow</u> 
+
+- 1097 
+
+- 1098 **Supplementary Materials** 
+
+- 1099 <u>Supplementary Material 1: Clinical data of school-aged children form discovery cohort.</u> 
+
+59 
+
+- 1100 <u>Supplementary Material 2: Clinical data of school-aged children form validation cohort.</u> 
+
+- 1101 <u>Supplementary Material 3: Abundance of</u> _T. sanguinis_ and _B. ovatus_ in stool sample of 1102 school-aged children from the validation cohort. 
+
+- 1103 <u>Supplementary Material 4: Plasma metabolomics data of school-aged children from</u> 1104 discovery cohort (Infection). 
+
+- 1105 <u>Supplementary Material 5: Plasma metabolomics data of school-aged children from</u> 1106 discovery cohort (Pathology). 
+
+- 1107 <u>Supplementary Material 6: Pathway analysis of plasma metabolites associated with</u> 1108 _Bacteroides ovatus_ in _S. mansoni_ infection. 
+
+- 1109 <u>Supplementary Material 7:</u> <mark>Pathway analysis of plasma metabolites associated</mark> 1110 <mark>with</mark> _<mark>Turicibacter sanguinis</mark>_ <mark>in</mark> _<mark>S. mansoni</mark>_ <mark>-related liver fibrosis.</mark> 
+
+- 1111 
+
+- 1112 
+
+- 1113 **FUNDING STATEMENT** 
+
+- 1114 This project is part of the EDCTP2 program supported by the European Union, through 
+
+- 1115 grant number TMA2016CDF-1571, with support from grant FLR\R1\191058 of the FLAIR 1116 Fellowship Program, a partnership between the African Academy of Sciences and the 
+
+- 1117 Royal Society funded by the UK Government’s Global Challenges Research Fund to JKN 
+
+- 1118 and a Grant from Merck KGaA (Darmstadt, Germany) to JKN. TM was a recipient of a 
+
+- 1119 Ph.D. fellowship from the South African National Research Foundation (NRF). MGO, 
+
+- 1120 LMK, LJMN, MW and BMZB were receiving fellowships through funds from Merck KGaA 
+
+- 1121 during the study. SDK was a former recipient of a PhD fellowship from the International 
+
+- 1122 Centre for Genetic Engineering and Biotechnology (ICGEB), Cape Town component, and 
+
+60 
+
+- 1123 a Postdoctoral fellow within a UK Royal Society FLAIR-funded grant (FLR\R1\191058) at 
+
+- 1124 the time of the present work. FB was funded by the International Centre for Genetic 
+
+- 1125 Engineering and Biotechnology, Cape Town component; the South African National 
+
+- 1126 Research Foundation and Medical Research Council with further support from CIDRI- 
+
+- 1127 Africa (grant No 203135/Z/16/Z). The funders had no role in study design, data collection 
+
+- 1128 and analysis, decision to publish, or preparation of the manuscript. 
+
+- 1129 
+
+- 1130 
+
+- 1131 **AUTHOR’S CONTRIBUTIONS** 
+
+- 1132 JKN designed the project, the conceptual ideas. Experiment were performed by JKN, TM, 
+
+- 1133 MGO, LMK, LJMN, MW, BMZB, VOA, SDK, PM, NAA, DDN, FM, EMK, FK, GKT, FN, 
+
+- 1134 AO, RGE, MK, MCOA, KL, CD-G, TS. Data curation and analysis were performed by 
+
+- 1135 JKN, TM, MGO, LMK, LJMT, MW, BMZB, VOA, SDK, PM, NAA, DDN, FM, KL, CD-G, 
+
+- 1136 TS and FB. JKN, TM, SDK, KL, DDN and FM validated and JKN, TM, MGO, LMK, LJMN, 
+
+- 1137 MW, BMZB, VOA, SDK and KL visualized data. Original draft was written by TM, MGO, 
+
+- 1138 LMK, CD-G, TS and JKN, while the revision and edition were performed by JKN, TM, 
+
+- 1139 MGO, LMK, LJMN, MW, BMZB, VOA, SDK, PM, NAA, DDN, FM, EMK, FK, GKT, FN, 
+
+- 1140 AO, RGE, MK, MCOA, KL, CD-G, TS and FB. Funding were acquired by JKN, FB, CD- 
+
+- 1141 G, TS and the project was administrated by JKN, CD-G and TS. 
+
+- 1142 
+
+- 1143 
+
+- 1144 **ACKNOWLEDGEMENT** 
+
+61 
+
+- 1145 We are very grateful to all children who participated in this survey, their 1146 parents/authorized legal guardians, the Directors and teachers of the primary schools 
+
+- 1147 surveyed. Special gratification to all authorities who granted us with required 1148 authorization. We also acknowledge the National Public Health Laboratory of the Ministry 
+
+- 1149 of Public Health in Yaoundé, Cameroon where some preliminary analyses were 1150 performed. Special thanks are finally due to the National Program for the Control of 1151 Schistosomiasis and Soil transmitted Helminthiasis through the Ministry of Public Health 
+
+- 1152 and the Ministry of Basic Education of Cameroon for the relentless effort in regularly 1153 treating schoolchildren in Cameroon. We are grateful to the University of Cape Town 1154 Animal Unit staff for the maintenance of mice. The Ilifu cloud computing facility, Cape 
+
+- 1155 Town, South Africa (https://www.ilifu.ac.za/)”. We also thank Ms Munadia Ansarie and Mr 1156 Jabu Magagula for their valuable technical assistance with animal breeding and Ms 
+
+- 1157 Lizette Fick for histology. We do finally acknowledge the critical support of the University 
+
+- 1158 of cape Town Computational Biology Group under Prof Nicky Mulder in performing the 1159 bioinformatics analyses on the data generated under this project. 
+
+- 1160 
+
+- 1161 
+
+- 1162 **DATA AVAILABILITY** 
+
+- 1163 Raw sequencing reads from shotgun metagenomics of stool samples collected from 
+
+- 1164 school-aged children have been deposited in the NCBI Sequence Read Archive (SRA) 1165 under BioProject accession number PRJNA1422631 1166 (https://www.ncbi.nlm.nih.gov/bioproject/1422631; <u><mark>https://www.ncbi.nlm.nih.gov/biosamp</mark></u> 
+
+- 1167 <mark>le?LinkName=bioproject_biosample_all&from_uid=1422631)</mark> . Metagenomic analyses 
+
+62 
+
+- 1168 were conducted using the Nextflow-based pipeline YAMP, available on GitHub 1169 (https://github.com/kviljoen/YAMP). 
+
+- 1170 Plasma metabolomics data used in this study are available at the NIH Common Fund's 
+
+- 1171 National Metabolomics Data Repository (NMDR) website, the Metabolomics Workbench 
+
+- 1172 [82]  under the project PR003034 ( <mark>http://dx.doi.org/10.21228/M8H56J)</mark> . The analysis 
+
+- 1173 source code supporting the findings of this study is openly accessible at GitHub 1174 (https://gist.github.com/kviljoen/97d36c689c5c9b9c39939c7a100720b9). 
+
+- 1175 All R scripts employed for downstream statistical analyses are openly accessible at 
+
+- 1176 https://gist.github.com/kviljoen/97d36c689c5c9b9c39939c7a100720b9. 
+
+- 1177 
+
+- 1178 
+
+- 1179 **REFERENCES** 
+
+- 1180 1.  McManus DP, Dunne DW, Sacko M, Utzinger J, Vennervald BJ, Zhou XN: 1181 **Schistosomiasis** . _Nat Rev Dis Primers_ 2018, **4:** 13. 
+
+- 1182 2.  Mawa PA, Kincaid-Smith J, Tukahebwa EM, Webster JP, Wilson S: 1183 **Schistosomiasis Morbidity Hotspots: Roles of the Human Host, the** 1184 **Parasite and Their Interface in the Development of Severe Morbidity** . 1185 _Front Immunol_ 2021, **12:** 635869. 
+
+- 1186 3.  Steinmann P, Keiser J, Bos R, Tanner M, Utzinger J: **Schistosomiasis and water** 1187 **resources development: systematic review, meta-analysis, and** 1188 **estimates of people at risk** . _Lancet Infect Dis_ 2006, **6:** 411-425. 1189 4.  Hams E, Aviello G, Fallon PG: **The schistosoma granuloma: friend or foe?** 1190 _Front Immunol_ 2013, **4:** 89. 
+
+- 1191 5.  Schwartz C, Fallon PG: **Schistosoma "Eggs-Iting" the Host: Granuloma** 1192 **Formation and Egg Excretion** . _Front Immunol_ 2018, **9:** 2492. 
+
+- 1193 6.  Taylor JJ, Krawczyk CM, Mohrs M, Pearce EJ: **Th2 cell hyporesponsiveness** 1194 **during chronic murine schistosomiasis is cell intrinsic and linked to** 1195 **GRAIL expression** . _J Clin Invest_ 2009, **119:** 1019-1028. 
+
+- 1196 7.  Turner JD, Jenkins GR, Hogg KG, Aynsley SA, Paveley RA, Cook PC, Coles MC, 1197 Mountford AP: **CD4+CD25+ regulatory cells contribute to the regulation** 
+
+63 
+
+1198 **of colonic Th2 granulomatous pathology caused by schistosome** 1199 **infection** . _PLoS Negl Trop Dis_ 2011, **5:** e1269. 
+
+- 1200 8.  Wiegand RE, Fleming FM, de Vlas SJ, Odiere MR, Kinung'hi S, King CH, Evans 1201 D, French MD, Montgomery SP, Straily A, Utzinger J, Vounatsou P, Secor 1202 WE: **Defining elimination as a public health problem for** 1203 **schistosomiasis control programmes: beyond prevalence of heavy-** 1204 **intensity infections** . _Lancet Glob Health_ 2022, **10:** e1355-e1359. 
+
+- 1205 9.  Nono JK, Fu K, Mpotje T, Varrone G, Aziz NA, Mosala P, Hlaka L, Kamdem SD, 1206 Xu D, Spangenberg T, Brombacher F: **Investigating the antifibrotic effect** 1207 **of the antiparasitic drug Praziquantel in in vitro and in vivo preclinical** 1208 **models** . _Sci Rep_ 2020, **10:** 10638. 
+
+- 1209 10.  Molloy MJ, Bouladoux N, Belkaid Y: **Intestinal microbiota: shaping local and** 1210 **systemic immune responses** . _Semin Immunol_ 2012, **24:** 58-66. 
+
+- 1211 11.  Holzscheiter M, Layland LE, Loffredo-Verde E, Mair K, Vogelmann R, Langer R, 1212 Wagner H, Prazeres da CC: **Lack of host gut microbiota alters immune** 1213 **responses and intestinal granuloma formation during** 1214 **schistosomiasis** . _Clin Exp Immunol_ 2014, **175:** 246-257. 
+
+- 1215 12.  Osakunor DNM, Munk P, Mduluza T, Petersen TN, Brinch C, Ivens A, Chimponda 1216 T, Amanfo SA, Murray J, Woolhouse MEJ, Aarestrup FM, Mutapi F: **The** 1217 **gut microbiome but not the resistome is associated with urogenital** 1218 **schistosomiasis in preschool-aged children** . _Commun Biol_ 2020, **3:** 155. 
+
+- 1219 13.  Jiang Y, Yuan Z, Shen Y, Rosa BA, Martin J, Cao S, Zhou Y, Mitreva M, Cao J: 1220 **Alteration of the fecal microbiota in Chinese patients with** 1221 **Schistosoma japonicum infection** . _Parasite_ 2021, **28:** 1. 
+
+- 1222 14.  Afful P, Abotsi GK, Adu-Gyamfi CO, Benyem G, Katawa G, Kyei S, Arndts K, Ritter 1223 M, Asare KK: **Schistosomiasis-Microbiota Interactions: A Systematic** 1224 **Review and Meta-Analysis** . _Pathogens_ 2024, **13** . 
+
+- 1225 15.  Oyono MG, Kenmoe S, Ebogo Belobo JT, Mbah Ntepe LJ, Kameni M, Kamguia 1226 LM, Mpotje T, Nono JK: **Diagnostic, prognostic, and therapeutic** 1227 **potentials of gut microbiome profiling in human schistosomiasis: A** 1228 **comprehensive systematic review** . _PLoS Negl Trop Dis_ 2025, 1229 **19:** e0012844. 
+
+- 1230 16.  Stark KA, Rinaldi G, Costain A, Clare S, Tolley C, Almeida A, McCarthy C, Harcourt 1231 K, Brandt C, Lawley TD, Berriman M, MacDonald AS, Forde-Thomas JE, 1232 Hulme BJ, Hoffmann KF, Cantacessi C, Cortes A: **Gut microbiota and** 1233 **immune profiling of microbiota-humanised versus wildtype mouse** 1234 **models of hepatointestinal schistosomiasis** . _Anim Microbiome_ 2024, 1235 **6:** 36. 
+
+64 
+
+- 1236 17.  Caruso R, Ono M, Bunker ME, Nunez G, Inohara N: **Dynamic and Asymmetric** 1237 **Changes of the Microbial Communities after Cohousing in Laboratory** 1238 **Mice** . _Cell Rep_ 2019, **27:** 3401-3412. 
+
+- 1239 18.  Kamdem SD, Konhawa F, Kuemkon EM, Meyo KL, Tchanana GK, Nche F, 1240 Oumarou A, Hamza M, Ouratou Y, Tcheutchoua MN, Ghislain ER, Ngogang 1241 MP, Kengne M, Netongo PM, Ondigui BE, Okomo Assoumou MC, 1242 Brombacher F, Nono JK: **Negative Association of Interleukin-33 Plasma** 1243 **Levels and Schistosomiasis Infection in a Site of Polyparasitism in** 1244 **Rural Cameroon** . _Front Immunol_ 2019, **10:** 2827. 
+
+- 1245 19.  Segata N, Izard J, Waldron L, Gevers D, Miropolsky L, Garrett WS, Huttenhower 1246 C: **Metagenomic biomarker discovery and explanation** . _Genome Biol_ 1247 2011, **12:** R60. 
+
+- 1248 20.  Truong DT, Franzosa EA, Tickle TL, Scholz M, Weingart G, Pasolli E, Tett A, 1249 Huttenhower C, Segata N: **MetaPhlAn2 for enhanced metagenomic** 1250 **taxonomic profiling** . _Nat Methods_ 2015, **12:** 902-903. 
+
+- 1251 21.  Visconti A, Martin TC, Falchi M: **YAMP: a containerized workflow enabling** 1252 **reproducibility in metagenomics research** . _Gigascience_ 2018, **7** . 
+
+- 1253 22.  McMurdie PJ, Holmes S: **phyloseq: an R package for reproducible interactive** 1254 **analysis and graphics of microbiome census data** . _PLoS One_ 2013, 1255 **8:** e61217. 1256 23.  Wickham H: _ggplot2: Elegant Graphics for Data Analysis._ New York: Springer1257 Verlag; 2016. 
+
+- 1258 24.  Shaffer M, Thurimella K, Quinn K, Doenges K, Zhang X, Bokatzian S, Reisdorph 1259 N, Lozupone CA: **AMON: annotation of metabolite origins via networks** 1260 **to integrate microbiome and metabolome data** . _BMC Bioinformatics_ 1261 2019, **20:** 614. 
+
+- 1262 25.  Abdel AN, Berkiks I, Mosala P, Brombacher TM, Brombacher F: **Environmental** 1263 **and microbial factors influence affective and cognitive behavior in** 1264 **C57BL/6 sub-strains** . _Front Immunol_ 2023, **14:** 1139913. 
+
+- 1265 26.  World Health Organization: _Ultrasound in schistosomiasis : a practical guide to the_ 1266 _standard use of ultrasonography for assessment of schistosomiasis-related_ 1267 _morbidity_ : World Health Organization; 2000. 
+
+- 1268 27.  Clifford RJ, Milillo M, Prestwood J, Quintero R, Zurawski DV, Kwak YI, Waterman 1269 PE, Lesho EP, Mc GP: **Detection of bacterial 16S rRNA and** 1270 **identification of four clinically important bacteria by real-time PCR** . 1271 _PLoS One_ 2012, **7:** e48558. 
+
+65 
+
+- 1272 28.  Duvallet C, Gibbons SM, Gurry T, Irizarry RA, Alm EJ: **Meta-analysis of gut** 1273 **microbiome studies identifies disease-specific and shared responses** . 1274 _Nat Commun_ 2017, **8:** 1784. 
+
+- 1275 29.  Keshet A, Segal E: **Identification of gut microbiome features associated with** 1276 **host metabolic health in a large population-based cohort** . _Nat Commun_ 1277 2024, **15:** 9358. 
+
+- 1278 30.  Stark KA, Rinaldi G, Cortes A, Costain A, MacDonald AS, Cantacessi C: **The role** 1279 **of the host gut microbiome in the pathophysiology of** 1280 **schistosomiasis** . _Parasite Immunol_ 2023, **45:** e12970. 
+
+- 1281 31.  Mutapi F: **The gut microbiome in the helminth infected host** . _Trends Parasitol_ 1282 2015, **31:** 405-406. 
+
+- 1283 32.  Cortes A, Peachey LE, Jenkins TP, Scotti R, Cantacessi C: **Helminths and** 1284 **microbes within the vertebrate gut - not all studies are created equal** . 1285 _Parasitology_ 2019, **146:** 1371-1378. 
+
+- 1286 33.  Neville BA, Forster SC, Lawley TD: **Commensal Koch's postulates:** 1287 **establishing causation in human microbiota research** . _Curr Opin_ 1288 _Microbiol_ 2018, **42:** 47-52. 
+
+- 1289 34.  Robertson SJ, Lemire P, Maughan H, Goethel A, Turpin W, Bedrani L, Guttman 1290 DS, Croitoru K, Girardin SE, Philpott DJ: **Comparison of Co-housing and** 1291 **Littermate Methods for Microbiota Standardization in Mouse Models** . 1292 _Cell Rep_ 2019, **27:** 1910-1919. 
+
+- 1293 35.  Hong Y, Sheng L, Zhong J, Tao X, Zhu W, Ma J, Yan J, Zhao A, Zheng X, Wu G, 1294 Li B, Han B, Ding K, Zheng N, Jia W, Li H: **Desulfovibrio vulgaris, a potent** 1295 **acetic acid-producing bacterium, attenuates nonalcoholic fatty liver** 1296 **disease in mice** . _Gut Microbes_ 2021, **13:** 1-20. 
+
+- 1297 36.  Vannella KM, Barron L, Borthwick LA, Kindrachuk KN, Narasimhan PB, Hart KM, 1298 Thompson RW, White S, Cheever AW, Ramalingam TR, Wynn TA: 1299 **Incomplete deletion of IL-4Ralpha by LysM(Cre) reveals distinct** 1300 **subsets of M2 macrophages controlling inflammation and fibrosis in** 1301 **chronic schistosomiasis** . _PLoS Pathog_ 2014, **10:** e1004372. 
+
+- 1302 37.  Herbert DR, Holscher C, Mohrs M, Arendse B, Schwegmann A, Radwanska M, 1303 Leeto M, Kirsch R, Hall P, Mossmann H, Claussen B, Forster I, Brombacher 1304 F: **Alternative macrophage activation is essential for survival during** 1305 **schistosomiasis and downmodulates T helper 1 responses and** 1306 **immunopathology** . _Immunity_ 2004, **20:** 623-635. 
+
+- 1307 38.  Metwaly A, Kriaa A, Hassani Z, Carraturo F, Druart C, Arnauts K, Wilmes P, Walter 1308 J, Rosshart S, Desai MS, Dore J, Fasano A, Blottiere HM, Maguin E, Haller 1309 D: **A Consensus Statement on establishing causality, therapeutic** 
+
+66 
+
+1310 **applications and the use of preclinical models in microbiome** 1311 **research** . _Nat Rev Gastroenterol Hepatol_ 2025, **22:** 343-356. 
+
+- 1312 39.  Sanna S, van Zuydam NR, Mahajan A, Kurilshikov A, Vich VA, Vosa U, Mujagic Z, 1313 Masclee AAM, Jonkers DMAE, Oosting M, Joosten LAB, Netea MG, Franke 1314 L, Zhernakova A, Fu J, Wijmenga C, McCarthy MI: **Causal relationships** 1315 **among the gut microbiome, short-chain fatty acids and metabolic** 1316 **diseases** . _Nat Genet_ 2019, **51:** 600-605. 
+
+- 1317 40.  Zhang Y, Huang A, Li J, Munthali W, Cao S, Putri UMP, Yang L: **The Effect of** 1318 **Microbiome-Modulating Agents (MMAs) on Type 1 Diabetes: A** 1319 **Systematic Review and Meta-Analysis of Randomized Controlled** 1320 **Trials** . _Nutrients_ 2024, **16** . 
+
+- 1321 41.  Liang W, Enee E, Andre-Vallee C, Falcone M, Sun J, Diana J: **Intestinal** 1322 **Cathelicidin Antimicrobial Peptide Shapes a Protective Neonatal Gut** 1323 **Microbiota Against Pancreatic Autoimmunity** . _Gastroenterology_ 2022, 1324 **162:** 1288-1302. 
+
+- 1325 42.  Huang S, Li F, Quan C, Jin D: **Intestinal flora: a potential pathogenesis** 1326 **mechanism and treatment strategy for type 1 diabetes mellitus** . _Gut_ 1327 _Microbes_ 2024, **16:** 2423024. 
+
+- 1328 43.  Nirmalkar K, Qureshi F, Kang DW, Hahn J, Adams JB, Krajmalnik-Brown R: 1329 **Shotgun Metagenomics Study Suggests Alteration in Sulfur** 1330 **Metabolism and Oxidative Stress in Children with Autism and** 1331 **Improvement after Microbiota Transfer Therapy** . _Int J Mol Sci_ 2022, **23** . 
+
+- 1332 44.  Kang DW, Adams JB, Gregory AC, Borody T, Chittick L, Fasano A, Khoruts A, 1333 Geis E, Maldonado J, McDonough-Means S, Pollard EL, Roux S, Sadowsky 1334 MJ, Lipson KS, Sullivan MB, Caporaso JG, Krajmalnik-Brown R: 1335 **Microbiota Transfer Therapy alters gut ecosystem and improves** 1336 **gastrointestinal and autism symptoms: an open-label study** . 1337 _Microbiome_ 2017, **5:** 10. 
+
+- 1338 45.  Takyi E, Nirmalkar K, Adams J, Krajmalnik-Brown R: **Interventions targeting the** 1339 **gut microbiota and their possible effect on gastrointestinal and** 1340 **neurobehavioral symptoms in autism spectrum disorder** . _Gut Microbes_ 1341 2025, **17:** 2499580. 
+
+- 1342 46.  Tuttle AH, Philip VM, Chesler EJ, Mogil JS: **Comparing phenotypic variation** 1343 **between inbred and outbred mice** . _Nat Methods_ 2018, **15:** 994-996. 
+
+- 1344 47.  Jayasinghe S, Byrne NM, Hills AP: **Cultural influences on dietary choices** . _Prog_ 1345 _Cardiovasc Dis_ 2025. 
+
+- 1346 48.  Buonfrate D, Ferrari TCA, Adegnika AA, Russell SJ, Gobbi FG: **Human** 1347 **schistosomiasis** . _Lancet_ 2025, **405:** 658-670. 
+
+67 
+
+- 1348 49.  Horvath TD, Ihekweazu FD, Haidacher SJ, Ruan W, Engevik KA, Fultz R, Hoch 1349 KM, Luna RA, Oezguen N, Spinler JK, Haag AM, Versalovic J, Engevik MA: 1350 **Bacteroides ovatus colonization influences the abundance of** 1351 **intestinal short chain fatty acids and neurotransmitters** . _iScience_ 2022, 1352 **25:** 104158. 
+
+- 1353 50.  Fahmy AM, William S, Hegab A, Tm D: **Schistosomicidal and hepatoprotective** 1354 **activity of gamma-aminobutyric acid (GABA) alone or combined with** 1355 **praziquantel against Schistosoma mansoni infection in murine model** . 1356 _Exp Parasitol_ 2022, **238:** 108260. 
+
+- 1357 51.  Lynch JB, Gonzalez EL, Choy K, Faull KF, Jewell T, Arellano A, Liang J, Yu KB, 1358 Paramo J, Hsiao EY: **Gut microbiota Turicibacter strains differentially** 1359 **modify bile acids and host lipids** . _Nat Commun_ 2023, **14:** 3669. 
+
+- 1360 52.  Kwan SY, Jiao J, Qi J, Wang Y, Wei P, McCormick JB, Fisher-Hoch SP, Beretta 1361 L: **Bile Acid Changes Associated With Liver Fibrosis and Steatosis in** 1362 **the Mexican-American Population of South Texas** . _Hepatol Commun_ 1363 2020, **4:** 555-568. 
+
+- 1364 53.  Saga K, Iwashita Y, Hidano S, Aso Y, Isaka K, Kido Y, Tada K, Takayama H, 1365 Masuda T, Hirashita T, Endo Y, Ohta M, Kobayashi T, Inomata M: 1366 **Secondary Unconjugated Bile Acids Induce Hepatic Stellate Cell** 1367 **Activation** . _Int J Mol Sci_ 2018, **19** . 
+
+- 1368 54.  Mars RAT, Yang Y, Ward T, Houtti M, Priya S, Lekatz HR, Tang X, Sun Z, Kalari 1369 KR, Korem T, Bhattarai Y, Zheng T, Bar N, Frost G, Johnson AJ, Van TW, 1370 Han S, Ordog T, Grover M, Sonnenburg J, D'Amato M, Camilleri M, Elinav 1371 E, Segal E, Blekhman R, Farrugia G, Swann JR, Knights D, Kashyap PC: 1372 **Longitudinal Multi-omics Reveals Subset-Specific Mechanisms** 1373 **Underlying Irritable Bowel Syndrome** . _Cell_ 2020, **183:** 1137-1140. 
+
+- 1374 55.  Lee JS, Wang RX, Alexeev EE, Lanis JM, Battista KD, Glover LE, Colgan SP: 1375 **Hypoxanthine is a checkpoint stress metabolite in colonic epithelial** 1376 **energy modulation and barrier function** . _J Biol Chem_ 2018, **293:** 60391377 6051. 
+
+- 1378 56.  Ornelas A, Dowdell AS, Lee JS, Colgan SP: **Microbial Metabolite Regulation of** 1379 **Epithelial Cell-Cell Interactions and Barrier Function** . _Cells_ 2022, **11** . 
+
+- 1380 57.  Ahmed SF, Oswald IP, Caspar P, Hieny S, Keefer L, Sher A, James SL: 1381 **Developmental differences determine larval susceptibility to nitric** 1382 **oxide-mediated killing in a murine model of vaccination against** 1383 **Schistosoma mansoni** . _Infect Immun_ 1997, **65:** 219-226. 
+
+- 1384 58.  Shen J, Lai DH, Wilson RA, Chen YF, Wang LF, Yu ZL, Li MY, He P, Hide G, Sun 1385 X, Yang TB, Wu ZD, Ayala FJ, Lun ZR: **Nitric oxide blocks the** 
+
+68 
+
+1386 **development of the human parasite Schistosoma japonicum** . _Proc Natl_ 1387 _Acad Sci U S A_ 2017, **114:** 10214-10219. 
+
+- 1388 59.  Zhou S, Lu Y, Chen J, Pan Z, Pang L, Wang Y, Zhang Q, Strand MR, Chen XX, 1389 Huang J: **Parasite reliance on its host gut microbiota for nutrition and** 1390 **survival** . _ISME J_ 2022, **16:** 2574-2586. 
+
+- 1391 60.  Drew GC, Stevens EJ, King KC: **Microbial evolution and transitions along the** 1392 **parasite-mutualist continuum** . _Nat Rev Microbiol_ 2021, **19:** 623-638. 
+
+- 1393 61.  Kobel CM, Merkesvik J, Burgos IMT, Lai W, Oyas O, Pope PB, Hvidsten TR, Aho 1394 VTE: **Integrating host and microbiome biology using holo-omics** . _Mol_ 1395 _Omics_ 2024, **20:** 438-452. 
+
+- 1396 62.  Srinak N, Kruger F, Kaleta C, Taubenheim J: **Metabolic modeling of host-** 1397 **microbe interactions** . _Comput Struct Biotechnol J_ 2025, **27:** 4304-4319. 
+
+- 1398 63.  Li T, Hasan MN, Gu L: **Bile acids regulation of cellular stress responses in** 1399 **liver physiology and diseases** . _eGastroenterology_ 2024, **2** . 
+
+- 1400 64.  Miyazaki T, Ueda H, Ikegami T, Honda A: **Upregulation of Taurine Biosynthesis** 1401 **and Bile Acid Conjugation with Taurine through FXR in a Mouse Model** 1402 **with Human-like Bile Acid Composition** . _Metabolites_ 2023, **13** . 
+
+- 1403 65.  Wang Y, Li J, Matye D, Zhang Y, Dennis K, Ding WX, Li T: **Bile acids regulate** 1404 **cysteine catabolism and glutathione regeneration to modulate hepatic** 1405 **sensitivity to oxidative injury** . _JCI Insight_ 2018, **3** . 
+
+- 1406 66.  Ali RO, Haddad JA, Quinn GM, Zhang GY, Townsend E, Scheuing L, Hill KL, 1407 Menkart M, Oringher JL, Umarova R, Rampertaap S, Rosenzweig SD, Koh 1408 C, Levy EB, Kleiner DE, Etzion O, Heller T: **Taurine-conjugated bile acids** 1409 **and their link to hepatic S1PR2 play a significant role in hepatitis C-** 1410 **related liver disease** . _Hepatol Commun_ 2024, **8** . 
+
+- 1411 67.  Zhang B, Li J, Zong X, Wang J, Xin L, Song H, Zhang W, Koda S, Hua H, Zhang 1412 B, Yu Q, Zheng KY, Yan C: **FXR deficiency in hepatocytes disrupts the** 1413 **bile acid homeostasis and inhibits autophagy to promote liver injury** 1414 **in Schistosoma japonicum-infected mice** . _PLoS Negl Trop Dis_ 2022, 1415 **16:** e0010651. 
+
+- 1416 68.  Anderson ME: **Glutathione: an overview of biosynthesis and modulation** . 1417 _Chem Biol Interact_ 1998, **111-112:** 1-14. 
+
+- 1418 69.  de Oliveira RB, Senger MR, Vasques LM, Gasparotto J, dos Santos JP, Pasquali 1419 MA, Moreira JC, Silva FP, Jr., Gelain DP: **Schistosoma mansoni infection** 1420 **causes oxidative stress and alters receptor for advanced glycation** 1421 **endproduct (RAGE) and tau levels in multiple organs in mice** . _Int J_ 1422 _Parasitol_ 2013, **43:** 371-379. 
+
+69 
+
+- 1423 70.  Brandsch C, Schmidt T, Behn D, Weisse K, Mueller AS, Stangl GI: **Glutathione** 1424 **deficiency down-regulates hepatic lipogenesis in rats** . _Lipids Health Dis_ 1425 2010, **9:** 50. 
+
+- 1426 71.  Tsuchida T, Friedman SL: **Mechanisms of hepatic stellate cell activation** . _Nat_ 1427 _Rev Gastroenterol Hepatol_ 2017, **14:** 397-411. 
+
+- 1428 72.  Schon HT, Bartneck M, Borkham-Kamphorst E, Nattermann J, Lammers T, Tacke 1429 F, Weiskirchen R: **Pharmacological Intervention in Hepatic Stellate Cell** 1430 **Activation and Hepatic Fibrosis** . _Front Pharmacol_ 2016, **7:** 33. 
+
+- 1431 73.  Ariyaratne A, Finney CAM: **Eosinophils and Macrophages within the Th2-** 1432 **Induced Granuloma: Balancing Killing and Healing in a Tight Space** . 1433 _Infect Immun_ 2019, **87** . 
+
+- 1434 74.  Grondin JA, Jamal A, Mowna S, Seto T, Khan WI: **Interaction between Intestinal** 1435 **Parasites and the Gut Microbiota: Implications for the Intestinal** 1436 **Immune Response and Host Defence** . _Pathogens_ 2024, **13** . 
+
+- 1437 75.  Helmby H, Hafalla JC: **Parasites and tissue microenvironment** . _Parasite_ 1438 _Immunol_ 2021, **43:** e12810. 
+
+- 1439 76.  Saveljeva S, Sewell GW, Ramshorn K, Cader MZ, West JA, Clare S, Haag LM, de 1440 Almeida Rodrigues RP, Unger LW, Iglesias-Romero AB, Holland LM, 1441 Bourges C, Md-Ibrahim MN, Jones JO, Blumberg RS, Lee JC, Kaneider 1442 NC, Lawley TD, Bradley A, Dougan G, Kaser A: **A purine metabolic** 1443 **checkpoint that prevents autoimmunity and autoinflammation** . _Cell_ 1444 _Metab_ 2022, **34:** 106-124. 1445 77.  Jain S, Jacobson KA: **Purinergic Signaling in Liver Pathophysiology** . _Front_ 1446 _Endocrinol (Lausanne)_ 2021, **12:** 718429. 
+
+- 1447 78.  Velazquez-Miranda E, Diaz-Munoz M, Vazquez-Cuevas FG: **Purinergic** 1448 **signaling in hepatic disease** . _Purinergic Signal_ 2019, **15:** 477-489. 
+
+- 1449 79.  Xiong Y, Wu L, Shao L, Wang Y, Huang Z, Huang X, Li C, Wu A, Liu Z, Fan X, 1450 Zhou P: **Dynamic Alterations of the Gut Microbial Pyrimidine and** 1451 **Purine Metabolism in the Development of Liver Cirrhosis** . _Front Mol_ 1452 _Biosci_ 2021, **8:** 811399. 
+
+- 1453 80.  Sawitza I, Kordes C, Gotze S, Herebian D, Haussinger D: **Bile acids induce** 1454 **hepatic differentiation of mesenchymal stem cells** . _Sci Rep_ 2015, 1455 **5:** 13320. 
+
+- 1456 81.  Chiang JYL, Ferrell JM: **Bile acid receptors FXR and TGR5 signaling in fatty** 1457 **liver diseases and therapy** . _Am J Physiol Gastrointest Liver Physiol_ 2020, 1458 **318:** G554-G573. 
+
+70 
+
+1459 82.  Sud M, Fahy E, Cotter D, Azam K, Vadivelu I, Burant C, Edison A, Fiehn O, Higashi 1460 R, Nair KS, Sumner S, Subramaniam S: **Metabolomics Workbench: An** 1461 **international repository for metabolomics data and metadata,** 1462 **metabolite standards, protocols, tutorials and training, and analysis** 1463 **tools** . _Nucleic Acids Res_ 2016, **44:** D463-D470. 
+
+71 
+
+## **Supplementary Files** 
+
+This is a list of supplementary files associated with this preprint. Click to download. 
+
+- SM1Clinicaldataofschoolagedchildrenformdiscoverycohort.docx 
+
+- SM2Clinicaldataofschoolagedchildrenformvalidationcohort.docx 
+
+- SM3AbundanceofT.sanguinisandB.ovatusinstoolsampleofschoolagedchildrenfromthevalidationcohort.docx SM7MetabolicpathwaysanalysisofTuricibactersanguinis.docx 
+
+- SM6MetabolicpathwaysanalysisofBacteroidesovatus.docx 
+
+- SM4PlasmametabolomicsdatafromschoolagedchildrendiscoverycohortInfection.xlsx 
+
+- SM5PlasmametabolomicsdatafromschoolagedchildrendiscoveryPathology.xlsx

@@ -1,0 +1,964 @@
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 1 
+
+- 2 <u>Title:  Shared and genus-specific impact of domestication on mammal oral microbiomes</u> 3 revealed through museomics 
+
+- 4 
+
+- 5 <u>Authors:</u> **Markella Moraitou**<sup>**1**</sup> **,** Fawn Young<sup>1</sup> , John L. Richards<sup>1</sup> , Konstantina Saliari<sup>2</sup> , 
+
+- 6 Emmanuel Gilissen<sup>3,4</sup> , Zena Timmons<sup>5</sup> , Andrew C. Kitchener<sup>5,6</sup> , Katerina Guschanski<sup>1,7</sup> 7 <u>Affiliations:</u> 
+
+- 8 1. Institute of Ecology and Evolution, School of Biological Sciences, University of 9 Edinburgh, Edinburgh, United Kingdom 
+
+- 10 
+
+   2. <mark>Natural History Museum Vienna, Vienna, Austria</mark> 
+
+- 11 3. Department of African Zoology, Royal Museum for Central Africa, Tervuren, Belgium 
+
+- 12 4. ULB Center for Diabetes Research, Université Libre de Bruxelles, Brussels, 13 Belgium 
+
+- 14 5. Department of Natural Sciences, National Museums Scotland, Edinburgh, United 15 Kingdom 
+
+- 16 6. School of Geosciences, University of Edinburgh, Edinburgh, United Kingdom 
+
+- 17 7. Department of Ecology and Genetics/Animal Ecology, Uppsala University, Uppsala, 18 Sweden 
+
+- 19 Corresponding authors: Markella Moraitou (markella.mor@gmail.com) and Katerina 
+
+- 20 Guschanski (Katerina.Guschanski@ed.ac.uk) 
+
+- 21 Keywords: museum specimens, dental calculus, metagenomics, pigs, horses, sheep 
+
+- 22 
+
+# **Abstract** 
+
+- 23 Animal domestication involves genetic, behavioural and ecological changes, all of which 24 also impact the host-associated microbial communities. Early studies reported diversity loss 25 in the gut microbiomes of domestic and captive animals, but comparisons across a wider 26 diversity of host species showed that loss of microbiota does not always occur. For microbial 27 communities other than the gut, comparisons of multiple domestic-wild pairs are lacking. 28 Here, we use dental calculus metagenomics to investigate the impact of a domesticated 29 lifestyle on the oral microbiome of three pairs of wild and domestic mammals from the genera 30 _Equus_ (plains zebra, horse) _, Ovis_ (argali, sheep) and _Sus_ (wild boar, pig). We find that the 31 oral microbiome of the three domesticates differs both in terms of taxonomic composition 32 and functional capacity from their wild counterparts, but the change is smaller in _Sus_ than 33 the other two pairs. While the microbiomes of sheep and horses bear increased 34 resemblance to those of humans compared to their wild relatives, this is unlikely to be due 35 to colonisation by human-derived microbes, as our results suggest that ancestral lineages 36 are mostly retained. Overall, the oral microbiome shows both a consistent signal of 37 domestication, found across all three clades, and a host genus-dependent effect, which 38 likely results from specific changes that underpinned each domestication event. 
+
+- 39 
+
+- 40 
+
+# **Introduction** 
+
+- 41 Domestication, as an evolutionary process, induces morphological, behavioural and 42 physiological changes that enhance adaptation to a novel ecological niche, specifically one 43 defined by co-existence with humans (Purugganan, 2022). As Charles Darwin first 
+
+- 44 observed, many of these changes are common across domestic species (Darwin, 1868; 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 45 Wilkins et al., 2014), suggesting similar evolutionary pressures under domestication. In 46 mammals, the traits that characterise this ‘domestication syndrome’ (coined by Hammer, 47 1984) include, among others, docility, smaller teeth, smaller brain or cranial capacity, and 48 juvenile behaviour (Wilkins et al., 2014). 
+
+- 49 With accumulating discoveries on the importance of microbiomes for host fitness and rapid 50 adaptation under anthropogenic impact (Alberdi et al., 2016; Suzuki & Ley, 2020; Voolstra 51 et al., 2026), studies have investigated the impact of domestication (Bae et al., 2025; Metcalf 52 et al., 2017; Prabhu et al., 2020; Reese et al., 2021) and captivity on the gut microbiome 53 (Clayton et al., 2016; Fatoretto et al., 2022; McKenzie et al., 2017; Metcalf et al., 2017; 54 Nishida & Ochman, 2021; Pimiento & Antonelli, 2022). An early study on primates suggested 55 captivity leads to considerable loss of diversity and convergence towards a more human56 like gut microbiome (Clayton et al., 2016). This ‘humanisation’ of the gut microbiome has 57 been replicated in captive primates and seems at least partly driven by the displacement of 58 ancestral microbes by human-derived strains (Nishida & Ochman, 2021). However, studies 59 across a wider diversity of mammals find that the impact of captivity on microbiome 60 composition and diversity is not always the same, may vary across hosts (McKenzie et al., 61 2017; Narat et al., 2020; Prabhu et al., 2020) and the specific circumstance of captivity, such 62 as altered diet (often a simpler diet with less fibre), habitat (often cleaner and less diverse), 63 stress and antibiotic use (Dallas & Warne, 2023; Kuthyar et al., 2023). Specifically, primates 64 and carnivorans  show the most drastic gut microbiome changes, while ruminant artiodactyls 65 tend to be rather stable both in terms of composition and microbiome richness (McKenzie 66 et al., 2017). Against expectations, rhinoceros microbiomes were found to increase in 67 diversity in captivity (McKenzie et al., 2017), although this finding was not replicated by a 68 later study (Gibson et al., 2019). Overall, despite the effects of captivity, the gut microbiome 69 retains a strong signature of host taxonomy, e.g., at the genus level (McKenzie et al., 2017). 70 Similarly, while domestication affects the gut microbiome, the signature of host phylogeny 71 persists (Reese et al., 2021). The changes in the animal gut during domestication are at 72 least partly due to dietary changes, often reflecting increased digestible carbohydrate and 73 reduced fibre intake (Reese et al., 2021), but can also be independent of diet (Prabhu et al., 74 2020). As seems to have occurred in the human gut during industrialisation (Sanders et al., 75 2023), domestication can lead to the decrease or loss of beneficial symbionts (Prabhu et al., 76 2020), but can also result in increased diversity depending on the specific ecological 77 changes that come with it, e.g., whether the post-domestication diet is less or more varied 78 (Reese et al., 2021). 
+
+- 79 While most current knowledge on the effects of domestication and captivity on animal 80 microbiomes is based on the gut microbiome, the oral microbiome is also likely to be 81 involved. Like the gut microbiome, the oral microbiome is shaped by host diet and habitat 82 (Moraitou et al., 2026), but at the same time is subject to different dynamics than the gut. 
+
+- 83 Specifically, the oral microbiome tends to be more conserved across hosts (Asangba et al., 84 2022) and through time (Farese et al., 2026; Gancz et al., 2023), and more exposed to 85 environmental microbiota (Shaiber et al., 2020). Therefore, findings cannot be extrapolated 86 between the two body sites without investigation. Particularly relevant in the context of 87 domestication, the oral microbiome has adapted to an increase in starch consumption, as 88 manifested in the increased abundance of amylase-binding streptococci during the course 
+
+- 89 of human evolution (encoding for proteins that sequester salivary α-amylases; Fellows Yates 
+
+- 90 et al., 2021). It is known that some domestic and commensal animals, such as dogs, pigs 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 91 and mice, due to their proximity to and association with humans, have adapted to an 92 increased consumption of starch via duplications of the amylase gene (Pajic et al., 2019). 93 However, it is not known if their oral microbiomes have also adapted in a similar way to 94 those of humans. 
+
+- 95 Here, we use dental calculus metagenomes to investigate the effect of domestication on the 96 oral microbiome of mammals. We focus specifically on three pairs of wild/domestic animals: 
+
+- 97 the domestic pig ( _Sus domesticus_ ) and the Eurasian wild pig ( _Sus scrofa_ , which we will refer 
+
+- 98 to as the wild boar for clarity); the domestic horse ( _Equus caballus_ ) and the plains zebra 99 ( _Equus quagga_ ); and, finally, the domestic sheep ( _Ovis aries_ ) and the argali ( _Ovis ammon_ ). 
+
+- 100 The latter two pairs do not include the wild progenitors of the domestic species, the 101 Przewalski’s horse ( _E. przewalskii_ ; Gaunitz et al., 2018) and the Asian moufflon ( _O. gmelini_ ; 102 Her et al., 2022), respectively, but instead include a close wild relative in the same genus. 103 _Ovis_ and _Sus_ were both domesticated approximately 11,000 years before present during 104 the Neolithic (Vigne et al., 2009; Zeder, 2008), whereas _Equus_ was domesticated much 105 later, approximately 4,000 years before present (Librado et al., 2021). Our aim is to 106 investigate if there is a consistent effect of domestication on oral microbiome composition, 107 diversity and function across the three wild-domestic pairs. More specifically, we explore if 108 these changes reflect a ‘humanisation’ of the oral microbiome by analysing them alongside 109 publicly available human dental calculus metagenomes. To investigate the potential effect 110 of diet on the functional capacity of the oral microbiome, we focus on genes related to starch 111 metabolism, specifically microbial amylases, as well as the amylase-binding protein abpA, 112 a surface protein encoded by some oral _Streptococcus_ species to bind and utilise host 113 salivary amylases. Finally, we use metagenome-assembled genomes (MAGs) to 114 understand if ancestral microbiome lineages are retained following domestication or if they 115 are replaced by human microbiota. 
+
+- 116 
+
+- 117 **Materials and Methods** 
+
+- 118 Dental calculus metagenomic dataset 
+
+- 119 The dataset consisted of 107 dental calculus metagenomes from six non-human mammal 120 species (Moraitou et al., 2025, 2026), representing three genera with one wild and one 121 domesticated counterpart, as well as 14 human dental calculus metagenome samples, nine 122 from historical individuals from Fellows Yates et al. (2021) and five from modern individuals 123 from Velsko et al. (2019). The non-human mammal species were chosen to represent the 124 closest domestic-wild pairs for which data were available: the domestic sheep ( _Ovis aries_ ) 125 and the argali ( _Ovis ammon_ ), the domestic pig ( _Sus domesticus_ ) and the wild boar ( _Sus_ 126 _scrofa_ ), and the domestic horse ( _Equus caballus_ ) and the plains zebra ( _Equus quagga_ ). 127 Note that 24 of the 29 _Ovis aries_ are feral, belonging to the St. Kilda Soay sheep population 
+
+- 128 in Scotland (Boyd et al., 1964). For some analyses these were treated as a distinct host 129 group, referred to as “feral” and separate from the fully domestic sheep (Table 1, 130 Supplementary Table 1). In addition, to control for contamination, we included five 131 environmental control metagenomes (derived from swabs of the museum collection area 132 associated with these specific specimens) and 36 blank samples that were processed 133 alongside these particular dental calculus samples as negative controls for DNA extraction 134 and library preparation. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+|135<br>136|**Table 1.**Dataset sum<br>|mary**.**Number<br>|of dental calculus met<br>|agenomes analysed per sp<br>|ecies<br>|
+|---|---|---|---|---|---|
+||**Scientific**<br>**name**|**Common**<br>**name**|**Domestication**<br>**status**|**Host reference**<br>**genome for**<br>**mapping**|**Number of**<br>**metagenomes**|
+||Equus caballus|Domestic<br>horse|Domestic|GCF_002863925.1|6|
+||Equus quagga|Plains<br>zebra|Wild|GCA_026770645.1|24|
+||Ovis aries|Domestic|Feral|GCF_016772045.2|24|
+|||sheep|Domestic|GCF_016772045.2|5|
+||Ovis ammon|Argali|Wild|GCA_028583565.1|10|
+||Sus<br>domesticus|Domestic<br>pig|Domestic|GCA_017957985.1|12|
+||Sus scrofa|Wild boar<br>(or<br>Eurasian<br>wildpig)|Wild|GCF_000003025.6|26|
+||Homo sapiens|Human|NA|GCA_000001405.29|14 (9 historical<br>and 5 modern)|
+||Total dental calc|ulus metage|nomes||121|
+||Environmental s|wabs|||5|
+||Extraction blank|s|||18|
+||Library preparati|on blanks|||18|
+||Total metageno|mes|||162|
+
+
+
+# 137 Sequence pre-processing 
+
+138 The sequences were processed as described in Moraitou et al. (2026). Briefly, paired-end 139 reads were merged using fastp (S. Chen et al., 2018). At the same step, any Illumina 140 adaptors and barcodes were trimmed, as were polyX and polyG tails (an artifact of Illumina 141 NovaSeq two-colour chemistry) and low-quality bases (mean quality below 30 using a sliding 142 window of 3bp). Finally, merged reads shorter than 30bp were filtered out. PCR duplicates 143 were removed using the ‘dedupe’ module from BBMap (Bushnell, 2014). 
+
+144 The retained reads were mapped against a concatenated genomic reference including the 145 human genome (GCA_000001405.29), the PhiX virus genome (a common spike-in for 146 Illumina sequencing; GCA_000819615.1), and the genome of the host species (Table 1), 147 using bwa aln with settings ‘-n 0.04 -k 2 -l 1024 -o 2’ (H. Li & Durbin, 2009). For human 148 samples, as well as for blanks and environmental swabs, the mapping was done only against 149 the human and PhiX genomes. Following mapping, only unmapped reads were extracted 150 for downstream analysis using SAMtools (Danecek et al., 2021), as these should 151 predominantly consist of microbiome-derived sequences. To assess if these metagenomic 152 reads indeed represented the oral microbial community, we performed source-tracking using 153 decOM (Duitama González et al., 2023) with a custom source matrix including human oral 154 (N = 177), terrestrial mammal oral (N = 49), marine mammal oral (N = 52), rumen (N = 40), 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 155 skin (N = 81), and sediment/soil metagenomes (N = 79), as described in Moraitou et al. 156 (2025, 2026). 
+
+- 157 Taxonomic and Functional Profiling 
+
+- 158 To taxonomically and functionally characterise the dental calculus metagenomes, we used 159 a contig-based approach as described in Moraitou et al. (2026). In summary, metagenomic 
+
+- 160 reads were assembled into contigs using MEGAHIT (D. Li et al., 2016), separately for each 161 sample. Only contigs > 1000bp were retained and combined across all samples in a single 162 file, which was then dereplicated at 98% nucleotide identity using the MMseqs2 easy-cluster 163 function (Hauser et al., 2016) with settings ‘--min-seq-id 0.98 -c 0.8 --cov-mode 5’. Contigs 164 were taxonomically classified using the Contig Annotation Tool (CAT) (von Meijenfeldt et al., 
+
+- 165 2019) against a reformatted version of the GTDB database (Parks et al., 2022). Functional 166 annotations were performed using DRAM (Shaffer et al., 2020), using 1000bp as the 167 minimum contig length to include all retained contigs. 
+
+- 168 To obtain taxon and gene abundances, we mapped the metagenomic reads from dental 
+
+- 169 calculus and control samples back to the combined and dereplicated contig file using the 
+
+- 170 KMA mapper (Clausen et al., 2018) with settings ‘-nc -1t1’ and extracted the number of 171 unique reads per sample mapping to each contig. For the taxon abundances, we considered 172 reads mapping with at least 98% average sequence identity to contigs that were classified 173 at least to the family level and which were at least 10% covered by reads (breadth of 174 coverage). For gene abundances, we used similar criteria, requiring that at least 50% of 175 each contig was covered by metagenomic reads. 
+
+- 176 Binning and Evaluation of Metagenome-Assembled Genomes 
+
+- 177 MAGs were assembled using the nf-core/mag pipeline (Krakau et al., 2022) with the ‘-178 ancient_dna’ module enabled. Their completeness and contamination was estimated with 
+
+- 179 CheckM (Parks et al., 2015), and those of medium quality and above (completeness ≥ 50% 
+
+- 180 and contamination ≤ 10%) according to MIMAG (minimum information about a 181 metagenome-assembled genome; Bowers et al., 2017) were taxonomically classified and 182 used to construct de-novo phylogenies with GTDBtk (Chaumeil et al., 2022). To quantify the 183 abundance of these MAGs in each sample, we first obtained a dereplicated set of MAGs 184 using the ‘dereplicate’ function from dRep at 98% sequence identity (Olm et al., 2017) and 185 then mapped the metagenomic reads against this dereplicated set using the KMA mapper. 
+
+- 186 We considered a MAG present in a sample if it had > 10,000 mapped reads, breadth of 187 coverage > 75%, and average nucleotide identity > 98% (Moraitou et al., 2026). 
+
+- 188 In-silico decontamination 
+
+- 189 The taxon and gene tables were analysed alongside the sample metadata using the 190 phyloseq R package (McMurdie & Holmes, 2013). For the taxon table, only classifications 191 assigned to at least the species level were retained, and any subspecies classifications were 
+
+- 192 agglomerated (‘tax_glom’ function). The taxon abundances of the negative controls were 193 then used to identify contaminants in our dataset. We used a similar approach as presented 194 in Moraitou et al. (2026), by removing any taxa that had a lower average relative abundance 
+
+- 195 in dental calculus than in controls. Specifically, we first calculated the average relative 
+
+- 196 abundance within host species, and then across host species, to account for the varying 197 number of samples per species. If this value was lower than the average relative abundance 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+198 in controls (extraction blanks, library blanks, environmental swabs), the taxon was 199 considered a contaminant and removed. In addition, we removed taxa that were found in 200 less than 20% of the samples of any single host species. Finally, relative abundances 201 <0.01% in any given sample were set to zero to reduce spurious identifications. 
+
+202 Dental calculus samples with less than 10,000 reads classified to the species level were 203 excluded from downstream analyses. Those that showed a higher proportion of skin and soil 204 content than of oral microbial communities (based on the decOM source-tracking results) 205 were considered poorly preserved and were also removed. 
+
+206 For the gene table, any entries assigned to species identified as contaminants were 207 removed, and then the abundances of annotated genes were summed (regardless of the 208 microbial taxon to which they belonged) to get the total abundance of each gene in a given 209 metagenome. Genes with less than 100 reads and samples identified as poorly preserved 210 based on taxonomic analysis or containing less than 1 million total reads (insufficient depth 211 to recover gene content; Supplementary Figure 1) were excluded. To further reduce the size 212 of the dataset and exclude spurious assignments, we only retained genes found in ≥10% of 213 the samples of at least one host species. 
+
+214 Species richness and taxonomic composition 
+
+215 As variation in read depth can bias estimates of species richness, a rarefaction analysis was 216 performed using the ‘rarefy’ function from the vegan R package (Oksanen et al., 2022). 217 According to the rarefaction curves, richness plateaued at approximately 20,000 reads 218 (Supplementary Figure 2), therefore we rarefied to this depth for comparisons of species 219 richness. We tested for the effects of host genus, domestication status and their interaction 220 using an ANOVA (analysis of variance). Even after rarefying, the number of reads mapping 221 to contigs was included as an explanatory variable in the ANOVA model, to ensure we 222 capture any residual effect of read depth. The normality of residuals was evaluated using a 223 Shapiro-Wilk test to ensure that the assumptions of the model were met. Within-factor 224 comparisons of significant factors were performed using Tukey’s HSD (Honest Significant 225 Difference) tests. 226 To account for the compositional nature of the microbiome data (Gloor et al., 2017) during 227 community-wide analysis, the abundances of the decontaminated taxon table were 228 transformed using a CLR (centred-log ratio) normalisation, as well as a phylogenetically 229 informed PhiLR normalisation (phylogenetic isometric log ratio; Silverman et al., 2017) 230 based on the GTDB phylogenetic tree. A binary table representing the presence and 231 absence of taxa was also used. 232 Differences in composition were visualised using a Redundancy Analysis (RDA) 233 implemented in the microViz R package (Barnett et al., 2021) using host species, except for 234 human, as constraints, and tested using PERMANOVA with genus, domestication status 235 and their interaction, as well as the number of reads as predictors. Both RDA and 236 PERMANOVA were run three times for each of the three transformations: binary 237 presence/absence, CLR-transformed abundances and PhILR-transformed abundances. For 238 the PERMANOVA, Jaccard distances were used for presence-absence and Euclidean 239 distances were used for CLR-transformed (also referred to as Aitchison distances; Aitchison, 240 1986) and PhILR-transformed data. To ensure that there is no multicollinearity between the 241 constraints of the RDA, a stepwise model selection and variance inflation calculations were 242 
+
+Differences in composition were visualised using a Redundancy Analysis (RDA) implemented in the microViz R package (Barnett et al., 2021) using host species, except for human, as constraints, and tested using PERMANOVA with genus, domestication status and their interaction, as well as the number of reads as predictors. Both RDA and PERMANOVA were run three times for each of the three transformations: binary presence/absence, CLR-transformed abundances and PhILR-transformed abundances. For the PERMANOVA, Jaccard distances were used for presence-absence and Euclidean distances were used for CLR-transformed (also referred to as Aitchison distances; Aitchison, 1986) and PhILR-transformed data. To ensure that there is no multicollinearity between the constraints of the RDA, a stepwise model selection and variance inflation calculations were performed. Finally, multivariate variances (distance of each sample to its host species 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+243 centroid) were estimated using the ‘betadisper’ function from the vegan R package with 244 Aitchison distances. Between-host group differences were then tested with an ANOVA and 245 Tukey’s HSD. 
+
+246 To investigate if the oral microbiomes of domesticates bear closer resemblance to the 247 human oral microbiome than to those of their wild counterparts, we compared the distances 248 of each non-human sample to the human centroid across different host groups and 249 performed pairwise testing using Kruskal-Wallis tests (adjusting p-values for multiple testing 250 using the Holm method). This, again, was done using Jaccard distances, Aitchison distances 251 (Euclidean distances of CLR-transformed abundances) and Euclidean distances on PhILR252 transformed abundances. 
+
+253 Differential abundance analysis and loss/gain of taxa 
+
+254 
+
+255 
+
+256 
+
+257 258 
+
+259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274 275 
+
+Differential abundance analysis between wild and domesticated animals was performed using MCMCglmm (Hadfield, 2010; Sweeny et al., 2023) for the 100 most abundant microbial genera in each host genus, using CLR-normalised abundances as the response variable and allowing for different intercepts and interaction effects for both domestication status and host genus (after excluding humans and feral sheep). No adjustment of pMCMC was performed, as standard frequentist approaches for multiple-testing adjustment may not be appropriate for Bayesian p-values, but instead we used a more stringent threshold of pMCMC < 0.01. To understand if the detected shifts in abundance are consistent across all three wild-domestic pairs, we also ran the analysis separately for each of the three host genera, without the host genus interaction term. Finally, to put the above analyses into context we identified which of these taxa are typical of human oral microbiota by testing humans against all wild animals for the same microbial genera. This allowed us to assess whether the changes in abundance between wild and domesticates may reflect a ‘humanisation’ of the oral microbiome as a result of domestication. 
+
+Beyond changes in abundance, we aimed to identify taxa that are lost or gained in domesticated animals. To do this, we first detected structural zeros (true presence/absence) across host species using ANCOM-BC2 (Lin & Peddada, 2024), for all genus-level taxa and with host species as the primary variable of interest (again excluding humans and feral sheep). The structural zeros output was then used to identify loss and gain of taxa in domesticates. If a microbial genus was present in the domesticated species and absent in its wild counterpart, it was considered a ‘gain’, whereas the reverse pattern was considered a ‘loss’. 
+
+276 Functional capacity of the microbiome 
+
+277 Three different approaches were used to investigate the functional capacity of the oral 278 microbiome of domesticates and wild species: gene abundances, KEGG pathway 279 abundances, and functional trait completeness inferred with distillR (Alberdi, 2025). The 280 KEGG pathways were obtained by mapping the KEGG annotations from DRAM (after 281 filtering and decontaminating the gene table) to pathways using the KEGGREST R package 282 (Tenenbaum & Maintainer, 2024). Pathway name and class were retrieved with the 283 ‘keggGet’ function. After compiling lists of all genes in each pathway, the completeness 284 (percentage of genes present) and abundance (as the total gene abundance) of each 285 pathway were calculated for the entire dataset and separately for every sample. Pathways 286 that were unrelated to microbiome function (e.g., referring to human diseases, organismal 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+287 systems and viruses) or with less than 20% of genes present in the dataset were removed 288 as spurious. Functional traits were identified with the distillR R package (Alberdi, 2025) and 289 further aggregated to the compound level, producing a table with functional annotations such 290 as ‘methionine degradation’ and ‘betaine biosynthesis’ and their completeness in each 291 sample. 
+
+292 Gene and pathway abundances were CLR-normalised before downstream analysis, but 293 functional trait values from distillR were not, because they were quantified in terms of 294 completeness, not abundances. For all three, the compositional differences were visualised 295 using RDA ordinations, the effects of genus, domestication status and their interaction were 296 tested using PERMANOVA, while also accounting for the number of reads. Differential 297 abundance analysis of all retained KEGG pathways was performed as described for genus298 level taxonomic abundances. 299 To investigate potential adaptation of the oral microbiome to starch consumption, we 300 focused on the abundances of genes encoding for microbial amylases and the amylase301 binding protein abpA. Amylase genes were identified by filtering the DRAM annotations for 302 enzyme committee (EC) numbers 3.2.1.1 (α-amylases), 3.2.1.2 (β-amylases), 3.2.1.3 (γ303 amylases) and 3.2.1.133 (maltogenic amylases). We then tested if their overall relative 304 abundance differed by domestication status (domestic, feral, wild), diet (with _Ovis_ and _Equus_ 305 denoted as herbivores and _Sus_ as omnivores), the domestication-diet interaction, and, 306 finally, read count using ANOVA and Tukey’s HSD. Amylase-binding proteins were not 307 annotated by DRAM, so they were identified manually using HMMER3 (Eddy, 2009). 308 Specifically, we used ‘hmmbuild’ to create an HMM profile for abpA based on an alignment 309 of 33 protein sequences from various _Streptococcus_ species as well as five _Gemella_ and 310 one _Granulicatella_ genomes (Supplementary Table 2). Then, we used ‘hmmsearch’ to 311 search for matching sequences across the translated open reading frames identified by 312 DRAM, and for any matches we extracted mapping and taxonomic information of the contigs 313 in which they were located. The per-sample abundances of any annotations were calculated 314 based on contig mapping statistics, using the same thresholds as described above (98% 315 average nucleotide identity and 50% breadth of coverage). Hits were validated by searching 316 against the RefSeq protein database using protein-protein BLAST (Madden, 2003). 
+
+317 Phylogenetic analysis of MAGs 
+
+318 To understand if domesticated animals have been colonised by human-derived 319 microorganisms due to proximity with humans, we relied on the bacterial and archaeal 320 phylogenetic trees created using the GTDBtk ‘de_novo_wf’ workflow and pruned to include 321 only MAGs with completeness >75% and contamination <5%. 322 To test for associations between MAGs found in domesticated animals to those found in 
+
+322 To test for associations between MAGs found in domesticated animals to those found in 323 their wild counterparts or in humans, two different approaches were used, one based on tree 324 topologies and the other based on phylogenetic distances. For both approaches, we 325 considered all feral sheep as domesticated, with the logic that they have undergone 326 domestication in the past. 327 In the topology-based analysis we compared the frequency of occurrence of nodes with 328 three different topological patterns: ((domestic, wild), human); ((domestic, human), wild); 329 and ((human, wild), domestic). The ((domestic, wild), human) topology, or ((D,W),H) for 330 short, and the ((D,H),W) topology represent higher relatedness between a MAG isolated 331 from a domesticated animal with a MAG isolated from either its wild counterpart or a human, 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+332 respectively. The ((H, W), D) topology represents a less likely scenario that groups human333 derived MAGs and wild animal MAGs to the exclusion of domesticated MAGs. Cases in 334 which the wild and domesticated animals were not from same wild-domesticated pair were 335 not considered in this analysis. MAG presence was established using both assembly- and 336 mapping-based approaches (see above). To identify these nodes, we first considered all 337 nodes that split MAGs from any single host species on one side, and MAGs from any two 338 host species (exactly) on the other side. Valid nodes with the ((D,W),H), ((D,H),W) and 339 ((H,W),D) topology had to have ‘D’ and ‘W’ MAGs from the same host genus, otherwise they 340 were classified as “other”. To assess the significance of the observed patterns, a 341 permutation test was performed, randomly shuffling host species labels (while retaining 342 MAG identity) 100 times, and the frequencies of different node types were calculated again. 343 The observed counts and proportions of node types were compared to the permuted results. 344 For the distance-based analysis, we focused on MAGs found in domesticates and calculated 345 the phylogenetic distance to the nearest wild counterpart MAG and to the nearest human 346 MAG. As the point of this analysis was to understand if domesticates retain their ancestral 347 MAGs or have them replaced by a related human lineage, we limited its phylogenetic scope 348 by requiring that either the human or the wild MAG comes from the same genus as the 349 domestic one. MAGs that were identified in more than one host species via mapping were 350 represented in the phylogeny as multiple tips (one per host species) with a branch length of 351 zero. 352 
+
+353 **Results** 
+
+- 354 Sequence processing 
+
+- 355 After mapping against the combined human, host and PhiX reference genomes, the dental 356 calculus samples retained a median of 17,442,101 reads (range: 152 - 128,570,126) and 357 the negative controls (including museum environmental swabs, extraction and library 358 preparation blanks) had a median of 828 reads (range: 0 - 670,379) (Supplementary Table 359 1). 
+
+- 360 At least one contig could be assembled from 119 of the 121 dental calculus samples (median 361 number of contigs per sample: 35,667, range: 1 - 194,338) and 115 of these had at least 362 one contig longer than 1,000 bp. The median number of contigs > 1,000 bp in these samples 363 was 5,861 (range: 1 - 33,534). Contigs could be assembled from only eight negative controls 364 (range: 1 - 151 contigs per negative control) with only seven contigs longer than 1000bp, all 365 in museum environmental swabs (Supplementary Table 1). 
+
+- 366 For the contig-based analysis of the metagenomes, we characterised a reference set of 367 685,589 contigs, which were obtained after clustering all contigs longer than 1000 bp across 368 all samples at 98% identity. In total, we identified 7,779 microbial species-level taxa in our 369 dataset (7,520 bacteria and 259 archaea), whose per-sample abundances were determined 370 by mapping the metagenomic reads to the reference contigs. After decontamination and 371 abundance filtering, 2,641 of these taxa were retained (Supplementary Figure 3, 372 Supplementary Table 3). We also removed eight samples as poorly preserved, either 373 because they had less than 10,000 classified reads or because they had a high skin and 374 soil microbial proportion compared to oral, according to the decOM source-tracking results 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 375 (Supplementary Figure 4, Supplementary Table 4). After this procedure, we retained 113 376 samples for downstream analyses. 
+
+- 377 Microbial richness varies among domesticated species 
+
+- 378 We identified a median of 205 microbial species (range: 16 - 414) among 112 samples with 
+
+- 379 at least 20,000 classified reads (Figure 1A, Supplementary Table 5). Host genus was the 
+
+- 380 most important variable explaining species richness (Table 2), with all pairwise comparisons 
+
+- 381 among non-human genera showing significant differences (Figure 1A, Supplementary Table 
+
+- 382 6). With the exception for _Ovis_ - _Homo_ , all other comparisons with human were also 
+
+- 383 significant, with _Homo_ showing lower oral microbial species richness. Notably, the species 
+
+- 384 of the genus _Sus_ (domestic pig and wild boar) had the most diverse microbiomes, which is 385 typical for mammals with omnivorous diets (Moraitou et al., 2026). 
+
+- 386 Domestication status did not have a consistent directional effect and instead affected 
+
+- 387 richness differently in different host genera (Figure 1A, Table 2). The genus _Equus_ showed 
+
+- 388 significantly lower diversity in domestic horses than in plains zebras (Supplementary Table 
+
+- 389 6, Figure 1A). In contrast, in the other two genera, domesticated animals showed higher 
+
+- 390 richness, albeit not significantly so. The feral sheep of St Kilda and the wild argali both had 391 lower microbiome richness than the domestic sheep (Figure 1A). 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+
+
+392 393 **Figure 1. Comparison of taxonomic composition and richness. A)** Species richness of dental calculus 394 microbiome in domesticated and wild study species and humans, after decontamination and rarefaction to 395 20,000 classified reads. **B)** Phylum-level microbiome composition across host groups. **C)** Redundancy 396 analysis (RDA) ordination on CLR-transformed abundances, using host species as constraints (except for 397 human). Different colours correspond to host species and genera and different shapes indicate the 398 domestication status (open circles – domesticated, open triangles – feral, closed circles – wild). The violin 399 plots along the axes show the distributions of the host species along that axis. The phylopic icons, plotted 400 using the rphylopic R package (Gearty & Jones, 2023), indicate the centroid of each host species (for sheep 401 the centroid represents only the fully domestic sheep). Note that sheep ( _Ovis aries_ ) samples are split into 402 feral (triangles) and truly domestic sheep (circles) in all panels. 403 404 **Table 2. Effect of host genus and domestication on species richness.** ANOVA (analysis of variance) 405 results on species richness (after decontamination and rarefaction) using as explanatory variables host 406 genus, domestication status as well as the interaction between them, after accounting for the number of 407 <u>reads mapping to contigs (to account for the data content of each sample).</u> **Term Sum Sq F-value** **<u>p-value</u>** Contig-mapped reads 47703.3 11.44 0.001 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+|Hostgenus|716656.8|57.29|< 0.001|
+|---|---|---|---|
+|Domestication|6008.8|0.72|0.489|
+|Hostgenus : Domestication|132460.7|15.88|< 0.001|
+|Residuals|354677.1|||
+
+
+
+408 
+
+409 Humanisation of the oral microbiome evident in sheep and horses, but not 410 pigs 
+
+411 Across all host species the oral microbiome was dominated by three bacterial phyla: 412 Pseudomonadota, Bacillota and Actinomycetota (Figure 1B). In addition, in microbiomes of 413 the two omnivorous genera _Sus_ (wild boar and domestic pig) and _Homo_ , we also detected 414 considerable proportions of the bacterial phylum Chloroflexota, as well as several archaeal 
+
+415 phyla (Figure 1B), as is typical of animalivorous and omnivorous mammals (Moraitou et al., 416 2026). 
+
+417 Host genus was the most important factor explaining oral microbiome composition both in 418 terms of presence/absence and abundance of microbial species (Figure 1C, Supplementary 419 Figure 5A,B) and accounting for 15-29% of variance depending on the distance metric 420 (PERMANOVA p-value < 0.001; Supplementary Table 7). Domestication status, as well as 421 its interaction with host genus, had smaller but still significant effects, explaining 4-5% of the 422 variances for all three metrics (p-value < 0.001; Supplementary Table 7). The number of 423 reads had a small but significant impact across all metrics, but as expected it was larger for 424 Jaccard distances (R<sup>2</sup> = 3%, p-value = 0.001) compared to CLR- or PhILR-normalised 425 abundances (R<sup>2</sup> = 1%, p-value = 0.01; Supplementary Table 7). 
+
+425 426 427 428 
+
+Human samples clustered near the centre of the first and second ordination axes of the ordination, regardless of the distance metric used (Figure 1C, Supplementary Figure 5A,B). Domestic horses and sheep were shifted towards the centre compared to their wild counterparts, zebras and argalis, respectively, indicating a trend towards the humanisation of the oral microbiome in domesticates. Supporting this interpretation, we found smaller distances between the dental calculus microbiomes of domesticates and the human centroid (Figure 2), but they were realised in a different way in the two genera. Specifically, the horse oral microbiome was more similar to the human centroid when considering abundanceinformed metrics (CLR- and PhILR), but not for presence/absence-based distances, whereas the opposite was true for sheep (Figure 2). The feral sheep of St. Kilda showed intermediate levels of similarity to humans, being placed between the wild argali and fully domestic sheep, but closer to the wild animals, in line with alpha diversity results (Figure 1A). In the genus _Sus_ we found no evidence of humanisation of the oral microbiome, regardless of metric (Figure 2). 
+
+429 
+
+430 431 432 433 434 
+
+435 
+
+436 intermediate levels of similarity to humans, being placed between the wild argali and fully 437 domestic sheep, but closer to the wild animals, in line with alpha diversity results (Figure 438 1A). In the genus _Sus_ we found no evidence of humanisation of the oral microbiome, 439 regardless of metric (Figure 2). 440 Despite this observed humanisation in domestic _Equus_ and _Ovis_ , when comparing the 441 multivariate variance (average distance to the group centroid) of wild and domesticated 442 microbiomes (across all genera), we found no significant differences (ANOVA: p = 0.36), 443 suggesting that domesticate microbiomes were not significantly more similar to each other 444 than the wild microbiomes. However, multivariate variance did differ between host groups 445 (ANOVA: F=4.8, p < 0.001). Specifically, wild boars had the most variable microbial 446 communities, significantly so compared to feral sheep, human and argali samples (Tukey’s 447 HSD: p-values < 0.05; Supplementary Table 8; Supplementary Figure 5C). 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+448 
+
+
+
+**Figure 2.** Distance of the taxonomic composition of each sample to the human centroid, calculated using different data normalisations and distance metrics. Top: Jaccard distances on presence-absence data. Middle: Aitchison distances (Euclidean distances on CLR-transformed data). Bottom: Euclidean distances on PhILR-transformed data. Asterisks indicate significant differences between the different domestication categories of a host genus, identified using a Kruskal-Wallis test: “*” for p < 0.05, “**” for p < 0.01, “***” for p < 0.001. 
+
+449 450 451 452 453 454 455 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 456 Consistent shifts in microbiome abundances present in domesticates 
+
+457 Differential abundance analysis was run using MCMCglmm for 189 genus-level taxa, 458 representing the 100 most abundant microbial genera in each non-human host genus. 459 Across the three host genera we observed repeated, consistent shifts in taxon abundances 460 between wild and domesticated counterparts for several microbial taxa (using pMCMC < 461 0.01 to identify the most robust results; Supplementary Table 9; Figure 3A). One of these, 462 the typical oral archaeon _Methanobrevibacter_ (Granehäll et al., 2021; Pilliol et al., 2024), 463 was enriched in domesticates in all three independent within-genus comparisons. Several 464 others show a significant positive effect in one host genus and a positive trend, albeit not 465 significant, in one or in both remaining host genera, such as _Olsenella_F_ (typical oral taxon; 466 Dewhirst et al., 2001) and Anaerovoraceae taxon RUG099 (isolated from the horse gut; 467 Gilroy et al., 2022) (Figure 3A; Supplementary Figure 6). On the other hand, we also found 468 taxa consistently depleted in domestic animals: the most notable example is _Basfia_A_ , a 469 taxon isolated from the rumen (Kuhnert et al., 2010), but also reported in the oral cavity. In 470 addition, several more taxa were depleted in domestic horses or sheep with non-significant 471 negative trends in the other genera, e.g., the ruminant-associated _Mannheimia_ (Angen et 472 al., 1999) and the oral commensal _Streptococcus_ (Abranches et al., 2018) (Figure 3A; 473 Supplementary Figure 6). Overall, we found a larger number of significant comparisons 474 within _Equus_ (N = 41) and _Ovis_ (N = 26) than within _Sus_ (N = 8; Supplementary Table 9) _._ 475 Among the domestic-associated taxa, some were also enriched in humans, most notably 476 _Olsenella_F_ and _Methanobrevibacter_A_ (Figure 3A; Supplementary Figure 6), providing 477 further evidence for the humanisation of the domesticated oral microbiome, which may occur 478 either due to horizontal transfer of symbionts or due to similar host filtering conditions in 479 humans and domesticates. Conversely, those taxa that are consistently depleted in 480 domesticates also show low abundance in humans compared to wild animals. This is most 481 marked, unsurprisingly, in the ruminant-associated _Basfia_ _A and _Mannheimia_ (Angen et al., 482 1999; Kuhnert et al., 2010), but also seen in typical oral taxa, such as _Streptococcus_ , 483 _Lautropia_ and _Neisseria_ (Figure 3A). 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+484 485 486 487 488 489 490 491 492 493 494 495 496 497 498 499 500 501 
+
+
+
+**Figure 3** . **Taxon gains, losses and abundance changes. A)** Results of four runs of differential abundance analysis with MCMCglmm. From left to right: all domestic against all wild samples (while accounting for host genus, and after removing feral sheep and humans), domestic horses against plains zebras, domestic sheep against argalis, domestic pigs against wild boars, and humans versus all wild species. Only taxa that were differentially abundant in a least one comparison are presented (using pMCMC < 0.01) and ranked according to the estimated coefficient, indicating abundance change in domesticates in the first comparison. Colour signifies the estimated coefficient with domestic species or humans as a reference (red: enriched in domesticates/humans, blue: enriched in wild). Asterisks indicate a comparison that was significant and passed the sensitivity analysis: “***” for pMCMC < 0.001, “**” for pMCMC < 0.01, “*” for pMCMC < 0.05, “.” for pMCMC  < 0.1. **B)** Genus-level gains of taxa in domesticates, excluding taxa that are lost in even one of the wild-domestic pairs. **C)** Genus-level losses of taxa in domesticates, excluding taxa that are gained in even one of the wild-domesticated pairs. **D)** Summary of frequency of loss or gain of taxa in domesticates across the three wild-domestic pairs in this study. The numbers indicate the number of genus-level taxa in a given category (for instance, 67 taxa are lost in one wild-domestic pair, but gained in another, while 186 taxa are gained in one pair and never lost). This value is also reflected in the tile colour. The black outlines highlight taxa that are only ever lost (taxon losses > 0 and taxon gains = 0; same taxa as panel **B** ) or only ever gained (taxon gains > 0 and taxon losses = 0; same taxa as panel **C** ). 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 502 Several taxa are consistently lost or gained in domesticates 
+
+503 Next, we investigated if domestication leads to consistent turnover of specific microbial taxa. 504 Losses were more frequent (N = 736) than gains (N = 306), both overall and within each 505 host genus (Figure 3D, Supplementary Table 10), with most events occurring in a single 506 wild-domestic pair (Figure 3B,C). However, we identified one taxon that was consistently 507 gained in domesticates of all three host genera (Figure 3B,D): _Olsenella_ , and more 508 specifically a clade related to _O. uli_ , a common member of the human oral microbiome 509 (Dewhirst et al., 2001). Note that the related clade _Olsenella_F_ was also present in wild 510 hosts (as are other _Olsenella_ clades), but was nonetheless more abundant in domestic 511 species (Figure 3A; Supplementary Table 9). 
+
+512 
+
+513 
+
+514 
+
+515 
+
+516 
+
+517 
+
+518 
+
+519 520 521 522 523 524 525 526 527 528 
+
+Four taxa were consistently lost in domesticates (Figure 3C,D): _Enterococcus_A_ (a common mammalian gut commensal; Aarestrup et al., 2002), _Simonsiella_ (found in the oral cavity of warm-blooded vertebrates; Hedlund & Tønjum, 2015), _Saccharicrinis_ (isolated from marine environments; Bachmann, 1955; Yang et al., 2014) and _Psychrobacter_ (isolated from seawater and processed meat; Juni & Heym, 1986) (Supplementary Table 10). The first two broadly agree with the differential abundance analysis, as _Enterococcus_A_ was significantly depleted in domesticates and _Simonsiella_ showed a similar but non-significant trend (Supplementary Table 9). _Saccharicrinis_ and _Psychrobacter_ were not abundant enough to be included in differential abundance analysis and therefore may reflect spurious classifications or occasional external contamination. Among all domesticates, horses have lost the most taxa (Figure 3C), in agreement with their reduced species richness (Figure 1A). Perhaps unexpectedly, even domestic pigs and sheep showed more losses than gains, despite having a higher species richness than their wild counterparts (Figure 1A). This could be because losses and gains were calculated per host species, whereas alpha diversity was assessed per sample. However, there may also be a technical reason, as the calculation of structural zeros with ANCOMBC required a 10% prevalence cut-off, meaning it is ignoring some rare taxa. 
+
+529 
+
+530 531 
+
+532 
+
+533 
+
+534 
+
+535 536 537 538 539 540 541 542 543 544 545 
+
+# Domestication may lead to loss of functional potential in the oral microbiome 
+
+Functional analysis was performed on the same set of contigs used for taxonomic profiling. We identified 20,912 unique features, 12,630 of which were retained after decontaminating the gene table and filtering out low-prevalence genes. 111 samples were sufficiently preserved for this analysis. Of the retained genes, the 5,829 KEGG annotations accounted for 96% of total gene abundance and mapped to 358 unique KEGG pathways. After filtering spurious annotations and pathways with low completeness, 102 pathways were retained (Supplementary Table 11). We also identified 145 functional traits with distillR, 76 related to compound degradation, 62 related to biosynthesis, and seven related to structural components (Supplementary Table 12). 
+
+As observed for microbial taxonomic composition, host evolutionary relationships were also the main drivers of functional composition (Figure 4A, Supplementary Figure 7). Regardless of metric (gene abundances, pathway abundances, or distillR functional trait completeness), host genus explained the largest percentage of variance at 25-27% (p-values = 0.001; Supplementary Table 13). Domestication status, both independently and as an interaction with host genus, had a significant effect in all cases. For gene and pathway abundances, the independent effect (6% and 10% of variance, respectively; p-values < 0.001) was larger 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+546 than the interaction (about 5% for both; p-values < 0.005; Supplementary Table 13). For the 547 functional trait completeness, the independent effect of domestication (3%, p-value = 0.014), 548 was slightly smaller than the interaction (4%, p-value = 0.004; Supplementary Table 13). 549 Domestic animal microbiomes were characterised by a depletion of KEGG pathways. Out 550 of 102 KEGG pathways only two were enriched in domestic animals (MCMCglmm pMCMC 551 < 0.01; Supplementary Table 14), and both of them only in the comparison of horses vs. 552 zebras, whereas 17 pathways were significantly depleted in at least one and often two 553 domestic-wild comparisons (most often in sheep and pigs; Figure 4B; Supplementary Table 554 14). The most consistently depleted pathways were related to polysaccharide metabolism, 555 such as the biosynthesis of poly-N-acetyl-glucosamine (PGA) exopolysaccharide (part of 556 the ‘Biofilm formation – _Escherichia coli_ ’ pathway) and cellulose degradation by beta557 glucosidase (part of the ‘Starch and sucrose metabolism’ pathway) (Figure 4B; 558 Supplementary Table 14). The decreased abundance of the beta-glucosidase gene, a key 559 enzyme for cellulose degradation, in domestic animals may be in response to a more 560 digestible diet with less plant fibre. The reason for the decreased abundance of the PGA 561 gene is less obvious, but it has previously been associated with biofilm formation and 562 increased virulence of periodontal pathogens (Shanmugam et al., 2015). 
+
+563 
+
+564 565 566 567 568 569 
+
+Despite domesticated microbiomes being more similar to those of humans in terms of taxonomic composition (Figure 2), we obtained mixed evidence for the functional profiles. We found no increased similarity between domesticates and humans in terms of gene abundances, and in terms of pathway abundances domestic sheep were functionally more human-like than feral sheep, whereas, surprisingly wild zebras were more human-like than domestic horses (Supplementary Figure 8). 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+570 571 572 573 574 575 576 577 578 
+
+
+
+**Figure 4. Functional comparison of the oral microbiome. A)** Redundancy analysis ordination on CLRtransformed gene abundances using host species as constraints. Host species is designated by different colours, whereas the domestication status is shown with different shapes. The violin plots along the axes show the distributions of the host species along that axis. The phylopic icons indicate the centroid of each host species. **B)** Estimated log-fold changes in abundance for the KEGG pathways that were found to differ significantly in at least one comparison: domestic horses compared to plains zebras (blue square), domestic sheep against argalis (green diamond), and domestic pig against wild boar (orange triangle). Higher opacity of the points indicates significant comparisons (MCMCglmm pMCMC < 0.01). 
+
+- 579 Domesticated herbivore microbiomes respond to increased starch 580 consumption 
+
+- 581 As starch is often added to the feed of domestic animals (Julliand et al., 2006; Lunesu et al., 582 2021) and is known to impact the microbiome, we specifically focused on the abundances 583 of amylases, the enzymes responsible for digesting starch. We found that α-amylases are 584 the most abundant amylase type (Figure 5), mostly represented by the KEGG orthologue 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+585 K05343 (maltose alpha-D-glucosyltransferase / alpha-amylase [EC:5.4.99.16 3.2.1.1]). 586 Total relative abundance of amylases was strongly affected by domestication status 587 (ANOVA F = 23.9 p-value < 0.001), while no other factors (diet, diet-domestication 588 interaction and read count) were significant (F < 2, p-value > 0.2). Unexpectedly, the feral 589 sheep microbiomes encoded for most amylase genes, whereas domestic and wild 590 microbiomes did not differ significantly (Table 3). Still, domestic sheep have on average a 591 higher relative abundance of amylases than argalis (0.15% and 0.05%, respectively), as is 592 the case for horses compared to zebras (0.21% and 0.16%). However, this not the case for 593 domestic pigs compared to wild boars, which have comparable values (ca. 0.18% for both) 594 (Figure 5). Microbial amylases are encoded by a diversity of oral taxa such as _Actinomyces,_ 595 _Arachnia_ , _Streptococcus, Flexilinea_ and _Propionibacterium_ . However, in horses and sheep 596 the amylase profiles appear each to be dominated by a single genus: _Propionibacterium_ in 597 domestic horses and _Actinomyces_ in domestic and feral sheep (Figure 5). This mirrors the 598 differences in abundance of these taxa, as _Actinomyces_ was most abundant in feral sheep 599 and _Propionibacterium_ in domestic horses (Supplementary Figure 6), possibly indicating that 600 these taxa increased in abundance in response to the diet shift towards starch-containing 601 food items. Consistent with this, the amylase profiles of wild boars and domestic pigs were 602 more similar to each other, which is expected given that wild boars are omnivores, and 603 therefore their diet may not have changed considerably with domestication. 
+
+604 605 **Table 3. Effect of domestication status on the abundance of amylase genes.** Tukey HSD results testing 606 for differences in total relative abundance of amylase genes between domestication status categories. This 607 analysis included samples from all genera except humans, with the ‘feral’ category specifically referring to 608 the feral St Kilda sheep. The feral sheep are included here, despite being excluded from other analysis, 609 <u>because they show a markedly increased proportion of amylase genes (See Figure 5).</u> 
+
+|**Comparison**|**Difference**|**Adjustedp-value**|
+|---|---|---|
+|feral-wild|0.173|<0.001|
+|domesticated-|0.032|0.341|
+|wild|||
+|domesticated-|-0.141|<0.001|
+|feral|||
+
+
+
+610 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+
+
+611 612 **Figure 5. Relative abundances of amylase genes across host species. Left:** Bars are coloured by the 613 amylase type. **Right:** Bars are coloured by the bacterial genus encoding the gene. The eight microbial 614 genera accounting for most amylase abundance are shown in distinct colours, while the remaining are 615 labelled as ‘other’. The label ‘unclassified’ indicates genes found on contigs that could not be taxonomically 616 classified at the genus level by CAT. 
+
+- 617 
+
+618 We also investigated the presence of amylase-binding protein abpA, a cell-wall-associated 619 protein encoded by certain oral species of _Streptococcus,_ allowing them to utilise host 620 salivary amylases (Nikitkova et al., 2013). Fellows Yates et al. (2021) found increased 621 abundances of abpA genes in the oral microbiome of modern humans compared to other 622 primates, likely as a response to higher starch consumption. As this gene was not present 623 among gene annotations, we identified it based on sequence similarity with publicly available 624 abpA proteins. Beyond reproducing the finding of _Streptococcus_ -encoded abpA in modern 625 humans (based on three annotations with high similarity: E-values < 10<sup>-7</sup> ), we only found 626 low-confidence hits to abpA in _Desulfobulbus_ from domestic sheep (one annotation with E- 627 value = 0.048) and in _Neisseria_ from a single pig sample (E-value = 0.011) (Supplementary 628 Figure 9). Owing to the relatively high E-values, the function of these genes cannot be 629 established, especially for the _Desulfobulbus_ -encoded sequence, as it is considerably 630 shorter than a typical abpA gene (139 amino acids as opposed to approximately 200). Its 631 similarity to an outer membrane protein suggests the presence of shared domains between 632 the identified gene and abpA (BLAST against RefSeq: E-value = 2e-71, percent identity = 633 78.4%). Based on these results, the presence of the abpA genes in nonhuman oral 634 microbiomes cannot be established. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+# 635 Ancestral microbial lineages are retained in domesticates rather than 636 replaced by human-derived taxa 
+
+637 To understand if domesticates retain their ancestral microorganisms, or if they are colonised 638 by human-derived lineages, we analysed a dataset of 187 MAGs with completeness >75% 639 and contamination <5% (177 bacteria and 10 archaea; Supplementary Tables 15, 16, 640 Supplementary Figures 10, 11). Both a topology- and a distance-based approach were 641 employed. For the topology-based approach we identified nodes that separated, on the one 642 side, a clade containing MAGs from a single domestic-wild pair and, on the other side, a 643 clade containing only human MAGs: we refer to this as a node with a ((domestic, wild), 644 human) topology. We similarly identified ((domestic, human), wild) and ((wild, human), 645 domestic) nodes, which would reflect host-switching events from humans to domestic 646 animals or wild animals, respectively. Finally, to provide a frame of reference, we grouped 647 all nodes that split a clade of MAGs from a single host species and a clade from any other 648 two host species under the label ‘other’. Of the 29 nodes that fit any of the above criteria, 649 seven (24% of 29) showed a ((D, W), H) topology, more frequently than expected by chance 650 (Figure 6A, Supplementary Table 17). Six of the seven ((D, W), H) clades contained MAGs 651 found in the genus _Sus_ (Supplementary Figure 12). The one remaining clade was from 652 _Equus_ , highlighting that, despite being more phylogenetically and geographically distant 653 than boars and pigs, zebras and domestic horses still carry some highly similar oral 654 symbionts (Figure 6A). No nodes indicating host switching were detected. 
+
+654 symbionts (Figure 6A). No nodes indicating host switching were detected. 655 The phylogenetic distance-based analysis roughly agreed with the topologies, but in addition 656 detected some putative human-derived microorganisms in sheep and horses. This analysis 657 included 87 MAGs that were found in domestic animals and were in the same genus as 658 another MAG found either in humans or the wild counterpart. Three of these domestic MAGs 659 were identified as present in two different domestic hosts, so they were analysed twice, 660 leading to 90 comparisons in total. Underscoring the extensive similarities within the genus 661 _Sus_ , all 70 analysed MAGs from domestic pigs were either also present in boars, or had 662 their closest relative assembled from boars (Figure 6B, Supplementary Table 18). In 663 contrast, though, in sheep we detected genomes of _Actinomyces_ , _Desulfobulbus_ and 664 _Porphyromonas_ (four out of 13 analysed MAGs) that were more closely related to human 665 strains than to any argali strains. However, in none of the cases were the human and 666 domestic genomes each other’s closest relative, with genomes from different hosts found 667 between them in the phylogeny (Supplementary Figure 10), making it unlikely that these 668 indeed represent host-switching events. In horses we identified a more plausible host669 switching candidate: one of seven MAGs tested, g__Olsenella_F_3, was a sister lineage to 670 s__Olsenella_uli_1, a typical oral taxon assembled from humans (Supplementary Figure 671 10). 672 In summary, both analyses suggest that ancestral oral microorganisms tend to be retained 673 in domestic animals, and that replacement by human-derived strains is not common. One 674 exception may be _Olsenella_ , a typical oral taxon, which not only shows high similarity 675 between domestic horses and humans, but also consistently appears enriched in domestic 676 animals (Figure 2). However, it is important to note that only abundant genomes can be 677 assembled into MAGs, and consequently low-abundance human-derived genomes would 678 have been missed in these analyses. 679 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+
+
+680 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+681 682 **Figure 6. A)** Observed (orange point) and permuted (boxplots) counts and percentages of 683 different types of MAG topologies: ((D, H), W) for ((domestic, human), wild); ((D, W), H) for 684 ((domestic, wild), human); ((H, W), D) for ((human, wild), domestic). Note that we required 685 domestic and wild hosts to belong to the same genus. The “other” category includes all 686 other nodes that split MAGs from any single host species on one side, and MAGs from 687 exactly two other host species on the other side. **B)** Comparison of phylogenetic distances 688 between MAG found in domestic animals to the nearest MAG in the respective wild 689 counterpart and to the nearest MAG found in humans. Squares indicate distances that 690 were obtained from the phylogenetic tree of the assembled MAGs, whereas crosses 691 indicate cases where one of the MAGs in the comparison was found through mapping. 692 The dotted parity line represents equal phylogenetic distance to wild and human MAGs. 693 Labelled MAGs show closer phylogenetic distance to a human MAG than to a wild MAG. 
+
+687 688 689 690 691 692 693 694 695 **Discussion** 
+
+696 Several studies exist on the effects of domestication and captivity on animal gut microbiomes 697 (McKenzie et al., 2017; Reese et al., 2021, among others), yet very few have considered 698 other host-associated microbial communities (Podar et al., 2024). Here we investigate 699 differences and similarities in museum-preserved oral microbiomes of three wild-domestic 700 mammalian pairs that represent distinct genera and differ in their diet and time of 701 domestication. Consistent with the domestic (Reese et al., 2021) and captive gut 702 microbiome (McKenzie et al., 2017), host taxonomy had the strongest effect on the 703 taxonomic and functional composition of the oral microbiome, with domestication status 704 showing a smaller but persistent effect (Figure 1C, Supplementary Figure 5A, B) split almost 705 equally between an independent effect, estimated across all host genera, and a host-genus706 dependent (interaction) effect (Supplementary Table 7). 707 Although the three host pairs considered here differ in terms of the evolutionary, 708 geographical and ecological distances between their domestic and wild counterparts, and in 709 the time since domestication (see below), we recover consistent changes that set domestic 710 species apart. Specifically, we identify taxa that are consistently lost, gained, depleted or 711 enriched in all domesticates (Figure 3). Taxa consistently enriched in domesticates, such as 712 _Olsenella_ and _Methanobrevibacter_ , are also enriched in humans (Figure 3, Supplementary 713 Figure 6). These taxa may drive the observed humanisation of the domesticate oral 714 microbiome (Figure 2), a phenomenon also reported by previous studies of the primate gut 715 microbiome (Clayton et al., 2016; Nishida & Ochman, 2021). Both _Olsenella_ and 716 _Methanobrevibacter_ are typical members of the human oral microbiome (Dewhirst et al., 717 2001; Pilliol et al., 2024), with _Methanobrevibacter_ especially predominant in the dental 718 calculus of pre-Industrial humans (Gancz et al., 2023; Granehäll et al., 2021). 719 _Methanobrevibacter_ is also common in the gut (Samuel et al., 2007), where it has already 720 been associated with captivity in rhinoceroses (Gibson et al., 2019). If confirmed across a 721 wider range of host species, _Olsenella_ and _Methanobrevibacter_ could serve as 722 ‘domestication indicators’ for the oral microbiome, similar to how _Prevotella_ and _Bacterioides_ 723 are characteristic of the gut microbiome in captivity (Clayton et al., 2016). 724 It is important to note that the increased abundance of these taxa in domestic animals does 725 
+
+It is important to note that the increased abundance of these taxa in domestic animals does not necessarily reflect colonisation by human-derived microbiota and may instead be driven 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+726 by shared selective pressures in domesticates and humans, e.g., due to similar diet. In the 727 case of _Olsenella_ we found some limited evidence for horizontal transfer from humans: the 728 two most closely related genomes of this taxon were assembled from domestic horses and 729 humans (Supplementary Table 15, Supplementary Figure 10). However, as no _Olsenella_ 730 genomes were assembled from zebras, we cannot confirm if the ancestral lineage has been 731 replaced with a human-derived one in horses or if the taxon is naturally absent in zebras 732 (Supplementary Figure 10). For _Methanobrevibacter_ only a single MAG was assembled, not 733 allowing the investigation of evolutionary relationships (Supplementary Figure 11). Overall, 734 except for _Olsenella_ , our findings show that domestic species retain their microbiota, in 735 agreement with findings from the dog and wolf oral microbiome (Podar et al., 2024), but 736 contrasting with those from the primate gut (Nishida & Ochman, 2021). This suggests that 737 replacement of ancestral microbiota by human strains may be more common in primates 738 than other clades, possibly facilitated by evolutionary relatedness. Finally, it is important to 739 note that, while the MAG-based analysis performed here considers more information than 740 single-gene approaches used by previous studies (Nishida & Ochman, 2021; Podar et al., 741 2024), it is also inevitably biased towards the most dominant taxa, as those are more likely 742 to be assembled into MAGs and may miss human-derived taxa at low abundances. 743 Owing to the limitations imposed by what is available in natural history collections, we were 744 unable to obtain samples from direct wild ancestors of domestic sheep and horses, namely 745 the Asian mouflon ( _O. gmelini_ ; Z.-H. Chen et al., 2021; Her et al., 2022) and the Przewalski’s 746 horse ( _E. przewalskii_ ; Gaunitz et al., 2018). This was only possible for the domestic pig, 747 through the inclusion of the wild boar (or Eurasian wild pig). As a result, the phylogenetic 748 distance of domestic-wild pairs differed among the three included genera. The pig was 749 domesticated ~9K years ago from the wild boar (Giuffra et al., 2000) and the two are 750 considered subspecies by some researchers because they hybridise extensively (Iacolina 751 et al., 2018). If hybridisation leads to exchange of microbiota, it may explain the similarity in 752 microbiome composition between boars and pigs (Figure 1C) and the large number of 753 shared MAGs (Figure 6, Supplementary Figure 12). On the other hand, the domestic sheep 754 and the argali diverged ~3.5M years ago (Lv et al., 2024), while the domestic horse and 755 zebras diverged ~4M years ago (Orlando et al., 2009; Vilstrup et al., 2013). While this is a 756 potential caveat, a previous study on the gut microbiome that included both ‘perfect’ wild757 domesticated pairs and pairs with more distant wild relatives showed consistent results 758 independent of the phylogenetic distance (Reese et al., 2021). The same study proposed 759 that the effect of domestication may be less pronounced for hosts whose ecology changed 760 less as a result of domestication. 761 Our results show that the pig microbiome was least affected by domestication (Figures 1C, 762 2). This could be because they have a more direct wild ancestor included in the comparison, 763 which also shares a geographical range (most domestic pigs and wild pigs included here 764 were from Europe). It is also possible that pigs experiencing smaller change in ecology 765 during domestication compared to other domestic animals, because wild pigs already had a 766 generalist diet. In Central and Eastern Europe, where most of our pig samples come from, 767 it was historically common practice to lead pigs into the forest to find fodder seasonally or 768 year-round (Szabó, 2013; Tóth, 2025). This meant domestic pigs likely consumed a similar 769 diet to wild boars. This of course differs drastically from modern practices, which may explain 770 
+
+Our results show that the pig microbiome was least affected by domestication (Figures 1C, 2). This could be because they have a more direct wild ancestor included in the comparison, which also shares a geographical range (most domestic pigs and wild pigs included here were from Europe). It is also possible that pigs experiencing smaller change in ecology during domestication compared to other domestic animals, because wild pigs already had a generalist diet. In Central and Eastern Europe, where most of our pig samples come from, it was historically common practice to lead pigs into the forest to find fodder seasonally or year-round (Szabó, 2013; Tóth, 2025). This meant domestic pigs likely consumed a similar diet to wild boars. This of course differs drastically from modern practices, which may explain why the gut microbiome of modern domestic pigs from the USA differed significantly from 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+771 wild boars, both in terms of taxonomy and functional capacity, reflecting a less diverse diet 772 (Kuthyar et al., 2023). 
+
+773 Reese et al. (2021) also speculated that the effects of domestication may be weaker for 774 more recently domesticated hosts. Our study does not support this idea, as pigs were likely 775 domesticated during the Neolithic period (Vigne et al., 2009), roughly at the same time as 776 sheep (Zeder, 2008), yet we observed stronger differences in sheep than in pigs. However, 777 all factors discussed above, such as phylogenetic divergence, may obscure the relationship 778 between domestication time and microbiome differentiation. 779 We observe contrasting patterns of microbial richness between wild-domestic pairs (Figure 780 1A), which is also manifested in abundance shifts and losses of taxa (Figure 3). Specifically, 781 domestic horses showed lower microbiome richness compared to their wild counterparts, 782 whereas domestic pigs and sheep tend towards higher richness (albeit not significant; Figure 783 1A, Table 2, Supplementary Table 5). A potential caveat may be the very different 784 geographical origins for horses and zebras: horse specimens were all of European breeds, 785 whereas plains zebras were from sub-Saharan Africa (Supplementary Table 1). However, 786 previous research reported that geographical location had a much smaller impact on the 787 microbiome than domestication or captivity status (Clayton et al., 2016), while specifically 788 latitude showed no impact on oral microbiome richness (Moraitou et al., 2026). In addition, 789 our results on microbiome richness agree with previous work reporting higher gut 790 microbiome richness in Przewalski's horses than domestic horses (Metcalf et al., 2017), but 791 comparable richness between domestic pigs with wild boars (Kuthyar et al., 2023). We also 792 highlight that, as has already been shown for the gut microbiome (McKenzie et al., 2017; 793 Reese et al., 2021), domestication does not always result in less diverse oral microbiota and 794 that the effects may differ from species to species. 795 Along with taxonomic differences, we also detected consistent differences in the functional 796 potential of the oral microbiome in domesticates compared to wild species (Figure 4A, Figure 797 5, Supplementary Figure 7). Specifically, several pathways showed lower abundance in all 798 three domestic animals (Figure 4B). This deviates from a comparison of the gut microbiomes 799 of domestic pigs and wild boars, which found the domesticates to have a larger functional 800 diversity (Kuthyar et al., 2023). In horses and sheep, we found a significant depletion in the 801 starch and sucrose metabolism pathway, and especially a lower abundance of the beta802 glucosidase gene, which catalyses the degradation of cellulose. In combination with the 803 trend towards increased amylase abundance in these host species (Figure 5, Table 3), this 804 observation suggests that the oral microbiome may have adapted to a reduced fibre and 805 increased starch intake in domesticated animals. Once again, wild boars and pigs showed 806 fewer differences in functional capacity (Figures 4 and 5), which is consistent with a less 807 pronounced change in diet with domestication. 808 Finally, the feral sheep of St Kilda provided an opportunity to investigate whether, and to 809 what extent, the impact of domestication is reversible. Reverting to a wild lifestyle seemed 810 to partially restore a wild-like oral microbiome. The feral sheep oral microbiome was more 811 similar to that of the argali than to that of the domestic sheep, both in terms of richness and 812 taxonomic composition (Figures 1, 2). Even the abundances of the domestic-associated 813 _Olsenella_ and _Methanobrevibacter_ and the wild-associated _Mannheimia_ and _Basfia_ were 814 similar in feral sheep and argalis, whereas abundances of other taxa were intermediate 815 between wild and domestic (Supplementary Figure 6). Surprisingly, though, the feral sheep 816 of St Kilda showed a marked increase in microbial amylase genes, compared to both fully 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 817 domestic and wild counterparts (Figure 5, Table 3). These sheep rely on local grasses and 
+
+- 818 shrubs for their diet, so it is unclear what drove this increase in amylase genes, but it may 819 be a remnant of their domesticated past. 
+
+- 820 In conclusion, we find that the oral microbiome of domestic animals differs from that of their 821 wild counterparts both in terms of taxonomic composition and functional capacity, generally 822 reflecting increased proximity to humans and adaptation to increased starch consumption. 823 These differences are shared by all three host genera, despite inherent differences in their 824 ecology, digestion and dietary class. However, the degree of change differs among the host 825 pairs considered here, reflecting a multitude of factors, like the extent of dietary differences 826 and the time since phylogenetic divergence between domestic and wild counterparts, as 827 proposed for the pig-boar pair. Despite the increased abundance of human-associated taxa 
+
+- 828 in domestic mammals of all three pairs (including pigs), we do not find extensive replacement 829 of ancestral wild microorganisms by human lineages. 
+
+- 830 
+
+- 831 
+
+# **Acknowledgements** 
+
+- 832 We would like to express our gratitude to Germán Hernández Alonso (University of 833 Edinburgh) for his contribution to bioinformatic analysis and to Phaedra Kokkini, Richard 834 Sabin, Roberto Portela Miguez (Natural History Museum London) and Frank Zachos 835 (Natural History Museum Vienna) for their support during sampling. This work was 836 supported by the Swedish Research Council (Formas) grant number 2019-00275 to KG. 
+
+- 837 
+
+- 838 **Data Availability Note** 
+
+- 839 The scripts used for this analysis have been deposited at https://github.com/markella840 moraitou/domesticated_oral_mb. 
+
+- 841 
+
+- 842 **References** 
+
+- 843 Aarestrup, F. M., Butaye, P., & Witte, W. (2002). Nonhuman Reservoirs of Enterococci. In 
+
+- 844 _The Enterococci_ (pp. 55–99). John Wiley & Sons, Ltd. 
+
+- 845 https://doi.org/10.1128/9781555817923.ch2 
+
+- 846 Abranches, J., Zeng, L., Kajfasz, J. K., Palmer, S. R., Chakraborty, B., Wen, Z. T., 
+
+- 847 Richards, V. P., Brady, L. J., & Lemos, J. A. (2018). Biology of Oral Streptococci. 
+
+- 848 _Microbiology Spectrum_ , _6_ (5), 10.1128/microbiolspec.gpp3-0042–2018. 
+
+- 849 https://doi.org/10.1128/microbiolspec.gpp3-0042-2018 
+
+- 850 Aitchison, J. W. (1986). _The Statistical Analysis of Compositional Data_ . Springer 
+
+- 851 Netherlands. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 852 Alberdi, A. (2025). _distillR: R package for distilling functional annotations of bacterial_ 
+
+- 853 _genomes and metagenomes_ (Version 0.3.0) [Computer software]. 
+
+- 854 https://github.com/anttonalberdi/distillR 
+
+- 855 Alberdi, A., Aizpurua, O., Bohmann, K., Zepeda-Mendoza, M. L., & Gilbert, M. T. P. 856 (2016). Do Vertebrate Gut Metagenomes Confer Rapid Ecological Adaptation? 
+
+- 857 _Trends in Ecology & Evolution_ , _31_ (9), 689–699. 
+
+- 858 https://doi.org/10.1016/j.tree.2016.06.008 
+
+- 859 Angen, Ø., Mutters, R., Caugant, D. A., Olsen, J. E., & Bisgaard, M. (1999). Taxonomic 860 relationships of the [Pasteurella] haemolytica complex as evaluated by DNA-DNA 
+
+- 861 hybridizations and 16S rRNA sequencing with proposal of Mannheimia haemolytica 862 gen. Nov., comb. Nov., Mannheimia granulomatis comb. Nov., Mannheimia 
+
+- 863 glucosida sp. Nov., Mannheimia ruminalis sp. Nov. And Mannheimia varigena sp. 864 Nov. _International Journal of Systematic and Evolutionary Microbiology_ , _49_ (1), 67– 865 86. https://doi.org/10.1099/00207713-49-1-67 
+
+- 866 Asangba, A. E., Mugisha, L., Rukundo, J., Lewis, R. J., Halajian, A., Cortés-Ortiz, L., 
+
+- 867 Junge, R. E., Irwin, M. T., Karlson, J., Perkin, A., Watsa, M., Erkenswick, G., Bales, 
+
+- 868 K. L., Patton, D. L., Jasinska, A. J., Fernandez-Duque, E., Leigh, S. R., & Stumpf, 
+
+- 869 R. M. (2022). Large Comparative Analyses of Primate Body Site Microbiomes 
+
+- 870 Indicate that the Oral Microbiome Is Unique among All Body Sites and Conserved 
+
+- 871 among Nonhuman Primates. _Microbiology Spectrum_ , _10_ (3), e01643-21. 872 https://doi.org/10.1128/spectrum.01643-21 
+
+- 873 Bachmann, B. J. (1955). Studies on Cytophaga fermentans, n.sp., a Facultatively 
+
+- 874 Anaerobic Lower Myxobacterium. _Microbiology_ , _13_ (3), 541–551. 
+
+- 875 https://doi.org/10.1099/00221287-13-3-541 
+
+- 876 Bae, D.-Y., Moon, S.-H., Lee, T. G., Ko, Y.-S., Cho, Y.-C., Kang, H., Park, C.-S., Kang, J.877 S., Oh, Y., & Cho, H.-S. (2025). Consequences of Domestication on Gut 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 878 Microbiome: A Comparative Analysis Between Wild Boars and Domestic Pigs. 879 _Animals_ , _15_ (5). https://doi.org/10.3390/ani15050747 
+
+- 880 Barnett, D. J. m, Arts, I. C. w, & Penders, J. (2021). microViz: An R package for 
+
+- 881 microbiome data visualization and statistics. _Journal of Open Source Software_ , 882 _6_ (63), 3201. https://doi.org/10.21105/joss.03201 
+
+- 883 Bowers, R. M., The Genome Standards Consortium, Kyrpides, N. C., Stepanauskas, R., 
+
+- 884 Harmon-Smith, M., Doud, D., Reddy, T. B. K. K., Schulz, F., Jarett, J., Rivers, A. R., 885 Eloe-Fadrosh, E. A., Tringe, S. G., Ivanova, N. N., Copeland, A., Clum, A., Becraft, 
+
+- 886 E. D., Malmstrom, R. R., Birren, B., Podar, M., … Woyke, T. (2017). Minimum 
+
+- 887 information about a single amplified genome (MISAG) and a metagenome- 
+
+- 888 assembled genome (MIMAG) of bacteria and archaea. _Nature Biotechnology_ , _35_ (8), 889 725–731. https://doi.org/10.1038/nbt.3893 
+
+- 890 Boyd, J. M., Doney, J. M., Gunn, R. G., & Jewell, P. A. (1964). The Soay Sheep of the 
+
+- 891 Island of Hirta, St. Kilda. A Study of a Feral Population. _Proceedings of the_ 
+
+- 892 _Zoological Society of London_ , _142_ (1), 129–164. https://doi.org/10.1111/j.1469893 7998.1964.tb05159.x 
+
+- 894 Bushnell, B. (2014). _BBMap: A fast, accurate, splice-aware aligner_ (Issue LBNL-7065E). 895 Lawrence Berkeley National Lab. (LBNL), Berkeley, CA (United States). 
+
+- 896 Chaumeil, P.-A., Mussig, A. J., Hugenholtz, P., & Parks, D. H. (2022). GTDB-Tk v2: 
+
+- 897 Memory friendly classification with the genome taxonomy database. _Bioinformatics_ , 
+
+- 898 _38_ (23), 5315–5316. https://doi.org/10.1093/bioinformatics/btac672 
+
+- 899 Chen, S., Zhou, Y., Chen, Y., & Gu, J. (2018). fastp: An ultra-fast all-in-one FASTQ 900 preprocessor. _Bioinformatics_ , _34_ (17), i884–i890. 
+
+- 901 Chen, Z.-H., Xu, Y.-X., Xie, X.-L., Wang, D.-F., Aguilar-Gómez, D., Liu, G.-J., Li, X., 
+
+- 902 Esmailizadeh, A., Rezaei, V., Kantanen, J., Ammosov, I., Nosrati, M., Periasamy, 
+
+- 903 K., Coltman, D. W., Lenstra, J. A., Nielsen, R., & Li, M.-H. (2021). Whole-genome 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 904 sequence analysis unveils different origins of European and Asiatic mouflon and 905 domestication-related genes in sheep. _Communications Biology_ , _4_ (1), 1307. 906 https://doi.org/10.1038/s42003-021-02817-4 
+
+- 907 Clausen, P. T. L. C., Aarestrup, F. M., & Lund, O. (2018). Rapid and precise alignment of 908 raw reads against redundant databases with KMA. _BMC Bioinformatics_ , _19_ (1), 307. 909 https://doi.org/10.1186/s12859-018-2336-6 
+
+- 910 Clayton, J. B., Vangay, P., Huang, H., Ward, T., Hillmann, B. M., Al-Ghalith, G. A., Travis, 911 D. A., Long, H. T., Van Tuan, B., VanMinh, V., Cabana, F., Nadler, T., Toddes 
+
+- 912 Barbaraand Murphy, T., Glander, K. E., & Johnson Timothy Jand Knights, D. 
+
+- 913 (2016). Captivity humanizes the primate microbiome. _Proc. Natl. Acad. Sci. U. S. A._ 914 _113_ (37), 10376–10381. 
+
+- 915 Dallas, J. W., & Warne, R. W. (2023). Captivity and Animal Microbiomes: Potential Roles 916 of Microbiota for Influencing Animal Conservation. _Microbial Ecology_ , _85_ (3), 820– 917 838. https://doi.org/10.1007/s00248-022-01991-0 
+
+- 918 Danecek, P., Bonfield, J. K., Liddle, J., Marshall, J., Ohan, V., Pollard, M. O., Whitwham, 
+
+- 919 A., Keane, T., McCarthy, S. A., Davies, R. M., & Li, H. (2021). Twelve years of 920 SAMtools and BCFtools. _Gigascience_ , _10_ (2). 
+
+- 921 Darwin, C. (1868). _The Variation of Animals and Plants Under Domestication_ . J. Murray. 
+
+- 922 Dewhirst, F. E., Paster, B. J., Tzellas, N., Coleman, B., Downes, J., Spratt, D. A., & Wade, 
+
+- 923 W. G. (2001). Characterization of novel human oral isolates and cloned 16S rDNA 
+
+- 924 sequences that fall in the family Coriobacteriaceae: Description of olsenella gen. 
+
+- 925 Nov., reclassification of Lactobacillus uli as Olsenella uli comb. Nov. And 
+
+- 926 description of Olsenella profusa sp. Nov. _Int. J. Syst. Evol. Microbiol._ , _51_ (Pt 5), 927 1797–1804. 
+
+- 928 Duitama González, C., Vicedomini, R., Lemane, T., Rascovan, N., Richard, H., & Chikhi, 929 R. (2023). decOM: Similarity-based microbial source tracking of ancient oral 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 930 samples using k-mer-based methods. _Microbiome_ , _11_ (1), 243. 
+
+- 931 https://doi.org/10.1186/s40168-023-01670-3 
+
+- 932 Eddy, S. R. (2009). A new generation of homology search tools based on probabilistic 
+
+- 933 inference. In _Genome Informatics 2009_ (pp. 205–211). PUBLISHED BY IMPERIAL 934 COLLEGE PRESS AND DISTRIBUTED BY WORLD SCIENTIFIC PUBLISHING 935 CO. https://doi.org/10.1142/9781848165632_0019 
+
+- 936 Farese, M., Moraitou, M., Jin, C., Forsythe, A., Micarelli, I., Valk, T. van der, Manzi, G., 937 Parducci, L., Tafuri, M. A., & Guschanski, K. (2026). Lifestyle Impacts the Oral 938 Microbiome of Classical and Post-Classical Societies in Italy. _American Journal of_ 939 _Biological Anthropology_ , _191_ (1), e70357. https://doi.org/10.1002/ajpa.70357 
+
+- 940 Fatoretto, B. T., Gonzalez, I. H. L., Lima, C. F. d. M., Monticelli, C., & Ramos, P. L. (2022). 941 A comparison of rectal and oral cultivable microbiota in wild and captive black lion 942 tamarins (Leontopithecus chrysopygus, Mikan 1823). _American Journal of_ 
+
+- 943 _Primatology_ , _84_ (4–5), e23370. https://doi.org/10.1002/ajp.23370 
+
+- 944 Fellows Yates, J. A., Velsko, I. M., Aron, F., Posth, C., Hofman, C. A., Austin, R. M., 
+
+- 945 Parker, C. E., Mann, A. E., Nägele, K., Arthur, K. W., Arthur, J. W., Bauer, C. C., 
+
+- 946 Crevecoeur, I., Cupillard, C., Curtis, M. C., Dalén, L., Díaz-Zorita Bonilla, M., Díez 947 Fernández-Lomana, J. C., Drucker, D. G., … Warinner, C. (2021). The evolution 948 and changing ecology of the African hominid oral microbiome. _Proceedings of the_ 949 _National Academy of Sciences_ , _118_ (20), e2021655118. 950 https://doi.org/10.1073/pnas.2021655118 
+
+- 951 Gancz, A. S., Farrer, A. G., Nixon, M. P., Wright, S., Arriola, L., Adler, C., Davenport, E. R., 952 Gully, N., Cooper, A., Britton, K., Dobney, K., Silverman, J. D., & Weyrich, L. S. 
+
+- 953 (2023). Ancient dental calculus reveals oral microbiome shifts associated with 
+
+- 954 lifestyle and disease in Great Britain. _Nature Microbiology_ , _8_ (12), 2315–2325. 955 https://doi.org/10.1038/s41564-023-01527-3 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 956 Gaunitz, C., Fages, A., Hanghøj, K., Albrechtsen, A., Khan, N., Schubert, M., Seguin957 Orlando, A., Owens, I. J., Felkel, S., Bignon-Lau, O., de Barros Damgaard, P., 958 Mittnik, A., Mohaseb, A. F., Davoudi, H., Alquraishi, S., Alfarhan, A. H., Al-Rasheid, 959 K. A. S., Crubézy, E., Benecke, N., … Orlando, L. (2018). Ancient genomes revisit 960 the ancestry of domestic and Przewalski’s horses. _Science_ , _360_ (6384), 111–114. 961 https://doi.org/10.1126/science.aao3297 
+
+- 962 Gearty, W., & Jones, L. A. (2023). rphylopic: An R package for fetching, transforming, and 963 visualising PhyloPic silhouettes. _Methods in Ecology and Evolution_ , _14_ (11), 2700– 964 2708. https://doi.org/10.1111/2041-210X.14221 
+
+- 965 Gibson, K. M., Nguyen, B. N., Neumann, L. M., Miller, M., Buss, P., Daniels, S., Ahn, M. J., 966 Crandall, K. A., & Pukazhenthi, B. (2019). Gut microbiome differences between wild 967 and captive black rhinoceros – implications for rhino health. _Scientific Reports_ , _9_ (1), 968 7570. https://doi.org/10.1038/s41598-019-43875-3 
+
+- 969 Gilroy, R., Leng, J., Ravi, A., Adriaenssens, E. M., Oren, A., Baker, D., Ragione, R. M. L., 970 Proudman, C., & Pallen, M. J. (2022). Metagenomic investigation of the equine 971 faecal microbiome reveals extensive taxonomic diversity. _PeerJ_ , _10_ , e13084. 972 https://doi.org/10.7717/peerj.13084 
+
+- 973 Giuffra, E., Kijas, J. M. H., Amarger, V., Carlborg, Ö., Jeon, J.-T., & Andersson, L. (2000). 974 The Origin of the Domestic Pig: Independent Domestication and Subsequent 
+
+- 975 Introgression. _Genetics_ , _154_ (4), 1785–1791. 
+
+- 976 https://doi.org/10.1093/genetics/154.4.1785 
+
+- 977 Gloor, G. B., Macklaim, J. M., Pawlowsky-Glahn, V., & Egozcue, J. J. (2017). _Microbiome_ 978 _Datasets Are Compositional: And This Is Not Optional_ . _8_ , 2224. 
+
+- 979 https://doi.org/10.3389/fmicb.2017.02224 
+
+- 980 Granehäll, L., Huang, K. D., Tett, A., Manghi, P., Paladin, A., O’Sullivan, N., Rota-Stabelli, 
+
+- 981 O., Segata, N., Zink, A., & Maixner, F. (2021). Metagenomic analysis of ancient 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 982 dental calculus reveals unexplored diversity of oral archaeal Methanobrevibacter. 983 _Microbiome 2021 9:1_ , _9_ (1), 1–18. https://doi.org/10.1186/S40168-021-01132-8 
+
+- 984 Hadfield, J. D. (2010). MCMC Methods for Multi-Response Generalized Linear Mixed 
+
+- 985 Models: The MCMCglmm R Package. _Journal of Statistical Software_ , _33_ , 1–22. 986 https://doi.org/10.18637/jss.v033.i02 
+
+- 987 Hammer, K. (1984). Das Domestikationssyndrom. _Die Kulturpflanze_ , _32_ (1), 11–34. 988 https://doi.org/10.1007/BF02098682 
+
+- 989 Hauser, M., Steinegger, M., & Söding, J. (2016). MMseqs software suite for fast and deep 990 clustering and searching of large protein sequence sets. _Bioinformatics_ , _32_ (9), 991 1323–1330. https://doi.org/10.1093/bioinformatics/btw006 
+
+- 992 Hedlund, B. P., & Tønjum, T. (2015). Simonsiella. In _Bergey’s Manual of Systematics of_ 993 _Archaea and Bacteria_ (pp. 1–12). John Wiley & Sons, Ltd. 994 https://doi.org/10.1002/9781118960608.gbm00983 
+
+- 995 Her, C., Rezaei, H.-R., Hughes, S., Naderi, S., Duffraisse, M., Mashkour, M., Naghash, H.996 R., Bălășescu, A., Luikart, G., Jordan, S., Özüt, D., Kence, A., Bruford, M. W., 
+
+- 997 Tresset, A., Vigne, J.-D., Taberlet, P., Hänni, C., & Pompanon, F. (2022). Broad 
+
+- 998 maternal geographic origin of domestic sheep in Anatolia and the Zagros. _Animal_ 999 _Genetics_ , _53_ (3), 452–459. https://doi.org/10.1111/age.13191 
+
+- 1000 Iacolina, L., Pertoldi, C., Amills, M., Kusza, S., Megens, H.-J., Bâlteanu, V. A., Bakan, J., 
+
+- 1001 Cubric-Curik, V., Oja, R., Saarma, U., Scandura, M., Šprem, N., & Stronen, A. V. 1002 (2018). Hotspots of recent hybridization between pigs and wild boars in Europe. 
+
+- 1003 _Scientific Reports_ , _8_ (1), 17372. https://doi.org/10.1038/s41598-018-35865-8 
+
+- 1004 Julliand, V., De Fombelle, A., & Varloud, M. (2006). Starch digestion in horses: The impact 1005 of feed processing. _Livestock Science, Nutritive Value of Concentrates in Horses_ , 1006 _100_ (1), 44–52. https://doi.org/10.1016/j.livprodsci.2005.11.001 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 1007 Juni, E., & Heym, G. A. (1986). Psychrobacter immobilis gen. nov., sp. nov.: Genospecies 1008 Composed of Gram-Negative, Aerobic, Oxidase-Positive Coccobacilli. _International_ 1009 _Journal of Systematic and Evolutionary Microbiology_ , _36_ (3), 388–391. 1010 https://doi.org/10.1099/00207713-36-3-388 
+
+- 1011 Krakau, S., Straub, D., Gourlé, H., Gabernet, G., & Nahnsen, S. (2022). nf-core/mag: A 1012 best-practice pipeline for metagenome hybrid assembly and binning. _NAR_ 
+
+- 1013 _Genomics and Bioinformatics_ , _4_ (1), lqac007. https://doi.org/10.1093/nargab/lqac007 
+
+- 1014 Kuhnert, P., Scholten, E., Haefner, S., Mayor, D., & Frey, J. (2010). Basfia 
+
+- 1015 succiniciproducens gen. Nov., sp. Nov., a new member of the family 
+
+- 1016 Pasteurellaceae isolated from bovine rumen. _International Journal of Systematic_ 1017 _and Evolutionary Microbiology_ , _60_ (Pt 1), 44–50. 
+
+- 1018 https://doi.org/10.1099/ijs.0.011809-0 
+
+- 1019 Kuthyar, S., Diaz, J., Avalos ‐ Villatoro, F., Maltecca, C., Tiezzi, F., Dunn, R. R., & Reese, A. 1020 T. (2023). Domestication shapes the pig gut microbiome and immune traits from the 1021 scale of lineage to population. _Journal of Evolutionary Biology_ , _36_ (12), 1695–1711. 1022 https://doi.org/10.1111/jeb.14227 
+
+- 1023 Li, D., Luo, R., Liu, C. M., Leung, C. M., Ting, H. F., Sadakane, K., Yamashita, H., & Lam, 1024 T. W. (2016). MEGAHIT v1.0: A fast and scalable metagenome assembler driven 1025 by advanced methodologies and community practices. _Methods_ , _102_ , 3–11. 1026 https://doi.org/10.1016/j.ymeth.2016.02.020 
+
+- 1027 Li, H., & Durbin, R. (2009). Fast and accurate short read alignment with Burrows-Wheeler 1028 transform. _Bioinformatics_ , _25_ (14), 1754–1760. 
+
+- 1029 Librado, P., Khan, N., Fages, A., Kusliy, M. A., Suchan, T., Tonasso-Calvière, L., 
+
+- 1030 Schiavinato, S., Alioglu, D., Fromentier, A., Perdereau, A., Aury, J.-M., Gaunitz, C., 
+
+- 1031 Chauvey, L., Seguin-Orlando, A., Der Sarkissian, C., Southon, J., Shapiro, B., 
+
+- 1032 Tishkin, A. A., Kovalev, A. A., … Orlando, L. (2021). The origins and spread of 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 1033 domestic horses from the Western Eurasian steppes. _Nature_ , _598_ (7882), 634–640. 1034 https://doi.org/10.1038/s41586-021-04018-9 
+
+- 1035 Lin, H., & Peddada, S. D. (2024). Multigroup analysis of compositions of microbiomes with 1036 covariate adjustments and repeated measures. _Nature Methods_ , _21_ (1), 83–91. 1037 https://doi.org/10.1038/s41592-023-02092-7 
+
+- 1038 Lunesu, M. F., Decandia, M., Molle, G., Atzori, A. S., Bomboi, G. C., & Cannas, A. (2021). 1039 Dietary Starch Concentration Affects Dairy Sheep and Goat Performances 
+
+- 1040 Differently during Mid-Lactation. _Animals_ , _11_ (5). 1041 https://doi.org/10.3390/ani11051222 
+
+- 1042 Lv, F.-H., Wang, D.-F., Zhao, S.-Y., Lv, X.-Y., Sun, W., Nielsen, R., & Li, M.-H. (2024). 1043 Deep Ancestral Introgressions between Ovine Species Shape Sheep Genomes via 
+
+- 1044 Argali-Mediated Gene Flow. _Molecular Biology and Evolution_ , _41_ (11), msae212. 1045 https://doi.org/10.1093/molbev/msae212 
+
+- 1046 Madden, T. (2003). The BLAST Sequence Analysis Tool. In _The NCBI Handbook_ 
+
+- 1047 _[Internet]_ . National Center for Biotechnology Information (US). 
+
+- 1048 https://www.ncbi.nlm.nih.gov/books/NBK21097/ 
+
+- 1049 McKenzie, V. J., Song, S. J., Delsuc, F., Prest, T. L., Oliverio, A. M., Korpita, T. M., 
+
+- 1050 Alexiev, A., Amato, K. R., Metcalf, J. L., Kowalewski, M., Avenant, N. L., Link, A., Di 
+
+- 1051 Fiore, A., Seguin-Orlando, A., Feh, C., Orlando, L., Mendelson, J. R., Sanders, J., & 
+
+- 1052 Knight, R. (2017). The Effects of Captivity on the Mammalian Gut Microbiome. 
+
+- 1053 _Integrative and Comparative Biology_ , _57_ (4), 690–704. 1054 https://doi.org/10.1093/icb/icx090 
+
+- 1055 McMurdie, P. J., & Holmes, S. (2013). phyloseq: An R Package for Reproducible 
+
+- 1056 Interactive Analysis and Graphics of Microbiome Census Data. _PLoS ONE_ , _8_ (4), 1057 e61217. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 1058 Metcalf, J. L., Song, S. J., Morton, J. T., Weiss, S., Seguin-Orlando, A., Joly, F., Feh, C., 1059 Taberlet, P., Coissac, E., Amir, A., Willerslev, E., Knight, R., McKenzie, V., & 1060 Orlando, L. (2017). Evaluating the impact of domestication and captivity on the 1061 horse gut microbiome. _Scientific Reports_ , _7_ (1), Article 1. 1062 https://doi.org/10.1038/s41598-017-15375-9 
+
+- 1063 Moraitou, M., Richards, J. L., Bolyos, C., Saliari, K., Gilissen, E., Timmons, Z., Kitchener, 
+
+- 1064 A. C., Pauwels, O. S. G., Sabin, R., Kokkini, P., Portela Miguez, R., & Guschanski, 
+
+- 1065 K. (2025). Host Traits Impact the Outcome of Metagenomic Library Preparation 
+
+- 1066 From Dental Calculus Samples Across Diverse Mammals. _Molecular Ecology_ 1067 _Resources_ , _25_ (8), e70039. https://doi.org/10.1111/1755-0998.70039 
+
+- 1068 Moraitou, M., Rozwalak, P., Richards, J., Saliari, K., Gilissen, E., Timmons, Z., Kitchener, 
+
+- 1069 A. C., Pauwels, O. S. G., Sabin, R., Kokkini, P., Miguez, R. P., Kalthoff, D., Kellner, 
+
+- 1070 F. L., Brealey, J. C., Dutilh, B. E., Martin, M. D., Veiberg, V., & Guschanski, K. 
+
+- 1071 (2026). _Museum specimens reveal evolutionary drivers and functions of oral_ 1072 _microbiome in mammals_ (p. 2026.06.19.733412). bioRxiv. 
+
+- 1073 https://doi.org/10.64898/2026.06.19.733412 
+
+- 1074 Narat, V., Amato, K. R., Ranger, N., Salmona, M., Mercier-Delarue, S., Rupp, S., Ambata, 
+
+- 1075 P., Njouom, R., Simon, F., Giles-Vernick, T., & LeGoff, J. (2020). A multi-disciplinary 1076 comparison of great ape gut microbiota in a central African forest and European 
+
+- 1077 zoo. _Scientific Reports_ , _10_ (1), 19107. https://doi.org/10.1038/s41598-020-75847-3 
+
+- 1078 Nikitkova, A. E., Haase, E. M., & Scannapieco, F. A. (2013). Taking the Starch out of Oral 
+
+- 1079 Biofilm Formation: Molecular Basis and Functional Significance of Salivary α- 
+
+- 1080 Amylase Binding to Oral Streptococci. _Applied and Environmental Microbiology_ , 1081 _79_ (2), 416–423. https://doi.org/10.1128/AEM.02581-12 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 1082 Nishida, A. H., & Ochman, H. (2021). Captivity and the co-diversification of great ape 
+
+- 1083 microbiomes. _Nature Communications_ , _12_ (1), 5632. https://doi.org/10.1038/s414671084 021-25732-y 
+
+- 1085 Oksanen, J., Simpson, G. L., Blanchet, F. G., Kindt, R., Legendre, P., Minchin, P. R., 1086 O’Hara, R. B., Solymos, P., Stevens, M. H. H., Szoecs, E., Wagner, H., Barbour, 
+
+- 1087 M., Bedward, M., Bolker, B., Borcard, D., Carvalho, G., Chirico, M., De Caceres, M., 
+
+- 1088 Durand, S., … Weedon, J. (2022). _Vegan: Community Ecology Package. R_ 1089 _package version 2.6-2. 2.5-6_ . 
+
+- 1090 Olm, M. R., Brown, C. T., Brooks, B., & Banfield, J. F. (2017). dRep: A tool for fast and 1091 accurate genomic comparisons that enables improved genome recovery from 1092 metagenomes through de-replication. _ISME J._ , _11_ (12), 2864–2868. 
+
+- 1093 Orlando, L., Metcalf, J. L., Alberdi, M. T., Telles-Antunes, M., Bonjean, D., Otte, M., Martin, 
+
+- 1094 F., Eisenmann, V., Mashkour, M., Morello, F., Prado, J. L., Salas-Gismondi, R., 
+
+- 1095 Shockey, B. J., Wrinn, P. J., Vasil’ev, S. K., Ovodov, N. D., Cherry, M. I., Hopwood, 
+
+- 1096 B., Male, D., … Cooper, A. (2009). Revising the recent evolutionary history of 
+
+- 1097 equids using ancient DNA. _Proceedings of the National Academy of Sciences_ , 1098 _106_ (51), 21754–21759. https://doi.org/10.1073/pnas.0903672106 
+
+- 1099 Pajic, P., Pavlidis, P., Dean, K., Neznanova, L., Romano, R.-A., Garneau, D., Daugherity, 
+
+- 1100 E., Globig, A., Ruhl, S., & Gokcumen, O. (2019). Independent amylase gene copy 
+
+- 1101 number bursts correlate with dietary preferences in mammals. _eLife_ , _8_ , e44628. 1102 https://doi.org/10.7554/eLife.44628 
+
+- 1103 Parks, D. H., Chuvochina, M., Rinke, C., Mussig, A. J., Chaumeil, P.-A., & Hugenholtz, P. 1104 (2022). GTDB: An ongoing census of bacterial and archaeal diversity through a 
+
+- 1105 phylogenetically consistent, rank normalized and complete genome-based 
+
+- 1106 taxonomy. _Nucleic Acids Research_ , _50_ (D1), D785–D794. 
+
+- 1107 https://doi.org/10.1093/nar/gkab776 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 1108 Parks, D. H., Imelfort, M., Skennerton, C. T., Hugenholtz, P., & Tyson, G. W. (2015). 
+
+- 1109 CheckM: Assessing the quality of microbial genomes recovered from isolates, 
+
+- 1110 single cells, and metagenomes. _Genome Research_ , _25_ (7), 1043–1055. 1111 https://doi.org/10.1101/gr.186072.114 
+
+- 1112 Pilliol, V., Mahmoud Abdelwadoud, B., Aïcha, H., Lucille, T., Gérard, A., Hervé, T., Michel, 
+
+- 1113 D., Ghiles, G., & Elodie, T. (2024). Methanobrevibacter oralis: A comprehensive 
+
+- 1114 review. _Journal of Oral Microbiology_ , _16_ (1), 2415734. 
+
+- 1115 https://doi.org/10.1080/20002297.2024.2415734 
+
+- 1116 Pimiento, C., & Antonelli, A. (2022). Integrating deep-time palaeontology in conservation 1117 prioritisation. _Frontiers in Ecology and Evolution_ , _10_ . 
+
+- 1118 https://www.frontiersin.org/articles/10.3389/fevo.2022.959364 
+
+- 1119 Podar, N. A., Carrell, A. A., Cassidy, K. A., Klingeman, D. M., Yang, Z., Stahler, E. A., 1120 Smith, D. W., Stahler, D. R., & Podar, M. (2024). From wolves to humans: Oral 
+
+- 1121 microbiome resistance to transfer across mammalian hosts. _mBio_ , _15_ (3), e033421122 23. https://doi.org/10.1128/mbio.03342-23 
+
+- 1123 Prabhu, V. R., Wasimuddin, Kamalakkannan, R., Arjun, M. S., & Nagarajan, M. (2020). 
+
+- 1124 Consequences of Domestication on Gut Microbiome: A Comparative Study 
+
+- 1125 Between Wild Gaur and Domestic Mithun. _Frontiers in Microbiology_ , _11_ . 
+
+- 1126 https://www.frontiersin.org/articles/10.3389/fmicb.2020.00133 
+
+- 1127 Reese, A. T., Chadaideh, K. S., Diggins, C. E., Schell, L. D., Beckel, M., Callahan, P., 
+
+- 1128 Ryan, R., Emery Thompson, M., & Carmody, R. N. (2021). Effects of domestication 
+
+- 1129 on the gut microbiota parallel those of human industrialization. _eLife_ , _10_ , e60197. 1130 https://doi.org/10.7554/eLife.60197 
+
+- 1131 Samuel, B. S., Hansen, E. E., Manchester, J. K., Coutinho, P. M., Henrissat, B., Fulton, R., 1132 Latreille, P., Kim, K., Wilson, R. K., & Gordon, J. I. (2007). Genomic and metabolic 
+
+- 1133 adaptations of Methanobrevibacter smithii to the human gut. _Proceedings of the_ 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 1134 _National Academy of Sciences_ , _104_ (25), 10643–10648. 
+
+- 1135 https://doi.org/10.1073/pnas.0704189104 
+
+- 1136 Sanders, J. G., Sprockett, D. D., Li, Y., Mjungu, D., Lonsdorf, E. V., Ndjango, J.-B. N., 
+
+- 1137 Georgiev, A. V., Hart, J. A., Sanz, C. M., Morgan, D. B., Peeters, M., Hahn, B. H., & 1138 Moeller, A. H. (2023). Widespread extinctions of co-diversified primate gut bacterial 
+
+- 1139 symbionts from humans. _Nature Microbiology_ , 1–12. 
+
+- 1140 https://doi.org/10.1038/s41564-023-01388-w 
+
+- 1141 Shaffer, M., Borton, M. A., McGivern, B. B., Zayed, A. A., La Rosa, S. L., Solden, L. M., 1142 Liu, P., Narrowe, A. B., Rodríguez-Ramos, J., Bolduc, B., Gazitúa, M. C., Daly, R. 
+
+- 1143 A., Smith, G. J., Vik, D. R., Pope, P. B., Sullivan, M. B., Roux, S., & Wrighton, K. C. 1144 (2020). DRAM for distilling microbial metabolism to automate the curation of 
+
+- 1145 microbiome function. _Nucleic Acids Research_ , _48_ (16), 8883–8900. 
+
+- 1146 https://doi.org/10.1093/nar/gkaa621 
+
+- 1147 Shaiber, A., Willis, A. D., Delmont, T. O., Roux, S., Chen, L. X., Schmid, A. C., Yousef, M., 1148 Watson, A. R., Lolans, K., Esen, Ö. C., Lee, S. T. M., Downey, N., Morrison, H. G., 1149 Dewhirst, F. E., Mark Welch, J. L., & Eren, A. M. (2020). Functional and genetic 
+
+- 1150 markers of niche partitioning among enigmatic members of the human oral 
+
+- 1151 microbiome. _Genome Biology_ , _21_ (1), 1–35. https://doi.org/10.1186/s13059-0201152 02195-w 
+
+- 1153 Shanmugam, M., Abbar, F. E., & Ramasubbu, N. (2015). Transcriptome Profiling of Wild1154 Type and pga-Knockout Mutant Strains Reveal the Role of Exopolysaccharide in 
+
+- 1155 Aggregatibacter actinomycetemcomitans. _PLOS ONE_ , _10_ (7), e0134285. 1156 https://doi.org/10.1371/journal.pone.0134285 
+
+- 1157 Silverman, J. D., Washburne, A. D., Mukherjee, S., & David, L. A. (2017). A phylogenetic 1158 transform enhances analysis of compositional microbiota data. _eLife_ , _6_ , e21887. 1159 https://doi.org/10.7554/eLife.21887 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 1160 Suzuki, T. A., & Ley, R. E. (2020). The role of the microbiota in human genetic adaptation. 
+
+- 1161 _Science_ , _370_ (6521), eaaz6827. https://doi.org/10.1126/science.aaz6827 
+
+- 1162 Sweeny, A. R., Lemon, H., Ibrahim, A., Watt, K. A., Wilson, K., Childs, D. Z., Nussey, D. 
+
+- 1163 H., Free, A., & McNally, L. (2023). A mixed-model approach for estimating drivers of 
+
+- 1164 microbiota community composition and differential taxonomic abundance. 
+
+- 1165 _mSystems_ , _8_ (4), e00040-23. https://doi.org/10.1128/msystems.00040-23 
+
+- 1166 Szabó, P. (2013). Rethinking pannage: Historical interactions between oak and swine. In 1167 _Trees, Forested Landscapes and Grazing Animals_ . Routledge. 
+
+- 1168 Tenenbaum, D., & Maintainer, B. P. (2024). _KEGGREST: Client-side REST access to the_ 
+
+- 1169 _Kyoto Encyclopedia of Genes and Genomes (KEGG_ [Computer software]. 1170 https://bioconductor.org/packages/KEGGREST 
+
+- 1171 Tóth, K. (2025). Oinking in the Mountains: Pigs and Pannage in the Principality of 1172 Transylvania (1541–1699). _Animal History_ , _2_ (1), 60–79. 
+
+- 1173 https://doi.org/10.1525/ah.2025.2709842 
+
+- 1174 Velsko, I. M., Fellows Yates, J. A., Aron, F., Hagan, R. W., Frantz, L. A. F., Loe, L., 
+
+- 1175 Martinez, J. B. R., Chaves, E., Gosden, C., Larson, G., & Warinner, C. (2019). 
+
+- 1176 Microbial differences between dental plaque and historic dental calculus are related 1177 to oral biofilm maturation stage. _Microbiome_ , _7_ (1), 102. 
+
+- 1178 https://doi.org/10.1186/s40168-019-0717-3 
+
+- 1179 Vigne, J.-D., Zazzo, A., Saliège, J.-F., Poplin, F., Guilaine, J., & Simmons, A. (2009). Pre1180 Neolithic wild boar management and introduction to Cyprus more than 11,400 years 
+
+- 1181 ago. _Proceedings of the National Academy of Sciences of the United States of_ 
+
+- 1182 _America_ , _106_ (38), 16135–16138. https://doi.org/10.1073/pnas.0905015106 
+
+- 1183 Vilstrup, J. T., Seguin-Orlando, A., Stiller, M., Ginolhac, A., Raghavan, M., Nielsen, S. C. 
+
+- 1184 A., Weinstock, J., Froese, D., Vasiliev, S. K., Ovodov, N. D., Clary, J., Helgen, K. 
+
+- 1185 M., Fleischer, R. C., Cooper, A., Shapiro, B., & Orlando, L. (2013). Mitochondrial 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.12.757897; this version posted October 16, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY-NC-ND 4.0 International license. 
+
+- 1186 Phylogenomics of Modern and Ancient Equids. _PLOS ONE_ , _8_ (2), e55950. 1187 https://doi.org/10.1371/journal.pone.0055950 
+
+- 1188 von Meijenfeldt, F. A. B., Arkhipova, K., Cambuy, D. D., Coutinho, F. H., & Dutilh, B. E. 1189 (2019). Robust taxonomic classification of uncharted microbial sequences and bins 
+
+- 1190 with CAT and BAT. _Genome Biology_ , _20_ (1), 217. https://doi.org/10.1186/s130591191 019-1817-x 
+
+- 1192 Voolstra, C. R., Hermann, R. J., Stibor, H., Keller, A., & Becks, L. (2026). Timescale 
+
+- 1193 mismatch: Redefining ecological opportunity for evolution in the Anthropocene. _The_ 1194 _EMBO Journal_ , _45_ (18), 6359–6366. https://doi.org/10.1038/s44318-026-00880-3 
+
+- 1195 Wilkins, A. S., Wrangham, R. W., & Fitch, W. T. (2014). The “Domestication Syndrome” in 
+
+- 1196 Mammals: A Unified Explanation Based on Neural Crest Cell Behavior and 
+
+- 1197 Genetics. _Genetics_ , _197_ (3), 795–808. https://doi.org/10.1534/genetics.114.165423 
+
+- 1198 Yang, S.-H., Seo, H.-S., Woo, J.-H., Oh, H.-M., Jang, H., Lee, J.-H., Kim, S.-J., & Kwon, K. 1199 K. (2014). Carboxylicivirga gen. Nov. In the family Marinilabiliaceae with two novel 1200 species, Carboxylicivirga mesophila sp. Nov. And Carboxylicivirga taeanensis sp. 1201 Nov., and reclassification of Cytophaga fermentans as Saccharicrinis fermentans 
+
+- 1202 gen. Nov., comb. Nov. _International Journal of Systematic and Evolutionary_ 
+
+- 1203 _Microbiology_ , _64_ (Pt_4), 1351–1358. https://doi.org/10.1099/ijs.0.053462-0 
+
+- 1204 Zeder, M. A. (2008). Domestication and early agriculture in the Mediterranean Basin: 
+
+- 1205 Origins, diffusion, and impact. _Proceedings of the National Academy of Sciences_ , 
+
+- 1206 _105_ (33), 11597–11604. https://doi.org/10.1073/pnas.0801317105 
+
+- 1207 
+
+- 1208

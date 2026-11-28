@@ -1,0 +1,1107 @@
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+# 1 **BENCHMARKING MICROBIOME METHODS FOR IMPROVED METAGENOMIC** 
+
+- 2 **SEQUENCING OF LOWER RESPIRATORY TRACT SAMPLES** 
+
+- 3 
+
+   - **Authors:** Jack T. Sumner<sup>1,2</sup> , Erica M. Hartmann<sup>1,2,3</sup> 
+
+- 4 1. Department of Civil and Environmental Engineering, Northwestern University; 2. Department of Medicine, Division of Pulmonary 
+
+- 5 and Critical Care, Northwestern University; 3. Center for Synthetic Biology, Northwestern University 
+
+- 6 
+
+## **1.1 ABSTRACT** 
+
+- 7 Bronchoalveolar lavage is a common diagnostic strategy used to sample immune cells and microbiota of 
+
+- 8 the lower respiratory tract. Metagenomic sequencing of raw bronchoalveolar lavage fluid reveals a low 
+
+- 9 biomass microbial community often obscured by abundant host DNA. Here, we set out to determine an 
+
+- 10 optimal strategy to robustly purify microbial DNA in excess of human DNA using a combinatorial lysis, 
+
+- 11 host-depletion, DNA extraction approach. We identify strategies that improve metagenomic sequencing 
+
+- 12 success that are commensurate with purification challenges that reduce signal from respiratory microbiota. 
+
+- 13 Finally, we present a general framework to further improve microbial sequencing of lower respiratory tract 
+
+- 14 samples in a robust and reproducible manner. 
+
+- 15 
+
+## **1.2 BACKGROUND** 
+
+- 16 Cost-effective high throughput sequencing technology has led to unprecedented advances in microbial 17 ecology.<sup>1,2</sup> Culture-independent methods like sequencing have highlighted prevalent yet uncultivable 
+
+- 18 microbiota that traditional methods fail to identify. Targeted sequencing approaches, including 16S rRNA 
+
+- 19 gene sequencing, are a cost-effective means to profile bacterial communities and have thus been 20 implemented in a wide range of environments<sup>3,4</sup> . However, limited taxonomic resolution and lack of 
+
+- 21 phenotypic insights are major deficits to targeted sequencing approaches in comparison to culture22 dependent methods.<sup>5,6</sup> 
+
+- 23 Shotgun metagenomic sequencing captures mixed DNA from biological community samples.<sup>7</sup> Unlike 24 targeted approaches, shotgun metagenomics is not limited to a single locus and can ideally resolve entire 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+2 
+
+- 25 genomes for downstream analysis. Analysis of encoded genes and their annotations can be used to infer 
+
+- 26 the functional potential of complex microbial communities. Although shotgun metagenomics has been 
+
+- 27 implemented in many sample types,<sup>8–10</sup> certain sample characteristics limit the efficiency of this method to 28 resolve genomic information.<sup>11,12</sup> 
+
+- 29 Bronchoalveolar lavage is a commonly-used diagnostic tool that is capitalized on to harvest lower 30 respiratory tract microbiota.<sup>13</sup> Metagenomic sequencing of bronchoalveolar lavage fluid can be used both 31 as a diagnostic to identify unknown pathogens<sup>14</sup> and as a tool to study the lung microbiome in 32 disease.<sup>15,16</sup> Attempts to use shotgun metagenomic sequencing on raw bronchoalveolar lavage fluid 33 result in poor microbial resolution and sequencing efficiency.<sup>11,17–21</sup> Bronchoalveolar lavage yields patient- 
+
+- 34 derived DNA at much greater concentrations than microbiome-derived DNA, likely due to the low biomass 35 nature of these microbial communities. Thus, novel sample processing pipelines that deplete patient- 
+
+- 36 derived DNA while retaining microbiome-derived DNA must be developed to improve sequencing success 37 and to further unveil microbial function in disease. 
+
+- 38 In this study, we propose a combinatorial optimization framework strategy of the entire sample processing 
+
+- 39 workflow to robustly improve metagenomic resolution via host-depletion while mitigating bias. By 40 examining the impact of orthogonal methods at each step of the workflow, we present a near 41 comprehensive validation scheme that may be translated to other human biopsies. We present specific 42 data to showcase the benefits and limitations of host-depletion techniques on improving metagenome 43 sequencing success, and how the interpretation of success may be influenced by artifacts occurring at 44 different stages of the workflow. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+3 
+
+45 
+
+
+
+- 46 **Figure 1** . Illustration of bronchoalveolar lavage fluid. Saline solution (90% NaCl) is instilled into the lungs 47 of patients with pneumonia for diagnostic testing.  Fluid is then aspirated and used for downstream 48 clinical testing and research applications. Bronchoalveolar lavage is a complex matrix of material from 49 mucosal lining that retains free and intracellular DNA from patient-cells and microbiota. 
+
+50 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+4 
+
+51 
+
+
+
+- 52 **Figure 2.** Schematic of treatments to improve microbial coverage in bronchoalveolar lavage fluid 53 metagenomes. Selective treatment strategies can be applied to target host cells or extracellular DNA for 54 patient-DNA depletion. Lysis methods have reported biases and efficiency; screening different 55 approaches will identify potential pitfalls in microbiota yield. DNA purification has tradeoffs in yield and 56 throughput such that automated approaches may not yet be suitable for low-biomass microbial 57 communities. 
+
+58 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+5 
+
+## 59 **1.3 RESULTS** 
+
+## 60 **SAMPLE COLLECTION & TREATMENT** 
+
+- 61 
+
+## **Sampling Overview** 
+
+- 62 Sampling of the lower respiratory tract was performed using bronchoalveolar lavage (BAL) by appropriate 63 healthcare providers (e.g., pulmonologists) as part of routine clinical care. BAL is a relatively minimally 64 invasive sampling technique that involves instillation of saline (0.9 N NaCl) into the alveolar space and 65 subsequent aspiration of BAL fluid (BALF) through either a specialized catheter or a fiberoptic 66 bronchoscope for diagnostic purposes. BALF samples were collected from patients with suspected 
+
+- 67 pneumonia in the intensive care unit at Northwestern Memorial Hospital. After appropriate clinical use, 68 residual material from eight BALF samples was collected for methods optimization research. 
+
+## 69 **PRE-LYSIS TREATMENT IMPACTS NON-HOST METAGENOMIC SEQUENCING DEPTH** 
+
+- 70 During collection, aliquots of the 8 BALF samples were treated in a combinatorial two-step manner 71 (Figure 3). Primary treatment processing included centrifugation of BALF sample aliquots followed by 72 either resuspension of the pellet (“resuspend”; [Re]) or discarding of the supernatant and resuspension of 
+
+- 73 the pellet in nuclease-free water to promote osmolysis of host cells (“osmolysis”; [Ly]). A no-treatment 74 control was set on ice for downstream processing (“native”; [Na]). Secondary treatment processing was 75 then performed combinatorially on each of the primary treated sample aliquots. BALF sample aliquot 76 received treatment with either DNaseI or PMA to deplete accessible DNA. An additional no-treatment 77 control group was included at this step (i.e., native). This yielded 9 aliquots for each sample, each with a 78 different combination of the three primary and three secondary treatment processing groups. Downstream 79 DNA extraction was performed in seven randomized batches of up to 11 BALF sample aliquots for a total 80 of 72 BALF aliquot DNA samples and 7 blank extraction controls. A no-template (i.e., water) and a 81 standard of known microbial DNA content (i.e., ZymoBIOMICs Microbial Community DNA Standard) were 82 included during sequencing library construction as negative and positive control for library construction. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+6 
+
+- 83 Quality control for metagenomic sequencing data was performed using KneadData (Figure 3B, 
+
+- 84 Supplemental Table 1). Briefly, reads were trimmed of sequencing adapters, low-quality bases, and short 
+
+- 85 reads using Trimmomatic. Reads were then serially aligned to the human reference genome and a 86 database of rRNA genes to deplete host reads and reads irrelevant to marker gene analysis. The number 
+
+- 87 of reads surviving each step of the analysis are visualized in Figure3B. The results indicate that BALF 88 samples processed with primary osmolysis treatment or secondary DNase and PMA tended to have a 
+
+- 89 smaller fraction of human-derived reads than other processing groups. This indicates that host-depletion 90 strategies are likely reducing the fraction of host-associated reads from the pool of sequenced DNA 91 fragments. 
+
+- 92 In some cases, the final set of quality-controlled reads failed duplication assessment in FastQC in a way 93 that is relevant to interpretation of host-depletion efficacy. From these samples, we observe duplication 94 levels greater than 50% from FastQC outputs. These samples include aliquots from BALF sample B20 95 (i.e., NaNa, LyNa), B21 (i.e., NaNa, LyNa, LyDNase) and B23 (i.e., LyNa). Re-inspection of the 96 TapeStation traces from prepared libraries of these samples indicated the presence of a secondary, 
+
+- 97 spiked peak at ~150 bp in addition to the larger broad peak typical of metagenomic libraries. A peak of 
+
+- 98 this size and amplitude is often indicative of primer dimers. This suggests that, in these samples, artifacts 
+
+- 99 from the sequencing library construction are likely contributing to the fraction of non-host reads, thereby 
+
+- 100 artificially enhancing host-depletion efficacy in these samples. Thus, low-levels of primer-dimers (or 101 similar artifacts) that would be acceptable for metagenomic sequencing of high-microbial biomass 
+
+- 102 samples (e.g., stool) may hinder sequencing success in samples with high host-load and low-microbial 103 biomass. Furthermore, the presence of low-level primer dimers may be conflated for improved microbial 104 sequencing depth and host-depletion treatment effects unless specifically taken into consideration. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+**7** 
+
+
+
+
+
+
+
+
+
+105 
+
+
+
+- 106 **Figure 3.** BALF samples aliquots were processed using different pre-lysis conditions that variabl **y** 107 impacted sequencing depth **.** ( **A** ) Overview of sample processing pipeline used to generate the 9 pre-lysi **s** 108 treatment combinations for each of the eight BALF samples. DNA from extracted from BALF sampl **e** 109 aliquots were subsequently used in quantitative PCR and sequencing assays. ( **B** ) Visualization o **f** 
+
+- 110 metagenomic reads removed at each quality control step. Quality control was performed usin **g** 111 KneadData. Within KneadData, reads were trimmed (“Trimmed”) followed by serially aligning to th **e** 112 human genome (“Decontaminated Human T2T”) and SILVA rRNA gene database (“Decontaminate **d** 113 SILVA rRNA”). Control samples included blank extraction controls as well as positive (ZymoBIOMIC **S** 114 microbial community DNA standard) and negative (water) controls for library construction; control read **s** 115 are shown in the lower right-hand corner. The control sample with the highest and lowest number of ra **w** 116 reads corresponds to negative and positive library construction control, respectively. (Acronyms: BALF **=** 117 bronchoalveolar lavage fluid; PMA = propidium monoazide). 
+
+## 118 **PRE-LYSIS TREATMENT IMPACTS HUMAN AND BACTERIAL BIOMASS IN METAGENOMES** 
+
+- 119 Bacterial and human load were determined using quantitative polymerase chain reaction (qPCR **)** 
+
+- 120 targeting the 16S rRNA and PTGER2 genes, respectively. Copies of 16S rRNA gene were slightly lowe **r** 
+
+- 121 in water-incubated samples than in native samples (FDR _P_ < 0.05; Figure 4A); PMA treated sample **s** 122 retained lower concentrations of 16S rRNA gene copies than did DNase treated samples (FDR _P_ < 0.001; 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+8 
+
+- 123 Figure 4B). A similar trend was observed for PTGER2 gene concentration, a marker for the human 
+
+- 124 genome (Figure 4F-G). Osmolysis treated samples and PMA treated samples were significantly depleted 
+
+- 125 of the PTGER2 gene relative to native treatment and primary resuspended or secondary DNase 
+
+- 126 treatment, respectively (FDR _P_ < 0.001; Figure 4F-G).  Concordantly, human reads represented a slightly 
+
+- 127 smaller fraction of osmolysis treated samples (Figure 4K; FDR _P_ < 0.05). Human reads represented a 
+
+- 128 significantly smaller fraction of the sequenced metagenome in samples treated with PMA relative to 
+
+- 129 DNase treated samples (Figure 4L; FDR _P_ < 0.05). These data indicate that treatment with PMA 130 decreases the yield of human DNA and, to a much lesser extent, of bacterial DNA in BALF samples. 
+
+- 131 Several alpha diversity metrics were evaluated in conjunction with qPCR and metagenomic sequencing 132 depth data. The inverse Shannon index and Simpson index positively associated with 16S rRNA gene 
+
+- 133 concentration (range _P_ < 0.05-0.01; Figure 4C-D); no association with species richness was detected 134 (Figure 3E). Neither Shannon (Figure 4H), inverse Simpson (Figure 3I), nor species richness (Figure 4J) 
+
+- 135 associated with PTGER2 gene copy concentration ( _P_ > 0.05). No associations were detected between 
+
+- 136 the human fraction of metagenomic reads and the observed alpha diversity (Figure 4M-O).  Together 
+
+- 137 these data indicate that increasing bacterial biomass yield in metagenomic DNA extraction, and the 
+
+- 138 resultant depletion of human-derived reads, was moderately associated with detection of more diverse 139 respiratory tract microbiota. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+9 
+
+
+
+140 
+
+
+
+- 141 **Figure 4.** Effects of pre-lysis treatment on bacterial and human biomass in BALF samples. (A-B) Effects 142 of ( **A** ) cell-targeted primary treatment and ( **B** ) DNA-targeted secondary treatment on 16S rRNA gene 143 copies recovered from BAL samples. Copy numbers are adjusted by batch-specific extraction control 144 measurements. (C-E) Associations of recovered 16S rRNA gene copies with metrics of alpha diversity, 145 including ( **C** ) Shannon diversity, ( **D** ) inverse Simpson, and ( **E** ) species richness. (F-G) Effects of (F) cell146 targeted primary treatment and (G) DNA-targeted secondary treatment on PTGER2 gene copies 147 recovered from BAL samples. (H-J) Associations of recovered PTGER2 gene copies with metrics of alpha 148 diversity, including ( **H** ) Shannon diversity, ( **I** ) inverse Simpson, and ( **J** ) species richness. (K-L) Effects of 149 ( **K** ) cell-targeted primary treatment and ( **L** ) DNA-targeted secondary treatment on human read fraction in 150 shotgun metagenomic libraries generated from BALF samples. (M-O) Associations of log2 transformed 151 human read fraction with metrics of alpha diversity, including ( **M** ) Shannon diversity, ( **N** ) inverse Simpson, 152 and ( **O** ) species richness. (C-E, H-J, M-O) Linear regressions visualized as grey line with shaded region 153 as 95% confidence interval; red text represents results of regression analysis. Boxplots stars in violin 154 plots (A-B, F-G, K-L) are the results of non-parametric Wilcoxon Signed-Rank tests (paired, A-B, F-G, K- 155 L). ( **Boxplot configuration** : Center line = median, box limits = upper and lower quartiles, whiskers = 1.5x 156 interquartile range. **Stars** : * = FDR _P_ < 0.05, ** = FDR _P_ < 0.01, *** = FDR _P_ < 0.001. **Acronyms** : AST = 157 arcsine square root transformation). 
+
+## 158 **CONTAMINANT ABUNDANCE VARIES IN A SAMPLE AND TREATMENT-DEPENDENT MANNER** 
+
+- 159 Contamination was abundantly detected throughout the studied samples (Figure 5). The prevalence 
+
+- 160 methodology from the Decontam R package was used to identify contaminant species based on the 161 taxonomic profiles found in negative controls (see Methods for details). Additional contaminants were 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+10 
+
+- 162 added based on visual inspection of the taxonomic profiles and prior knowledge of the lower respiratory 
+
+- 163 tract microbial community. These contaminants include other species of the genus _Lysobacter_ , for which 
+
+- 164 the close relative _Lysobacter enzymogenes_ was identified as putative contaminant with high relative 165 abundance. Additionally, the species _Methylibium petroleiphilum_ was manually included as a contaminant. 166 Although _L. enzymogenes_ was typically the highest relative abundance among blank extractions for the 
+
+- 167 first six batches (~45-80% relative abundance), _M. petroleiphilum_ was the greatest contributor to the 168 seventh blank extraction control (~75%) and no-template library construction control (~35%). Furthermore, 169 _M. petroleiphilum_ was detected at relatively low levels in the first six batches (~10<sup>-1</sup> relative abundance). 170 This suggests that contamination differs by batch and may correspond to differences in when the 171 contaminant was introduced (extraction vs library construction) and differences in reagent batch 172 contamination (e.g., MetaPolzyme lot). This species was only identified as a contaminant upon increasing 173 the Decontam threshold to the maximum recommended value of 0.5, which also led to identification of 174 likely false positive contaminants. The human microbiota of _Staphylococcus pasteuri_ and the uncultured 175 Lawsonellaceae member (SGB3663) were excluded from the contaminant list as they were of consistent 176 low abundance among blank extractions and are potentially derived from BALF samples. Despite this 177 moderately conservative approach, contamination was consistently detected across BALF samples. 
+
+- 178 Overall, metagenome contamination tended to differ between BALF samples. This is consistent with the 179 previous observation that bacterial biomass and microbial profiles are highly distinctive between individual 180 subjects. So, samples of lower true microbial biomass would likely be more susceptible to contamination 181 as the pool of available microbial DNA for sequencing would be lower than in samples of higher microbial 182 biomass.   In most cases (n = 6/8 samples), treatment with osmolysis followed by PMA depletion 183 increased the relative fraction of contaminants compared to no treatment (Figure 5). Sample aliquots with 184 few surviving reads post host depletion (i.e., on the order of 10<sup>4</sup> reads) had no discernable contamination, 185 although were mostly composed of unclassified reads (n = 6 aliquots; Figure 5). This is notable as 186 MetaPhlAn4 typically requires at least this order of magnitude of reads to identify species. The fraction of 
+
+- 187 non-contaminant taxa that were classified varied across sample aliquots, sometimes relatively increasing 188 in treated samples compared to native controls. These data suggest that DNA-depletion methodologies 189 often increase susceptibility to contamination, e.g., from reagents, while simultaneously altering the 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+11 
+
+190 fraction of sequenced material from true lower-respiratory tract microbiota. This led us to hypothesize that 
+
+191 variation in non-contaminant microbiota detection was associated with treatment groups. 
+
+192 
+
+
+
+- 193 **Figure 5.** Putative contaminant abundances vary by BALF sample and pre-lysis aliquot treatment. 194 Stacked barplots visualizing the relative abundance of putative contaminants identified using the 195 Decontam R package and manual curation (see Methods for details). Points towards the top of each 196 sample are colored by the final number of quality-controlled reads. For ease of interpretation, the order of 197 magnitude of total reads (e.g., log10 floor rounded to the nearest whole number) is displayed as text 198 within each point. 
+
+## 199 **PRIMARY AND SECONDARY TREATMENT CONTRIBUTE TO VARIATION IN JACCARD SPACE** 
+
+200 To determine the level of variation between aliquots processed with different pre-lysis treatment 
+
+- 201 strategies, we implemented a distance metric-based approach. The benefit of this approach, over relying 
+
+- 202 on differences in specific taxa, is that we can more easily adjust to differences from baseline (raw or 
+
+- 203 native) samples in a low-dimensional space. This is key for BALF samples because taxa are typically not 204 expected to be highly conserved between samples from different subjects, contrary to what one might 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+12 
+
+- 205 expect in other body sites (e.g., the gut). Therefore, to detect taxa that are differentially abundant with 
+
+- 206 treatment effects, (1) random effects models implementing subject-specific identifiers and a (2) much 
+
+- 207 greater sampling depth, both technical and biological replicates, to account for this would be required. 
+
+- 208 However, variation in pairwise dissimilarity was associated with specific treatment group comparisons. 
+
+- 209 BALF sample aliquots were compared to other aliquots (derived from the same sample) receiving the 
+
+- 210 same primary treatment (Figure 6A) and to those receiving a different primary treatment (Figure 6B). 
+
+- 211 Within-treatment dissimilarity was similar across primary treatments, with a small difference detected 
+
+- 212 between within-osmolysis and within-resuspended treatments (FDR _P_ < 0.05; Figure 6A). Pairwise 
+
+- 213 Jaccard dissimilarity was lower between native-resuspend and resuspend-osmolysis comparisons than it 
+
+- 214 was between other comparisons (FDR _P_ < 0.05; Figure 6A). This indicates that native and osmolysis 
+
+- 215 treated aliquots were more dissimilar to each other relative to the other between-group primary treatment 216 comparisons. 
+
+- 217 Secondary treatment followed a similar pattern of associations. Within-treatment dissimilarity was highest 
+
+- 218 in PMA treated samples compared to natively treated samples (FDR _P_ < 0.05), but otherwise consistent 
+
+- 219 between remaining secondary treatment comparisons (Figure 6C). Dissimilarity was greater between 
+
+- 220 DNase and PMA treated samples than it was between native and DNase treated or native and PMA 
+
+- 221 treated samples (FDR _P_ < 0.001, FDR _P_ < 0.05; Figure 6D). This indicates that DNase and PMA treated 
+
+- 222 aliquots were more dissimilar to each other than were native and DNase treated aliquots. It suggests that 223 DNase and PMA treatment may lead to recovery of different facets of the microbial community. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+1 **3** 
+
+224 
+
+
+
+
+
+225 **Figure 6.** Pairwise distance comparisons between treatment groups. Pairwise Jaccard distance betwee **n** 226 BALF sample aliquots (within individual) ( **A** ) within the same primary treatment group and ( **B** ) betwee **n** 227 different primary treatment groups. Pairwise Jaccard distance between BALF sample aliquots ( **C** ) withi **n** 228 the same secondary treatment group and ( **D** ) between different secondary treatment groups. 229 Comparisons are limited to aliquots from the same BALF sample (e.g., B16 NaNa is compared to B1 **6** 230 NaPMA and not B17 NaNa in leftmost violin of A). Boxplots stars in violin plots are the results of non **-** 231 parametric Wilcoxon Signed-Rank (paired) test. ( **Boxplot configuration** : Center line = median, box limit **s** 232 = upper and lower quartiles, whiskers = 1.5x interquartile range, points = outliers. **Stars** : * = FDR _P_ < 0.0 **5** , 233 ** =  FDR _P_ < 0.01, *** =  FDR _P_ < 0.001). 
+
+## 234 **SPECIES-LEVEL METAGENOMIC PROFILES ARE ALTERED BY PRE-LYSIS TREATMENT** 
+
+235 BALF sample taxonomic profiles differ in response to primary (cell-targeted) and secondary (DNA **-** 236 targeted) pre-lysis treatments. Overall, the microbiota signatures of BALF aliquots from the same sampl **e** 237 tended to resemble each other more than aliquots from other samples (Figure 7A). For instance, 238 metagenomic sequencing results indicated that all nine aliquots of BALF sample B22 were positive fo **r** 239 _Metamycoplasma hominis_ , which was observed only sporadically in three other BALF samples (i.e., B1 **6** 240 native-PMA and osmolysis-PMA; B19 native-DNase; and B23 osmolysis-PMA). In BALF sample B16, 241 aliquots tended to be positive for at least one species of the genus _Lactobacillus_ and _Limosilactobacillu_ **_s_** 242 (Figure 7A; n=8/9 for B16 aliquots both genera). Aliquots from this sample displayed greater specie **s** 243 richness than other BALF samples, independent of the treatment group. Together, this indicates tha **t** 244 sample-specific microbial signatures represent a great source of variation in BALF samples, as previousl **y** 245 described.<sup>16</sup> 
+
+246 Treatment of BALF aliquots tended to increase metagenomic detection of microbiota with clinical interest. 247 In 2 BALF samples, treatment had minimal discernable impact on microbial taxonomic profiles (Figure 7A; 248 samples B18 and B23). In all other BALF samples, at least one treatment group increased specie **s** 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+14 
+
+249 detection. Treatment led to increased detection of pathogenic microbiota in half of the BALF samples 250 (Figure 7A).  This effect was attributed to osmolysis followed by PMA (LyPMA) treatment in three BALF 251 samples. In BALF sample B16, LyPMA treatment and native-DNase treatment (NaPMA) promoted 252 detection of the pathogenic yeast _Clavispora_ and _Pichia_ , the latter of which was also detected by 253 LyDNase treatment in the same BALF sample. Furthermore, LyPMA treatment promoted detection of 254 _Candida albicans_ and _Staphylococcus aureus_ in sample B17. LyPMA and DNase treatment promoted 255 detection of _Enterococcus faecalis_ in sample B20; relative abundance of _E. faecalis_ was notably higher in 256 LyPMA than in DNase treated samples for this BALF sample (Figure 7A). Application of DNase without 257 primary treatment led to the detection of _Metamycoplasma hominis_ in one sample (B19). _Enterobacter_ 258 _roggenkampii_ , an opportunistic pathogen, was detected in four aliquots of sample B16 (i.e., ReNa, 259 ReDNase, LyDNase, NaPMA). Notably, the pathogen _Klebsiella pneumoniae_ was detected independent 260 of processing treatment for aliquot B16 (n = 8/9 aliquots).  The complete sample-level taxonomic profile is 261 depicted in Figure 7A. Overall, response to treatment was heterogenous across BALF samples, but 262 application of secondary treatment led to increased microbiota detection in metagenomic sequencing 263 data. 
+
+264 Principal coordinate analysis was used to visualize variation between samples and treatment aliquots 265 (Figure 7B). Treatments that increased pathogen detection were often farther from other aliquots of the 266 same sample in principal coordinate space (e.g., B19 NaDNase). Therefore, the results of principal 267 coordinate analysis are concordant with the shifts in species detection described in the previous 268 paragraph. This indicates that host depletion in BALF samples alters microbiota signatures in 269 metagenomic sequencing data. 
+
+270 The degree to which treatment alters the microbiota profile is contextualized by the efficacy and specificity 271 of host depletion. To that end, we performed linear regression analysis against PTGER2 and 16S rRNA 272 gene copy concentrations data (Figure 7C). We expected effective host depletion to decrease PTGER2 273 gene copy concentration, while specific host depletion would have minimal effect on 16S rRNA gene copy 274 concentration. Therefore, the ratio of bacterial to host load in metagenomic DNA extractions would 275 increase and lead to increased metagenomic sequencing success. LyPMA tended to have high efficacy 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+15 
+
+- 276 and specificity host depletion based on qPCR data. This is most evident in samples B16, B20, B21, and 
+
+- 277 B23 as well as in samples B17 and B22 to a lesser degree. This does not always translate to improved 278 sequencing success in a consistent manner, as with sample B23, which had the best response to host- 
+
+- 279 depletion in qPCR data but minimal response in the sequencing profiles. Conversely, PTGER2 gene copy 
+
+- 280 concentration (but not 16S rRNA gene copy concentration) was approximately halved in the B17 LyPMA 
+
+- 281 treated aliquot relative to untreated controls. It was also this sample aliquot that had improved detection 282 of _S. aureus_ . The resulting data indicate that qPCR-based screening may be used to measure host- 
+
+- 283 depletion efficiency and specificity as a means of predicting metagenomic sequencing success. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+16 
+
+284 
+
+
+
+285 **Figure 7.** Impact of pre-lysis treatment on BALF taxonomic profiles at sample-level resolution. ( **A** ) 286 Heatmap visualizing species-level taxonomic profiles generated by MetaPhlAn4. Grouped columns are 287 BALF samples labelled with their sample index in the grey boxes; columns are aliquots of BALF samples. 288 Aliquot treatment is as depicted in the top annotation rows (i.e., Primary, Secondary). Features (rows) are 289 grouped by taxonomic domain for ease of interpretation.  Feature order is the result of hierarchical 290 clustering using Bray-Curtis dissimilarity as the distance metric (dendrogram is omitted). ( **B** ) Principal 291 coordinate analysis of taxonomic profiles using the Bray-Curtis dissimilarity. Shape indicates cell-targeting 292 primary treatment, and color is indicative of DNA-targeting secondary treatment. Gray dots in the 293 background are the shadows of points from all subpanels combined. ( **C** ) Regression analysis of 16S 294 rRNA gene and PTGER2 gene copy numbers from extracted metagenomes. Panels represent distinct 295 samples. The solid grey line is a slope of 1 to showcase balance between 16S rRNA (bacterial) and 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+17 
+
+- 296 PTGER2 (human) genes. The dashed grey line indicates the limit of quantification for 16S rRNA gene 297 qPCR assay. Linear regressions visualized as dark grey line with shaded region as 95% confidence 298 interval; red text represents results of regression analysis. (Acronyms: Euk. = Eukaryotic) 
+
+## 299 **SPORADICALLY DETECTED FEATURES ARE OF RELATIVELY LOW ABUNDANCE** 
+
+- 300 We hypothesized that features sporadically detected across treatment groups would be of low relative 
+
+- 301 abundance. To test this hypothesis, we first examined the relationship between species prevalence and 
+
+- 302 its maximum abundance within a BALF sample and across all samples (Figure 8A). The relationship 
+
+- 303 between species prevalence and its mean abundance was also assessed (Figure 8B). It is clear from 
+
+- 304 these regressions that species with a lower within-sample prevalence tended to have lower mean 305 abundance, even when a feature is detected at high abundance. 
+
+- 306 To rank species by how sporadically they were detected, we calculated the mean within-BALF prevalence 307 of values greater than zero (Figure 8C). We posit that the features with the greatest mean non-zero within 
+
+- 308 BALF prevalence (MWBP) score tend to be more sporadically detected in our dataset. The top and lowest 
+
+- 309 species by MWNP are shown in Figure 8D. Taxonomic features with higher MWNP score tended to have 
+
+- 310 greater relative abundances compared when detected (~10<sup>-2</sup> -10<sup>-1</sup> ) compared to taxonomic features with 
+
+- 311 lower MWNP score (~10<sup>-4</sup> ; Figure 8C). Notably, most features were of low relative abundance (i.e., less 312 than ~1%) independent of MWNP score; this was expected as profiles were not renormalized after 313 contaminant removal. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+18 
+
+
+
+314 
+
+
+
+315 **Figure 8.** Stochastic feature detection tends to be associated with lower-level abundance than features 316 that are not stochastically associated. ( **A** ) Relationship between species prevalence and its maximum 317 relative abundance. Grey points are within-BALF sample values (e.g., species prevalence in B16 sample 318 aliquots) while red points are across all samples and aliquots (“overall”).  Dotted lines represent ½ the 319 lowest non-zero prevalence and abundance values; zero-values were imputed to this number to keep all 320 points on the graph. ( **B** ) Relationship between species prevalence and its mean relative abundance. ( **C** ) 321 Mean within-BALF feature prevalence of detected features (MWBP; i.e., prevalence values greater than 322 zero in each BALF). Here, a higher MWBP indicates the feature was more consistently detected across a 323 set of BALF sample aliquots than features with a lower MWBP. Count is number of species in each 324 histogram bin.  Species detected in at least any two aliquots were selected for inclusion. ( **D** ) Prevalence 325 and ( **E** ) mean non-zero abundance of the highest (“Less stochastic”) and lowest (“More stochastic”) 326 species by MWBP. Mean non-zero abundance is shown here to avoid conflating low-abundance with low327 prevalence. 
+
+328 To further test the hypothesis that detection of taxonomic features is a stochastic process, we evaluated 
+
+329 the empirical distribution of within-BALF prevalence against a Poisson distribution. The Poisson 330 distribution is commonly used to model stochastic processes in time. One common example of a Poisson 331 process is transcription factor binding to a given cis-regulatory site encoded in the genome.  Here, we fit 332 the Poisson, gamma, and negative binomial distributions to scaled density of the within-BALF prevalence 333 (Figure 9). In some instances, the Poisson distribution appeared to fit within-BALF prevalence well (e.g., 
+
+334 B17, B20, B21, B22, somewhat B19). In other instances, the Poisson distribution was clearly a poor fit 335 (e.g., B16, B18, B23, Controls). Notably, samples that poorly fit the Poisson distribution had a bi-modal 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+1 **9** 
+
+- 336 empirical distribution of within-BALF species prevalence. We thus hypothesize that within-BAL **F** 337 prevalence distributions of these samples would be better explained by a mixture model combining **a** 
+
+- 338 Poisson distribution and one other distribution at the low and high ends of within-BALF prevalence. Th **e** 
+
+- 339 detection of bimodal distributions that at least partially do not fit a Poisson distribution is consistent wit **h** 
+
+- 340 our analysis of MWNP score, which detected some taxa that were consistently detected at higher relativ **e** 
+
+- 341 abundances than taxa of lower MWNP score. Overall, these data indicate that low-abundant microbiot **a** 
+
+- 342 are detected in a manner consistent with a Poisson process. This suggests that detection of rare tax **a** 
+
+- 343 was likely due to stochastic processes occurring at any point up to and including sequencing. On **e** 
+
+- 344 potential explanation of particularly low-abundant taxa detection introduced during sequencing is fro **m** 
+
+- 345 index hopping during the sequencing reaction. 
+
+- 346 
+
+347 
+
+
+
+348 **Figure 9** . The distribution of within-BALF species prevalence is consistent with a Poisson process. 349 Within-BALF prevalence was calculated for each species and non-zero values plotted to determine th **e** 350 empirical distribution for each BAL sample (red). The theoretical Poisson, gamma, and negative binomial 351 distributions were then fit to the within-BALF species prevalence. The empirical and theoretical 352 distributions of within-BALF prevalence were scaled to a maximum value of 1 to facilitate comparison an **d** 353 interpretation. 
+
+354 **CONSERVED FUNCTIONAL PROFILING SIGNATURES ARE DETECTED ACROSS BALF** 
+
+355 **SAMPLES** 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+20 
+
+356 In addition to taxonomic profiling, functional profiles were generated at the microbial gene family level 357 (Figure 10A; see Methods for details). Clustering using gene-level Bray-Curtis dissimilarities revealed a 358 densely clustered group of prevalently detected microbial gene families (Figure 10A; top of heatmap). 359 Additional features tended to be more sparsely detected between BALF-samples than features in this 360 cluster. BALF sample B16 had the greatest diversity of sample-specific microbial gene families by visual 361 inspection (Figure 10A).  We hypothesize that this densely clustered group of microbial gene families 362 likely stems from highly conserved housekeeping gene families typically found across microbial taxa. 363 Although contaminant microbial gene families were identified and removed using Decontam, it is unclear 364 how efficacious this tool is at removing gene families with reads/signal contributed from both true 365 respiratory tract microbiota and from contaminant taxa. Thus, future efforts to mitigate contamination for 366 functional profiling should likely attempt to remove contaminating sequencing by alignment to 367 metagenome-assembled genomes derived from extraction blanks. In summary, consistent microbial gene 368 family signatures are detected across BALF samples, with some within-BALF sample aliquot 369 heterogeneity; reagent contamination was mitigated by putative contaminant identification, although 370 additional bioinformatic strategies may prove more useful for determining the true functional potential 371 signature in host-depleted lower respiratory tract metagenomes. 
+
+- 372 Patterns observed in principal coordinate analysis were consistent with the observation of prevalently 373 detected microbial gene families (Figure 10B). That is, samples tended to group closely together in 374 principal coordinate space. Additionally, B16 BALF-sample aliquots had the greatest degree of variation 375 in principal coordinate space (Figure 10B), consistent with the observation that it included the greatest 376 diversity of sparsely detected features (stated above; Figure 10A). Overall, these data indicate that 377 sample to sample heterogeneity tended to be low in functional potential profiles. This is especially notable 378 when compared to principal coordinate analysis of taxonomic profiles, which showed relatively higher 379 sample heterogeneity (Figure 7B). 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+2 **1** 
+
+380 
+
+
+
+
+
+
+
+
+
+
+
+
+
+381 **Figure 10.** Microbial gene family profiles generated from shotgun metagenomic data. ( **A** ) Heatmap of 382 functional potential profiles generated using HUMANn3. Rows are hierarchically clustered using Bray **-** 383 Curtis dissimilarity. Highly abundant microbial gene families clustered at the top of the heatmap are likel **y** 384 derived from highly conserved housekeeping genes. Annotations at the top represent BALF sample an **d** 385 aliquot treatment. Abundances are log2 transformed relative abundances with a pseudocount of one. ( **B )** 386 Principal coordinate analysis of Bray-Curtis dissimilarities. 
+
+387 **DETECTION OF MICROBIAL FEATURES IS ELEVATED WITH PRE-LYSIS TREATMENT** 
+
+388 **COMPARED TO NATIVE CONTROLS** 
+
+389 Microbial community profiling yielded variation in feature level detection (Figure 7A and Figure 10A). Dat **a** 390 sparsity and inconsistent effects across samples makes overall impact of pre-lysis treatment challengin **g** 391 to interpret. To that end, we compared the average feature abundance in double-native controls to that i **n** 392 treatment aliquots (i.e., NaNa). In taxonomic profiles, we observe that several features were consistentl **y** 393 detected at relatively similar abundances between native and treated samples (Figure 11A). While fou **r** 394 features were detected in double-native controls that were not detected in processed sample aliquots, 395 many more features were detected in processed samples that were undetectable in native control **s** 396 (Figure 11A). A similar trend is observed for gene family profiles (Figure 11B). Gene families of lowe **r** 397 relative abundances (e.g., less than ~ 10<sup>-4</sup> ) tended to diverge more from the line of perfect associatio **n** 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+22 
+
+- 398 (slope = 1) than gene families detected at greater relative abundances (Figure 11B). Consistent with 
+
+- 399 observations in taxonomic profiles, more features were uniquely detected in processed samples than in 400 double-native controls. 
+
+- 401 The number of features detected with respect to relative changes in feature abundance by sample 402 processing was determined for taxonomic (Figure 11C) and microbial gene family profiles (Figure 11D). 
+
+- 403 Under the null hypothesis that feature detection and abundance were independent of treatment 404 processing, one would expect this distribution to fit a normal curve with a mean of zero. However, we 
+
+- 405 observe that this distribution is shifted to the right in both taxonomic and functional profiles. This indicates 406 that community profiles were likely at least partially altered by pre-lysis treatment methodologies. 
+
+- 407 Additionally, we performed differential abundance analysis on taxonomic profiles using MaAsLin3 (Figure 408 S5). The results showed that the final number of reads after quality control was associated with the 409 greatest number of overabundant features. Several microbial taxa were uniquely depleted in PMA treated 410 samples (e.g., _Klebsiella pneumoniae_ ; FDR _P_ < 0.25), while some others were depleted in in both PMA 
+
+- 411 and DNase treated samples (e.g., _Cutibacterium granulosum_ ; FDR _P_ < 0.25). Of the pre-lysis treatment 412 methods, DNase treatment was the only method to show increased abundance of microbial taxa (i.e., 413 _Enterococcus faecalis, Bifidobacterium breve_ ; FDR _P_ < 0.25). Overall, this analysis indicates that 414 targeting more sequencing depth tended to yield improved microbial coverage and higher microbial 415 abundances. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+2 **3** 
+
+
+
+416 
+
+
+
+417 **Figure 11.** Detection of microbial features is elevated with pre-Lysis treatment compared to nativ **e** 418 controls. (A-B) Comparison of the mean relative abundance of double native (native-native) treatmen **t** 419 controls relative to processed treatment aliquots in ( **A** ) taxonomic profiles and ( **B** ) microbial gene famil **y** 420 profiles. Features with a relative abundance of zero were imputed to half the abundance of the lowes **t** 421 detectable abundance in each profile. Dotted lines are indicative of a slope of one between averag **e** 422 feature abundance of native and processed sample aliquots. (C-D) Distribution of average feature **s** 423 abundances in treated aliquots relative to native controls in ( **C** ) taxonomic profiles and ( **D** ) microbial gen **e** 424 family profiles. Solid red line indicates the fit of the normal distribution to empirical data; dotted lines ar **e** 425 the fit of the normal distribution if the mean of the average comparisons were zero. A normal distributio **n** 426 with a mean of zero would be expected by the null hypothesis that microbial community abundanc **e** 427 profiles are independent of pre-lysis treatment methodologies. A shifted distribution indicates tha **t** 428 community profiles were likely at least partially altered by pre-lysis treatment methodologies. 
+
+429 **1.4 DISCUSSION** 
+
+## 430 **FRAMEWORK FOR HOST DEPLETION** 
+
+431 Host-depletion methods can broadly be categorized into physical or chemical approaches. Physical 432 methods capitalize on conserved differences in cell morphology between mammalian tissue an **d** 433 microbiota. One such characteristic is cell diameter which typically varies greatly between bacteria an **d** 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+24 
+
+434 their eukaryotic counterparts. Filtration-based cell straining is used to fractionate biological matrixes by 435 particle size, but shear forces, electrostatics, and matrix complexity can reduce separation efficiency. 436 Differential centrifugation applies incremental changes in centrifugal force to pellet particles of different 437 densities. However, this approach is likely to perform poorly because studies have reported a similar and 438 overlapping range of densities between the model bacterium, _E. coli_ (~1.08 g/mL) and human alveolar 439 macrophages (~1.07 g/mL).<sup>22–24</sup> Resilience to osmotic pressure is poor in human cells but fair in 440 microbiota due to their prevalent cell walls.<sup>25,26</sup> Previous studies report that human cells in saliva can be 441 selectively lysed with the addition of water to pelleted samples to improve downstream depletion.<sup>26</sup> 442 Selective disruption of host cell membranes followed by chemical treatment to deplete freed DNA is a 443 powerful tool for host-depletion. 
+
+444 Chemical depletion methods directly target DNA as opposed to cells themselves. The greatest advantage 445 to this system is the ability to eliminate free DNA for which cell-based targeting fails. Targeted DNA446 directed depletion methods discriminate between microbial and host genomes by capitalizing on 447 differentially conserved chemical modifications or sequence homology. Such methods are ideal for 448 samples from which DNA has already been extracted but require further depletion. Methylated cytosines 449 are commonly found at CpG islands in eukaryotic genomes; one commercially available kit (NEBNext 450 Microbiome) targets this modification using paramagnetic-beads linked to MBD2a, a protein that binds 451 methylcytosines, for pulldown-based depletion.<sup>27</sup> However, they co-target DNA from eukaryotic microbiota 452 with CpG islands. Moreover, <mark>5-methylcytosine</mark> modifications are not unique to eukaryotic cells and may 453 also occurs in bacterial genomes thereby limiting selectivity.<sup>28,29</sup> Homology-based depletion methods 454 using targeted CRISPR-Cas9 cleavage or oligo-mediated pulldown are still in their infancy such that few 455 products are commercially available and rarely target sequences at the genomic scale.<sup>30</sup> Further 456 advances in homology-based DNA depletion technology is required to mature this promising avenue from 457 gene to genome-scale while retaining rigorous selectivity. 
+
+458 Untargeted DNA-directed depletion methods vary in their capacity to penetrate membranes or matrices. 459 DNase-mediated DNA digestion may readily degrade purified DNA; however, enzymatic activity of wild 460 type proteins like DNaseI suffers severely when used in samples like bronchoalveolar lavage fluid due to, 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+25 
+
+461 e.g., inhibitor presence. Benzonase and other mutant DNases with resilient profiles have been developed 462 to retain enzymatic activity in unideal conditions.<sup>11,31–34</sup> Reversible inactivation of Benzonase with EDTA 463 may be considered a risk factor for downstream molecular biology application and irreversible inactivation 464 requires concentrated base at elevated temperatures (100 mM NaOH at 70°C) which is often too extreme 465 for maintaining DNA integrity. Despite this resilience, the sterically bulky nature of enzymes may reduce 466 matrix-penetration and thus depletion efficiency. Propidium monoazide (PMA) is a DNA-binding dye that 467 covalently binds (and potentially cleaves) dsDNA in the presence of light thus sterically hindering 468 polymerases during PCR amplification.<sup>35–40</sup> Due to its relatively small molecular weight, it readily 469 penetrates disrupted cell membranes and is expected to more readily diffuse across complex matrices. 470 Thus, small-molecule mediated depletion methods may offer a more robust capacity for selective 471 depletion in complex or diffusion-limited systems relative to nuclease digestion. 
+
+472 Enzymatic digestion of cell walls and integral membrane proteins which stabilize cell membranes are 473 classic techniques used for cell lysis. Detergents/surfactants that destabilize lipid bilayers leading to cell 474 lysis usually bias against gram-positives due to their thick peptidoglycan wall. Addition of lysozyme, a 475 peptidoglycan hydrolase, can compensate for this bias yet it does not address the diversity of 476 biopolymers microbes use to build cell walls. A cocktail of lytic enzymes known as MetaPolzyme broadly 477 target diverse cell wall components for degradation to reduce lysis bias at the metagenomic level and 478 yield high molecular weight DNA.<sup>41–43</sup> While bead-beating is considered a gold standard for metagenomic 479 lysis, limited bias has been previously reported between bead-beating and MetaPolzyme based lysis. 480 Prevalent shearing during bead-beating yields low molecular weight DNA and diminished signal from 481 easily lysed microbes to thus reduce long-read sequencing efficacy and introduce some degradation 482 bias.<sup>41,43</sup> Therefore, downstream application must be considered when selecting lysis methods due 483 inherent tradeoffs between lysis bias and DNA quality. 
+
+## 484 **INTERPRETATION OF OUR RESULTS** 
+
+485 Screening for effective host depletion using qPCR is a potentially effective strategy for selecting samples 486 likely to be successfully sequenced in metagenomics. In the future, we advise that researchers include 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+26 
+
+487 ITS2 gene targets for fungal microbiota in addition to 16S rRNA gene and PTGER2 gene targets for their 488 qPCR screens. In several samples, fungal microbiota detection was likely increased by treatment 489 methodology (Figure 2A). 
+
+490 Host depletion gives mixed results that are likely at least partially influenced by sample heterogeneity and 491 the degree of host material. Samples with challenging properties (e.g., presence of red or yellow pigment 492 from biological fluids present in the respiratory tract) tended to be more resistant to improving microbial 493 signal via host depletion (Figure 7A). This indicates that future work should aim to tackle a processing 494 workflow that considers the vast heterogeneity of BALF sample properties from critically-ill patients. 
+
+495 Overall, we observe that chemical depletion, especially treatment with PMA, was able to successfully 496 decrease host-associated biomass (Figure 4F-G). However, this also tended to decrease the bacterial 497 biomass as well, although to a lesser extent than host biomass (Figure 4A-B). Higher levels of bacterial 498 biomass measured using 16S rRNA gene qPCR associated with greater diversity in taxonomic profiles 499 (range FDR _P_ < 0.01-0.05; Figure 4C-D). Lower human biomass was independent of microbial profile 500 diversity in our samples. Furthermore, pre-lysis treatment methodologies tended to generate slightly 501 altered microbial community profiles (Figure 6; FDR _P_ < 0.05).  The differences between these profiles 502 were consistent with the idea that treatment methodologies recover different fractions of the BALF sample 503 microbial community (Figure 6; FDR _P_ < 0.05). Overall, this suggests that methodologies to improve 504 sequencing success in BALF samples may find greater success in attempting to enrich microbial DNA 505 load rather than in depleting host DNA load. 
+
+- 506 Microbial taxa that were inconsistently detected between aliquots of a given BALF sample tended to be of 507 lower relative abundance (Figure 8B). In some cases, certain features were consistently detected at 508 prevalence in one or several BALF samples (Figure 8C-D).  Likewise, these taxa were often of low 509 relative abundances compared to taxa with consistent detection signatures (Figure 8E). 
+
+- 510 To further demonstrate the stochasticity of detecting low-abundant microbial taxa, we draw an analogy to 511 the Poisson process. Typically, a Poisson distribution describes the number of _n_ events occurring in a 512 discrete time period if the events occur in manner consistent with a Poisson process (i.e., stochastically). 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+27 
+
+- 513 Here, we model a Poisson distribution using the within-sample prevalence as a discretized analogy to 
+
+- 514 time in a Poisson process. In some instances, species prevalence within a BALF sample was indicative of 
+
+- 515 a Poisson distribution, especially when many taxa were detected at low prevalences (Figure 9). When the 
+
+- 516 empirical distribution for species prevalence within a sample was bimodally distributed, the Poisson 
+
+- 517 distribution was often a poor fit, especially for higher and lower species prevalences. This suggests that in 518 samples with consistent taxonomic signatures, species detection was robust; contrastingly, in samples 519 with sparse taxonomic signatures, rare species detection was likely due to stochastic processes that 520 occurred at some point in the sampling, treatment, and sequencing workflow. However, we cannot 521 exclude the possibility that in some cases a few treatments combination may have been effective at 522 improving microbial profile recovery, which would be expected to fit a Poisson distribution in our analogy 523 to a Poisson process. If this were true, species detected at low prevalence would be expected to be of 524 higher abundance. Although for some features we detect low within-BALF prevalence and moderately 525 high relative abundance, such as _Candida albicans_ (Figure 7A), this is not the case for many of the 526 features sporadically detected in our dataset (Figure 8E). Together, this is consistent with the observation 527 that more taxa tended to be detected in processed samples than in double-native controls (Figure 11A-D), 528 although the degree to which they were detected appears spurious. Thus, based on these data, we 529 conclude that low-prevalent and low-abundance taxa were signatures of stochasticity in the experimental 530 workflow. Reducing noise (i.e., background contamination) and improving pre-lysis treatment and 531 processing efficacy may improve the robustness of feature detection in future studies. 
+
+- 532 Functional profiling yields more consistent detection of a subset of microbial features than does 533 taxonomic profiling (Figure 10). This is consistent with the idea that microbial gene family profiling often 534 yields large amounts of genes with low variation due to being highly conserved across microbiota. Indeed, 535 when modeling the distribution of feature prevalence as a Poisson process, sampling tended to fail to fit a 536 Poisson distribution (Figure S6). This is likely due to multiple microbial taxa contributing to the abundance 537 of a set of shared gene families. 
+
+- 538 In some cases, host depletion led to contaminants being a greater contributor to the pool of sequenced 539 material (Figure 5). We propose that as host and, to a lesser extent, microbial material is depleted, the 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+28 
+
+- 540 relative fraction of reagent contaminants that are co-purified with BALF DNA increases. In addition, 
+
+- 541 variation in contaminant load between reagent lots is likely responsible for the variation in contamination 
+
+- 542 abundance observed in BALF sample aliquots. The former explanation is likely a greater contributor in 
+
+- 543 our dataset, as different BALF samples tended to have similar contamination abundances in no-depletion 544 controls despite performing extractions in randomized batches.  In summary, reagent contamination is a 545 critical issue in profiling low-microbial biomass host-associated communities, and host-depletion 546 methodologies tended to promote contamination susceptibility by increasing the fraction of purification 547 space available to contamination. 
+
+- 548 Based on our results, we present a discussion of what we would recommend to future researchers aiming 549 to improve metagenomic sequencing in BALF samples and other host-associated samples with low 550 microbial biomass. Generally, we recommend that researchers attempt to (1) improve microbial DNA yield, 551 (2) consider all possible avenues for contamination, (3) consider effects of sample heterogeneity. 
+
+- 552 Liquid-liquid extractions tend to improve bacterial yield in this study and as previously documented.<sup>31,34</sup> 553 Our data indicate that effectively increasing bacterial yield may generally improve sequencing and 554 microbial profiling success in host-associated microbial communities. Critically, while in our hands, liquid555 liquid extraction performed better at bacterial biomass yield (Figure S1), the labor and time costs (which 556 increase potential for introducing contamination) must be considered. An ideal strategy will strive to 557 enhance the yield of microbial biomass while mitigating the potential for contamination through reduced 558 processing time. 
+
+- 559 We would strongly recommend against the use of DNA-free MetaPolzyme in low-biomass microbial 560 community profiling. Although certified DNA-free, we believe the origin of the majority contaminants in this 
+
+- 561 study (e.g., _Lysobacter enzymogenes_ ) were derived from this reagent. The DNA-free status of this 562 reagent is determined using PCR amplification with universal 16S and 18S rRNA gene targeting primers, 563 according to the manufacture's product documentation. Future researchers should be critical of the 564 efficacy of PCR in determining DNA-free certification. More sensitive approaches such as quantitative 565 PCR and high throughput sequencing should be implemented by manufacturers and independently 566 performed by investigative laboratories when using such material in microbiome samples. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+29 
+
+567 BALF samples are notably complex. Individuals tend to harbor different taxonomic signatures.<sup>16</sup> Visually 568 observable properties of the samples themselves range substantially in (1) viscosity, (2) pigment, and (3) 569 number and size of solid aggregates. We recommend that researchers develop strategies to homogenize 570 BALF sample properties to mitigate the effects of sample properties on host-depletion and/or extraction 571 efficiency. We expect that pigment, especially red pigment derived from blood in the respiratory tract, is 572 likely to reduce photo-activation of PMA. Furthermore, high viscosity fluid may hinder diffusion of DNase 573 or even PMA throughout the sample matrix, reducing overall depletion efficiency. It is unclear at this time 574 whether (1) aggregates carry different biomass yields than non-aggregated BALF and whether (2) 575 microbiota in each fraction is representative of the other. Disruption of aggregates using a sonication bath 576 or exclusion of aggregates altogether may be strategies moving forward depending on the relative yield of 577 human and microbial biomass in BALF aggregates and their overall microbial properties. 
+
+578 **1.5 CONCLUSION** 
+
+579 Effective host depletion in BALF metagenomic sequencing remains an open, critical challenge to the field 580 that will eventually enable cost-effective microbial community reconstruction to inform patient health 581 insights. Methodologies that increase bacterial biomass in BALF samples also tend to resolve microbial 582 communities with greater diversity. We posit that microbial sequencing coverage may be obscured or 583 appear artificially improved by reagent contamination and sequencing artifacts at levels that would be 584 appropriate in many metagenomic sequencing assays but are confounding in samples with low microbial 585 DNA and high human DNA loads.  For the evaluation of metagenome sequencing success, it is 586 imperative to assess feature level profiles and read quality control parameters in a transparent manner 587 that is not yet universally adopted across the field. We additionally urge future researchers to consider the 588 potential contamination introduced by biologically derived reagents independent of manufacture 589 certification and the effects of BALF sample heterogeneity on the processing workflow. In summary, we 590 present a framework for improving metagenomic sequencing success in BALF samples and, more 591 generally, in low-biomass, host-associated microbial communities. Host-depletion effects to improve 592 metagenomic sequencing success is a balance between improving microbial signal, mitigating co593 purification of reagent contaminants, and canalizing highly heterogenous samples. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+30 
+
+## 594 **1.6 ACKNOWLEDGEMENTS** 
+
+- 595 This research was supported in part through the computational resources and staff contributions provided 
+
+- 596 by the Genomics Compute Cluster which is jointly supported by the Feinberg School of Medicine, the 
+
+- 597 Center for Genetic Medicine, and Feinberg's Department of Biochemistry and Molecular Genetics, the 
+
+- 598 Office of the Provost, the Office for Research, and Northwestern Information Technology. The Genomics 
+
+- 599 Compute Cluster is part of Quest, Northwestern University's high performance computing facility, with the 
+
+- 600 purpose to advance research in genomics. 
+
+## 601 **1.7 DATA AND CODE AVAILABILITY** 
+
+- 602 Sequencing data were deposited onto SRA BioProject PRJNA1366628. Code is available on the GitHub 603 repository: hartmann-lab/Sumner2025_BALF_Methods. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+31 
+
+## 604 **1.8 METHODS** 
+
+## 605 **SAMPLE ACQUISITION AND PROCESSING** 
+
+- 606 
+
+## **Sample Acquisition** 
+
+607 Patient samples were collected as part of the Successful Clinical Response to Pneumonia Therapy study 608 which focuses on mechanically ventilated patients in the intensive care unit; this study received approval 609 the Northwestern University Institutional Review Board (STU00204868). Bronchoalveolar lavage was 610 performed on critically ill patients with pneumonia by appropriate health care providers at Northwestern 611 Medicine. Procedures were performed using standard of care practices.  Excess bronchoalveolar lavage 612 fluid not used for clinical testing (~10 mL) was stored at 4ºC in 15 mL falcon tubes until downstream 613 processing, typically within 1 day post-procedure. Samples were homogenized by inversion and gentle 614 vortexing before aliquoting out into at least 10 aliquots of 500 µL using autoclaved wide-bore tips. After 615 aliquoting bronchoalveolar lavage fluid, samples were stored on ice while not being actively processed. 616 All treatment processing steps, with the exception of heat treatments and centrifugation, were performed 617 in a biosafety cabinet until lysis for DNA extraction. Biosafety cabinet and micropipettes were surface 618 decontaminated using 70% ethanol followed by UV-irradiation. Regular exchange of gloves was 619 implemented as previously suggested for processing BALF samples. 
+
+## 620 
+
+## **Primary Treatment Processing** 
+
+- 621 Primary treatment was performed on fresh BALF sample aliquots. Three native controls were set aside on 622 ice. Concurrently, 6 treatment aliquots were centrifuged at 5,000xg for 10 minutes at 4ºC in a benchtop 623 centrifuge. A subset of 3 pelleted aliquots were resuspended by percussive agitation of the tube (flicking) 624 and returned to ice. The approximately 450 µL of supernatant for the remaining 3 aliquots was carefully 625 decanted using a p200 micropipette and discarded. Pellets were resuspended with 450 µL of nuclease 626 free water by pipetting and briefly vortexing, followed by incubation at room temperature for 5 minutes. 
+
+## 627 **Secondary Treatment Processing** 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+32 
+
+- 628 Secondary treatment was performed on aliquots from each of the primary treatment processing groups 629 (i.e., combinatorially). Secondary treatment groups also included a native control, where aliquots were set 
+
+- 630 on ice and processed no further. The main treatment groups were either incubation with PMA or DNaseI. 
+
+- 631 For PMA treatment, 5 µL of 2 mM PMA solution (Biotium, catalog no. 40019) was deposited onto the lid of 632 each tube in a dark room, for a final concentration of 20 µM PMA. After addition of PMA, tubes were 633 transferred to a freezer box covered in aluminum foil and inverted approximately 50 times to mix PMA 634 droplet with BALF sample. Aliquots were set on a ThermoMixer shaking at 300 RPM for 10 minutes 635 before. Aliquots were transferred to a PMA-Lite device and exposed to light for PMA activation for 15 636 minutes. Every 2 minutes, samples were removed, briefly vortexed, and returned to the PMA-lite device; 637 device and timer were momentarily paused during vortexing to consistently monitor light exposure. 638 Samples were then wrapped in foil before storage at -80ºC. 
+
+- 639 For DNase treatment, 5 µL of DNase I was added to each aliquot and incubated at 37ºC on a heat block 640 for 20 minutes. A subsequent 75ºC incubation for 10 minutes was used to inactivate DNaseI activity. The 641 time for the heat block to reach the inactivation temperature, approximately 6 minutes, was not counted 642 against heat inactivation incubation time. Sample aliquots were then cooled on ice before storage at - 643 80ºC. 
+
+## 644 **DNA PURIFICATION** 
+
+## 645 **Setup and Batch Randomization for Liquid-Liquid Extraction** 
+
+- 646 DNA was purified from processed BALF sample aliquots using a liquid-liquid extraction methodology 647 based on the Lucigen MasterPure Complete DNA and RNA Purification kit (catalog no. MC85200).<sup>34</sup> 648 Extractions were performed in 7 batches of up to eleven aliquots and at least one negative extraction 649 control; sample were assigned to each batch in a randomized manner to reduce the potential for batch 650 effect biases. First, BALF sample aliquots were thawed on ice. During this time, three 1.5 mL 
+
+- 651 microcentrifuge tubes corresponding the (1) lysate, (2) intermediate precipitation, and (3) purified DNA 
+
+- 652 rehydration were prepared and labelled for each purification sample before opening BALF sample 653 aliquots to reduce potential for cross-contamination from aerosols or the environment. After BALF sample 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+33 
+
+654 aliquots thawed, samples were homogenized by vortexing and collecting residual volume by brief 655 centrifugation in a picofuge. Then, 250 µL of each BALF sample aliquots was transferred to a fresh 656 microcentrifuge tube (“lysate”). Additionally, 250 µL DPBS was transferred to a fresh tube to be used as a 657 blank extraction control. Details of the remaining two tubes are described in the paragraphs directly below. 
+
+## 658 
+
+## **Bacterial Cell Lysis with MetaPolzyme** 
+
+659 For each extraction batch, one vial of certified DNA-free MetaPolzyme (Sigma-Aldrich, catalog no. 660 MAC4LDF) was resuspended in 100 µL of sterile DPBS by gentle pipetting and set aside in 4ºC until 661 ready for enzymatic digestion. Residual MetaPolzyme was stored at 4ºC when not fully consumed and 662 prioritized for use in the next batch. To each sample aliquot, 10 µL of MetaPolzyme was added and 663 homogenized by slowly inverting approximately six times followed by a brief vortex. Enzymatic digestion 664 was performed on a ThermoMixer at 37ºC rotating at 500 RPM for 75 minutes. 
+
+## 665 
+
+## **RNA and Protein Digestion** 
+
+666 After bacterial cell lysis, samples were cooled on ice for approximately 5 minutes. During this time, a 667 master mix of PK/TC solution was generated by diluting 1.66 µL of proteinase K into 250 µL 2x T and C 668 Lysis Solution. Condensate and residual lysate were collected from the sides of sample tubes by briefly 669 centrifuging sample aliquots. Then, 250 µL of PK/TC solution was added to each sample followed by 670 briefly vortexing. Proteinase K digestions was performed at 65ºC for 25 minutes with rotation at 300 RPM. 671 All samples were cooled to 37ºC in the ThermoMixer (approximately 10 minute ramp down) followed by 672 addition of 1.66 µL of RNase A (5 mg/mL) and incubation for 50 minutes, still shaking at 300 RPM. 673 Samples were placed on ice for approximately 5 minutes to cool before continuing to DNA precipitation. 
+
+674 
+
+## **DNA Precipitation** 
+
+675 Samples were vortexed and briefly centrifuged to collect residual liquid; then, 300 µL lysate was 676 transferred to a fresh tube. The remaining lysate was frozen at -80ºC. Protein Precipitation Reagent was 677 added at a volume of 150 µL to each sample and vigorously vortexed in pulses for 10 seconds. 678 Precipitate was pelleted from solution by centrifugation with 16,000xg at 4°C for 18 minutes, with 679 additional centrifugation performed as needed when it was evident that precipitate had not fully 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+34 
+
+680 sedimented/was still in solution. Approximately 420 µL supernatant was transferred to a new 681 microcentrifuge tube (“purified DNA”) and the pellet was discarded. A 1x volume of isopropanol was 682 added to recovered supernatant followed by briefly vortexing and 50-60x inversions in a freezer box 683 (Fisherbrand™ Cryo/Freezer Boxes, catalog no. 03-395-464). DNA was then precipitated by 684 centrifugation with 16,000xg at 4°C for 18 minutes and the supernatant was subsequently decanted into 685 the discard. Next, an ethanol wash was performed twice using fresh 70% ethanol; ethanol was dispensed 686 on the side of the tube opposite of the pellet to mitigate disruption. Between washes, samples centrifuged 687 for 2 minutes at 16,000xg and removal of the supernatant. Residual ethanol was removed using a p20 688 micropipette prior to vacuum centrifugation for 2 minutes with V-AQ mode to desiccate. DNA was 689 resuspended in 50 µL of nuclease free water and stored at 4°C to rehydrate and eventually to storage at - 690 80ºC. DNA concentration was assessed using the fluorometric Quant-iT dsDNA High Sensitivity Assay Kit 691 (Invitrogen, catalog no. Q33120). 
+
+## 692 **QUANTITATIVE PCR ASSAYS** 
+
+## 693 **Cloning Standards for qPCR** 
+
+694 A fragment of the PTGER2 gene was amplified from human DNA (Roche) and cloned into pCR4-TOPO 695 vector using the TOPO-TA kit according to the manufacturer instructions. The PTGER2 gene was 696 amplified using the previously published primers (F: 5’-GCTGCTTCTCATTGTCTCGG-3’ and R: 5’697 GCCAGGAGAATGAGGTGGTC-3’).<sup>26</sup> NEB 5-alpha competent cells were transformed and plated on 698 tryptic soy agar plates with kanamycin (50 µg/mL) selection. For ten colonies, one-half colony was picked 699 using an autoclaved pipette tip and inoculated into 20 µL of PCR master mix (10 µL 2x KAPA HiFi, 1 µL of 700 PTGER2 Primer Mix [8 µM of forward and of reverse primer], and 9 µL of UltraPure water) to screen for 701 insertion of the expected target sequence. The remaining half of each colony was inoculated into Luria702 Bertani broth. Plasmids were extracted from overnight cultures derived from colonies with positive-screen 703 results using the QIAprep Spin Miniprep Kit (Qiagen, catalog no. 27104). Glycerol stocks of _E. coli_ with 704 vector inserts of the 16S rRNA gene were previously prepared<sup>34</sup> and plated under selection, grown in 705 liquid culture, and miniprepped as described above. Cloned sequences were confirmed using nanopore 706 whole plasmid sequencing (Primordium labs). 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+35 
+
+## 707 **qPCR Methods** 
+
+- 708 Universal primers targeting the bacterial 16S rRNA gene (341F: 5'-CCTACGGGAGGCAGCAG-3' and 709 818R: 5'-ATTACCGCGGCTGCTGG-3')<sup>44</sup> and the human PTGER2 gene (described above) were used to 
+
+- 710 amplify conserved genomic regions in qPCR assays and thus serve as a proxy for genomic copies. 
+
+- 711 Absolute quantification was performed using the standard curve method in both qPCR-based assays. 
+
+- 712 Standard curves were constructed ranging from 10<sup>8</sup> to 10<sup>2</sup> copies of plasmid standard per qPCR reaction. 
+
+- 713 Reactions were comprised of 10 µL 2x PowerUp HotStart SYBR Mix (BioRad, catalog no. A25780), 1 µL 714 of Primer Mix (8 µM of forward and of reverse primer), and 9 µL of template diluted 1:9 in UltraPure water. 
+
+- 715 Assays, including standard curve and sample dilution, were performed using an EpMotion5073m liquid 716 handling robot. A QuantStudio3 qPCR thermocycler was used for reaction. 
+
+- 717 **SHOTGUN METAGENOMIC SEQUENCING ASSAY** 
+
+- 718 
+
+## **Library Construction, Pooling, and Sequencing Shotgun Sequencing** 
+
+- 719 Metagenomic sequencing was used to assess effects of host-depletion on microbial community profiling. 
+
+- 720 In addition to BALF samples and extraction blanks, a no-template control (i.e., nuclease-free water) and a 721 ZymoBIOMICS Microbial Community DNA Standard (catalog no. D6305) were included as negative and 722 positive controls for library construction. Shotgun metagenomic libraries were prepared using NEBNext® 
+
+- 723 Ultra™II FS DNA Library Prep Kit for Illumina (NEB catalog no. E7805L) following manufacturers’ 724 instructions. Each sample library was constructed using 500pg input DNA template or up to 10 µL of 725 material if the concentration was too low. Adapters were added using the IDT® for Illumina® DNA/RNA 
+
+- 726 UD Indexes Set A, Tagmentation (catalog no. 20027213) for tagmentation. Library quality and quantity 
+
+- 727 was assessed by Tapestation High Sensitivity D1000 (Agilent Technologies) and Qubit dsDNA HS Assay 
+
+- 728 Kit (Invitrogen, catalog no. Q32851). Libraries were pooled in an equimolar ratio for multiplexed 729 sequencing. All available material was included for pooling when libraries were of insufficient quantity. 
+
+- 730 Pooled libraries were sequenced on a NextSeq2000 instrument with a P3 flow cell (catalog no. 
+
+- 731 20027800) for a sequencing reaction of 2x151 cycles with 8x8 cycles for adapter sequencing. 
+
+732 **BIOINFORMATICS** 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+36 
+
+## 733 **Sequencing Quality Control** 
+
+- 734 Sequencing data intensities were deconvolved into FASTQ files using BCL convert (v.4.3.6). Read quality 
+
+- 735 control was then performed using KneadData (v.0.12.0), which implements several quality control tools. 
+
+- 736 First, adapter sequences and low-quality bases were removed using Trimmomatic (v.0.33); an adapter 737 sequence file was supplied that included standard adapter sequences including the universal Illumina 738 adapters, TruSeq3 adapters, and NexteraPE adapters.<sup>45</sup> Additionally, a 20-mer repeating G sequence 739 was included to target possible polyG tails typical for NextSeq2000 instruments and the `--run-trim740 repetitive` flag to remove overrepresented sequences identified in the initial FastQC screening. Reads 741 less than 30bp after adapter trimming were excluded. Execution of Tandem Repeat Finder (TRF) was 742 bypassed using the `--bypass-trf` flag. Finally, reads were serially aligned the human reference genome 743 (CHM13 Telomere-to-Telomere with Y chromosome from GRCh38) and a ribosomal gene sequence 744 database (SILVA 128 LSUParc SSUParc ribosomal RNA database) using Bowtie2 (v.2.5.4).<sup>46</sup> The 745 number of read passing each step were tracked and visualized in Figure 3B. 
+
+## 746 
+
+## **Taxonomic & Functional Profiling** 
+
+- 747 Short read taxonomic profiling was performed with MetaPhLAn4 (v.4.1.1).<sup>47</sup> Clean reads were processed 748 using MetaPhLAn4 with the vJan25 ChocoPhlAn database; default parameters were used except for a 749 minimum read length of 45bp and a marker gene abundance percentile threshold of 0.2 (`--stat_q`). 750 Taxonomic profiles were analyzed at the single genome bin (SGB) level, the highest taxonomic resolution 751 available in MetaPhLAn4. 
+
+- 752 Functional abundance profiles were then generated using HUMAnN3 (v.3.9).<sup>48</sup> As the vJan25 database 753 was not compatible with HUMAnN3 at the time of analysis, a second set of MetaPhLAn4 profiles were 754 generated using the older vJun23 ChocoPhlAn database for pan-genome nucleotide database 755 construction. Reads were mapped to the pan-genome HUMAnN3 ChocoPhlAn database (v.201901_v31) 756 using Bowtie2 nucleotide alignment; unmapped reads were then processed using the UniRef90 database 
+
+- 757 with translated search, requiring at least half the subject sequence to be covered (`–translated-subject758 coverage-threshold 50.0`). Microbial gene pathway abundances were computed using default parameters. 759 Microbial gene family abundances were normalized to relative abundance. Microbial gene families, which 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+37 
+
+- 760 default to UniRef90 terms, were regrouped into PFAM domain. Normalized PFAM abundance profiles 
+
+- 761 were then unstratified (i.e., using the overall microbial gene family abundance rather than the species762 specific microbial gene family abundance) for downstream processing. 
+
+- 763 
+
+## **Putative Contaminant Identification** 
+
+- 764 Putative contaminants were identified using the Decontam R package (v.1.26.0).<sup>49</sup> Briefly, the prevalence 765 method was used to compare samples to negative extraction controls. The positive ZymoBIOMIC 766 Microbial Standard sample and the library construction no-template control were excluded from 767 Decontam processing as contaminants were expected to be introduced during DNA extraction. All 768 negative extraction controls were included for contaminant identification. The threshold parameter was 769 set to 0.1 for contaminant selection. Additional species of the genus _Lysobacter_ and the species 770 _Methylibium petroleiphilum_ were manually included as contaminants. The human microbiota of 771 _Staphylococcus pasteuri_ and the uncultured Lawsonellaceae member (SGB3663) were excluded from the 772 contaminant list as they were of consistent low abundance among blank extractions and are potentially 773 derived from BALF samples. Decontamination of HUMAnN3 functional potential profiles was also 774 performed using the prevalence method with a threshold of 0.1 in the Decontam R package. 
+
+## 775 
+
+## **Analysis of Alpha and Beta Diversity** 
+
+- 776 Alpha and Beta diversity calculations were performed using various functions from the Vegan R package 777 (v.2.7-1). Alpha diversity was assessed for taxonomic profiles using three metrics: Shannon, inverse 778 Simpson, and richness. The Shannon index and the inverse Simpson index were calculated using the 779 _diversity_ function. Richness calculation was performed using the _specnumber_ function from the same 780 package. Sample beta diversity was determined using the _vegdist_ function; both Bray-Curtis dissimilarities 781 and Jaccard distances were computed. Principal coordinate analysis was then performed with the 782 _cmdscale_ function from the stats R package (v.4.4.0) on beta diversity metrics; eigenvalues explaining the 
+
+- 783 amount of variance by each principal coordinate were extracted for plot annotation with the _eigenvals_ 784 function from Vegan. 
+
+## 785 **STATISTICAL ANALYSES** 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+38 
+
+## 786 **Data Visualization & Frequency Tests** 
+
+- 787 Statistical analyses were performed in R (v.4.4.0). Data were primarily visualized using the ggplot2 R 
+
+- 788 package (v.3.5.2). Additional visualization utilities used were from the ggpubr (v.0.6.1), ggh4x (v.0.3.1), 
+
+- 789 and patchwork (v.1.3.1) R packages. Unless otherwise stated, boxplots were configured such that the 790 center line is representative of the median value, box limits represent the upper and lower quartiles, and 791 whiskers are 1.5x the interquartile range. 
+
+- 792 Several analyses involved comparison of quantitative data between categorical groups (e.g., 16S rRNA 793 gene copy number between treatments in Figure 3). As previously stated in their respective figure caption, 794 statistical significance was assessed for these comparisons using the non-parametric Wilcoxon Signed795 Rank test for paired data and the Wilcoxon Rank-Sum test for unpaired data as implemented in the rstatix 796 R package (v.0.7.2).  Multiplicity correction was performed using the Benjamini-Hochberg method. 
+
+## 797 
+
+## **Multivariate Analysis** 
+
+- 798 Permutational analysis of variance (PERMANOVA) was performed to determine associations between 799 treatment conditions and other metadata with microbial community composition and functional potential. 800 PERMANOVA analysis was performed with the _adonis2_ function; a total of 4,999 permutations were 801 executed for each test. Permutations were restricted within individual BALF samples but freely allowed 802 permutations between aliquots, unless otherwise stated. Multiplicity correction was performed using the 803 Benjamini-Hochberg method for each dataset. Co-variation between different profiles was assessed using 804 the Mantel test as implemented in the ade4 R package (v.1.7-23) using 5,000 permutations. 
+
+## 805 
+
+## **Differential Abundance Analysis** 
+
+806 Differential abundance analysis was performed using MaAsLin3 (v.0.99.18).<sup>50</sup> Secondary treatment, 807 primary treatment, and the number of cleaned high-quality reads were included as fixed effects. BALF 808 sample index was used as a random effect value and replaced as a fixed effects terms when the number 809 of observations for a given feature was small.  Unscaled absolute abundances from 16S rRNA gene 810 qPCR assays were for modeling absolute abundance variation. As 16S gene copies is specific to 811 bacterial absolute abundance, eukaryotic taxonomic features were excluded from differential abundance 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+39 
+
+- 812 testing. Features with low prevalence (0.05) and low variance (0.1) were also excluded from testing. For 
+
+- 813 normalization and transformation settings, the default TSS parameter and the non-default pseudo-log 
+
+- 814 parameter with a zero-threshold of negative one were selected. An alpha of 0.25 was used to determine 815 statistical significance. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+40 
+
+## 816 **1.9 SUPPLEMENTAL TEXT** 
+
+## 817 **PRELIMINARY LYSIS SCREEN, METHODOLOGY** 
+
+818 After collection the 8 BALF samples and before proceeding with the extraction methodology described in 819 the main text, we set out to identify an optimal method for improving bacterial load yield. We hypothesized 820 that improved bacterial recovery, independent of host depletion, would be an important factor for lower 821 respiratory tract communities metagenomic sequencing. Our experimental approach and results from 822 qPCR screening is described in the paragraphs directly below. 
+
+## 823 **Pooling Samples for Typical Representation** 
+
+- 824 From each of the eight BALF samples, one untreated aliquot of 500 µL was thawed one ice and used for 825 generating a representative BALF samples. BALF aliquots were triturated (pipetted up and down) to 826 break apart mucosal aggregates and pooled into a 5 mL conical tube. The conical tube was inverted and 827 gently vortexed to homogenize the sample prior to distributing in 250 µL aliquots across twelve 1.5 mL 828 microcentrifuge tubes. Samples were stored on ice while not being processed. 
+
+- 829 
+
+## **Preliminary Lysis and Extraction Methodology** 
+
+830 MetaPolzyme, lysozyme, bead-beating, and detergent lysis was performed on the generated 831 representative BALF sample aliquots in triplicate. In addition to each treatment group, blank extractions 832 were performed in parallel to the detergent extraction, using 250 µL nuclease-free water instead of 833 representative BALF. To prepare MetaPolzyme enzyme solution, vials of certified DNA-free MetaPolzyme 834 (Sigma) were resuspended in 100 µL of Dulbecco's Phosphate-Buffered Saline (DPBS) with gentle 835 pipetting. To prepare the lysozyme solution, 1g of lysozyme (Sigma, catalog no. L6876) was suspended 836 in 100 µL of 10 mM Tris-HCl, pH 8.0 for a final concentration of 10 mg/mL lysozyme. Resuspended 837 enzyme solutions were stored at 4°C until ready for use. For lysis with enzymatic reagent, 10 µL of 838 enzyme solution (either MetaPolzyme or lysozyme) was added to each aliquot and set on ice prior to 839 incubation. Sample aliquots in the detergent-only group were supplemented with 10 µL of DPBS and set 840 on ice prior to incubation. MetaPolzyme, lysozyme, and detergent-only aliquots were then incubated at 841 37°C at 500 RPM for 60 minutes on a ThermoMixer. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+41 
+
+842 The bead-beating procedure was performed in a similar manner as previously described.<sup>34</sup> A lysis buffer 843 solution was generated by supplementing 250 µL of 2X T and C Lysis Solution (Lucigen) with 1.66 µL of 844 proteinase K (PK/TC solution). Representative BALF aliquots were transferred into an O-ring tube with 845 varying sized beads (Zymo) with 250 µL of PK/TC solution. Bead-beating was performed in a BioSpec 846 Mini-Beadbeater-96 (catalog no. 1001) for 5 minutes. Samples were stored on ice while remaining 847 samples were incubated as described in the above paragraph. 
+
+848 A magnetic bead-based approach was also assessed and automated for use with BALF sample DNA 849 extraction. The Zymo Quick-DNA™ HMW MagBead Kit (catalog no. D6060) was selected for DNA 850 extraction because of its potential for using in long read sequencing. Extractions were performed 851 according to the manufacturer’s instructions. After enzymatic digestions were set on ice, 250 µL BTSB 852 buffer solution and 20 µL proteinase K were added to each aliquot tube and incubated at room 853 temperature for 20 minutes. Subsequently, samples were briefly centrifuged to collect liquid and 854 transferred to a 96 deep-well plate for remaining extraction steps. Remaining steps of the extraction 855 procedure were adapted for automation in the EpMotion5073M liquid handling device. 
+
+856 After incubation was complete for enzymatic lysis and detergent treatments, 250 µL of PK/TC solution 857 was added to each tube. Then, all 12 samples were incubated at 60°C for 25 minutes at 300 RPM on a 858 ThermoMixer, vortexing samples every 5 minutes. Lysed samples were centrifuged at 12,000xg for 5 min, 859 namely, to collect beads from bead-beating treatment, and 300 µL lysates were transferred to a new 860 microcentrifuge tube. RNaseA was then added in a 3.33 µL volume to each lysate followed by vortexing 861 and a 37°C incubation for 50 minutes at 300 RPM. Following RNaseA incubation, samples were set on 862 ice for 5-8 minutes. Then, 300 µL of each sample was transferred to a new tube. Protein Precipitation 863 Reagent was added at a volume of 0.5x to each aliquot followed by vigorous vortexing for 10 seconds. 864 Precipitate was pelleted from solution by centrifugation with 16,000xg at 4°C for 18 minutes. Supernatant 
+
+865 was recovered into a fresh microcentrifuge tube at approximately 420 µL and nucleic acids were 866 precipitated with using approximately 1x volume of chilled isopropanol. Centrifugation was performed as 867 for protein precipitation. Supernatant was then carefully decanted and an ethanol wash was performed 868 twice using fresh 70% ethanol and centrifugation for 2 minutes at 16,000xg. Residual ethanol was 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+42 
+
+- 869 removed using a p20 micropipette prior to vacuum centrifugation for 3 minutes with V-AQ mode to 
+
+- 870 desiccate. DNA was resuspended in 50 µL of nuclease free water and incubated at 4°C overnight to 
+
+- 871 rehydrate. 
+
+## 872 
+
+## **Preliminary qPCR Standard Curve Generation** 
+
+- 873 _E. coli_ strain ATCC 25922 was revived from a lab glycerol stock by plating on Tryptic Soy Agar followed 874 by incubation at 37°C. Colonies were selected for inoculation of Tryptic Soy Broth and overnight growths 
+
+- 875 were performed at the same temperature under shaking conditions. Genomic DNA was extracted using 
+
+- 876 the GenElute™ Bacterial Genomic DNA Kit (Millipore Sigma, cat no. NA2100) as per the manufacturer’s 
+
+- 877 guidelines. DNA concentration was quantified using the Quant-iT assay. A standard curve of known 16S 878 rRNA gene copies ranging from 1x10<sup>8</sup> to 1x10<sup>2</sup> copies per reaction was generated using genomic _E. coli_ 
+
+- 879 DNA by assuming a genome size of 5.2 Mb and a 16S rRNA gene copy number of 7 _E. coli_ per genome. 880 Quantitation of the 16S rRNA gene was otherwise performed as described below. 
+
+## 881 **SCREENING LYSIS METHODOLOGY FOR BACTERIAL BIOMASS YIELD, RESULTS** 
+
+- 882 We first sought to identify factors that would improve overall bacterial biomass yield in metagenomic DNA 883 extraction from BALF samples. We identified four distinct lysis treatment groups that we hypothesized 884 would show differential yield on bacterial biomass: (1) physical lysis with bead-beating, (2) enzymatic lysis 
+
+- 885 with MetaPolzyme, (3) enzymatic lysis with lysozyme, and (4) chaotropic lysis with detergent alone. Due 886 to the rarity of BALF samples and the extent of our experimental plans, eight BALF samples were 887 combined in equal volumes to generate a representative BALF mixture. To test our hypothesis of 888 differential bacterial yield, aliquots of the representative sample were generated, and subsequently 889 processed for each lysis group in triplicate. 
+
+- 890 Furthermore, we expected extraction methodology to impact overall DNA yield. To that end, we attempted 
+
+- 891 to test the various lysis methods using a high-labor liquid-liquid DNA extraction strategy (Lucigen 892 MasterPURE) and an automated magnetic bead-based extraction strategy (Zymo MagBead). All lysis 893 treatment groups were based on the same extraction kit, and the extraction procedure converged after 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+43 
+
+- 894 the group-specific lysis strategy. To that, each group was subject to incubation with lysis buffer followed 895 by proteinase-K treatment in addition to their physical or enzymatic lysis strategy. 
+
+896 16S rRNA gene copy concentration was largely similar between the lysis-treatment groups (FigS1). The 897 16S rRNA gene was quantified at approximately 1.5x10<sup>5</sup> copies in each reaction for the Lucigen-extracted 898 samples, independent of the lysis methodology. The Zymo-extracted samples yielded approximately less 899 than 2.5x10<sup>4</sup> 16S rRNA gene copies in each reaction across lysis methodologies. The observation that 900 Lucigen MasterPure extractions improve quantity of bacterial DNA isolation is consistent with previous 901 reports.<sup>31,34</sup> The lysis group with the greatest bacterial load, although only slightly, was MetaPolzyme902 lysis with Lucigen extraction. For this reason, and the potential to pursue long-read sequencing with high 903 molecular weight DNA, remaining samples were extracted using this strategy with slight alterations. 
+
+## 904 **FILTERING WAS UNSUCCESSFULLY ATTEMPTED AS A PRIMARY TREATMENT METHOD** 
+
+905 We hypothesized that host cells could be separated from bacterial cells on account of the relative 906 difference in cell size using a sterile mesh filter. To that end, we attempted filtration in the following 907 manner. Sterile PluriSelect cell strainers were fitted to a 50 mL falcon tubes with connector ring 908 attachments. After addition of 1.5 mL of bronchoalveolar lavage fluid, 1.0 mL syringes were inserted into 909 the connector ring attachment to promote straining under low pressure. As bronchoalveolar lavage fluid 910 often retains viscous clumps, likely originating from biofilms or mucosal aggregates, most samples failed 911 to strain. For this reason, we excluded filtration from downstream analysis. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+44 
+
+## 912 **1.10 SUPPLEMENTAL FIGURES** 
+
+
+
+<!-- Start of picture text -->
+A Lucigen MagBead Lysis Screen B Zymo MagBead Lysis Screen<br>200000 200000<br>150000 150000<br>100000 100000<br>50000 50000<br>0 0<br>Lysis Lysis<br>Supplemental Figure 1.  Impact of lysis method on bacterial biomass yield .  Lysis-screen experiment<br>performed using ( A ) Lucigen MasterPURE (manual) and ( B ) Zymo MagBead Extraction kits (automated).<br>Equal volumes of BAL samples were thawed, pooled, and aliquoted to create a representative BAL.  In<br>technical triplicate, aliquoted samples were subjected to primary lysis using either enzymatic<br>(MetaPolzyme, lysozyme), physical (bead-beating), or shams. Following primary lysis, detergent-based<br>lysis was performed with proteinase k digestion. Blank (i.e., water) controls were used to control for<br>environmental microbiota.<br>A 10 B 10 C 10<br>8 8 8<br>6 6 6<br>4 4 4<br>2 2 2<br>0 0 0<br>-2 -2 -2<br>-4 -4 -4<br>-6 -6 -6<br>-8 -8 -8<br>-10 -10 -10<br>beadbeatmetapolzyme lysozyme detergent blank beadbeatmetapolzyme lysozyme detergent blank<br>NaNa ReNa LyNaNaDNaseReDNaseLyDNaseNaPMARePMALyPMA NaNa ReNa LyNaNaDNaseReDNaseLyDNaseNaPMARePMALyPMA NaNa ReNa LyNaNaDNaseReDNaseLyDNaseNaPMARePMALyPMA<br>16S rRNA Gene Copy Number/Reaction 16S rRNA Gene Copy Number/Reaction<br>Log2(Bacterial DNA/Human DNA)<br>Log2 Fold Change (PTGER2 Gene Copies) Log2 Fold Change (16S rRNA Gene Copies)<br><!-- End of picture text -->
+
+913 
+
+914 **Supplemental Figure 1.** Impact of lysis method on bacterial biomass yield **.** Lysis-screen experiment 915 performed using ( **A** ) Lucigen MasterPURE (manual) and ( **B** ) Zymo MagBead Extraction kits (automated). 916 Equal volumes of BAL samples were thawed, pooled, and aliquoted to create a representative BAL.  In 917 technical triplicate, aliquoted samples were subjected to primary lysis using either enzymatic 918 (MetaPolzyme, lysozyme), physical (bead-beating), or shams. Following primary lysis, detergent-based 919 lysis was performed with proteinase k digestion. Blank (i.e., water) controls were used to control for 920 environmental microbiota. 
+
+921 
+
+922 **Supplemental Figure 2.** Quantitative PCR analysis of treatment effect on patient and microbial DNA 923 yield. (A) Treatment effect on PTGER2 copy number relative to baseline control. (B) Treatment effect on 924 16S rRNA gene copy number relative to baseline control. (C) Ratio of 16S rRNA gene to PTGER2 gene 925 copy number shows the normalized proportion of estimated bacterial DNA to human DNA. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+45 
+
+926 
+
+
+
+927 **Supplemental Figure 3.** Shotgun sequencing analysis of treatment effect on patient and microbial DNA 928 yield. Variation in the fraction of human reads assayed from metagenomic sequencing libraries was 929 observed. 
+
+930 
+
+
+
+
+
+
+
+
+
+
+
+
+
+931 
+
+
+
+
+
+932 **Supplemental Figure 4.** Effect of library preparation fragmentation on fraction of human reads in 933 metagenomic sequencing data. Reads were processed using fastp and aligned to the human reference 934 genome with Bowtie2. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+46 
+
+
+
+935 
+
+
+
+936 **Supplemental Figure 5.** Results of differential abundance testing using MaAsLin3. Differential 937 abundance analysis was performed using absolute abundance estimation on the bacterial fraction of 938 species-level MetaPhlAn4 profiles. The final read count after quality control with KneadData is indicated 939 by “Final.” 
+
+940 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+4 **7** 
+
+941 
+
+
+
+942 **Supplemental Figure 6.** The distribution of within-BALF microbial gene family prevalence is inconsisten **t** 943 with a Poisson process. Within-BALF prevalence was calculated for each microbial gene family and non **-** 944 zero values plotted to determine the empirical distribution for each BAL sample (red). The theoretical 945 Poisson, gamma, and negative binomial distributions were then fit to the within-BALF gene famil **y** 946 prevalence. The empirical and theoretical distributions of within-BALF prevalence were scaled to **a** 947 maximum value of 1 to facilitate comparison and interpretation. 
+
+948 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+48 
+
+## 949 **1.11 SUPPLEMENTAL TABLES** 
+
+- 950 **Supplemental Table 7.** Sequencing quality control statistics. 
+
+- 951 **Supplemental Table 2.** Meta’omic sequencing profiles from MetaPhlAn and HUMAnN. 
+
+- 952 **Supplemental Table 3.** Contaminant identification results. 
+
+953 **Supplemental Table 4.** Quantitative PCR results. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+49 
+
+# 954 **REFERENCES** 
+
+- 955 1. Eren, A. M. & Banfield, J. F. Modern microbiology: Embracing complexity through integration across 956 scales. _Cell_ **187** , 5151–5170 (2024). 
+
+- 957 2. McCombie, W. R., McPherson, J. D. & Mardis, E. R. Next-Generation Sequencing Technologies. _Cold_ 958 _Spring Harb Perspect Med_ **9** , a036798 (2019). 
+
+- 959 3. Huttenhower, C. _et al._ Structure, function and diversity of the healthy human microbiome. _Nature_ **486** , 960 207–214 (2012). 
+
+- 961 4. Klindworth, A. _et al._ Evaluation of general 16S ribosomal RNA gene PCR primers for classical and 962 next-generation sequencing-based diversity studies. _Nucleic Acids Research_ **41** , e1 (2013). 
+
+- 963 5. Franzosa, E. A. _et al._ Sequencing and beyond: integrating molecular ‘omics’ for microbial community 964 profiling. _Nat Rev Microbiol_ **13** , 360–372 (2015). 
+
+- 965 6. Franzosa, E. A. _et al._ Species-level functional profiling of metagenomes and metatranscriptomes. _Nat_ 966 _Methods_ **15** , 962–968 (2018). 
+
+- 967 7. Meyer, F. _et al._ Critical Assessment of Metagenome Interpretation: the second round of challenges. 968 _Nat Methods_ **19** , 429–440 (2022). 
+
+- 969 8. Byrd, A. L., Belkaid, Y. & Segre, J. A. The human skin microbiome. _Nat Rev Microbiol_ **16** , 143–155 970 (2018). 
+
+- 971 9. Baker, J. L., Mark Welch, J. L., Kauffman, K. M., McLean, J. S. & He, X. The oral microbiome: diversity, 972 biogeography and human health. _Nat Rev Microbiol_ **22** , 89–104 (2024). 
+
+- 973 10. Lloyd-Price, J. _et al._ Multi-omics of the gut microbial ecosystem in inflammatory bowel diseases. 974 _Nature_ **569** , 655–662 (2019). 
+
+- 975 11. Kim, M. _et al._ Host DNA depletion on frozen human respiratory samples enables successful 976 metagenomic sequencing for microbiome studies. _Commun Biol_ **7** , 1590 (2024). 
+
+- 977 12. Wang, C. _et al._ Benefits and challenges of host depletion methods in profiling the upper and lower 978 respiratory microbiome. _NPJ Biofilms Microbiomes_ **11** , 130 (2025). 
+
+- 979 13. Kahn, F. W. & Jones, J. M. Diagnosing Bacterial Respiratory Infection by Bronchoalveolar Lavage. 980 _The Journal of Infectious Diseases_ **155** , 862–869 (1987). 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+50 
+
+- 981 14. Charalampous, T. _et al._ Nanopore metagenomics enables rapid clinical diagnosis of bacterial lower 982 respiratory infection. _Nat Biotechnol_ **37** , 783–792 (2019). 
+
+- 983 15. Wong, K. K. _et al._ Microbial contribution to metabolic niche formation varies across the respiratory 984 tract. _Cell Host & Microbe_ **33** , 1073-1088.e6 (2025). 
+
+- 985 16. Sumner, J. T. _et al._ Transitions in lung microbiota landscape associate with distinct patterns of 986 pneumonia progression. 2024.08.02.24311426 Preprint at 987 https://doi.org/10.1101/2024.08.02.24311426 (2024). 988 17. Zhang, S. _et al._ Optimisation and clinical validation of a metagenomic third-generation sequencing 989 approach for aetiological diagnosis in bronchoalveolar lavage fluid of patients with pneumonia. 990 _EBioMedicine_ **116** , 105752 (2025). 
+
+- 991 18. Wang, C. _et al._ Benefits and challenges of host depletion methods in profiling the upper and lower 992 respiratory microbiome. _npj Biofilms Microbiomes_ **11** , 130 (2025). 
+
+- 993 19. Yuan, J. _et al._ Host DNA depletion assisted metagenomic sequencing of bronchoalveolar lavage 994 fluids for diagnosis of pulmonary tuberculosis. _Ann Clin Microbiol Antimicrob_ **24** , 13 (2025). 995 20. Willner, D. _et al._ Comparison of DNA extraction methods for microbial community profiling with an 996 application to pediatric bronchoalveolar lavage samples. _PLoS One_ **7** , e34605 (2012). 
+
+- 997 21. Gaston, D. C. _et al._ Evaluation of Metagenomic and Targeted Next-Generation Sequencing 998 Workflows for Detection of Respiratory Pathogens from Bronchoalveolar Lavage Fluid Specimens. 999 _Journal of Clinical Microbiology_ **60** , e00526-22 (2022). 
+
+- 1000 22. Elias, J. A. _et al._ Differential prostaglandin production by unfractionated and density-fractionated 1001 human monocytes and alveolar macrophages. _J Leukoc Biol_ **42** , 114–121 (1987). 
+
+- 1002 23. Balestrieri, B. _et al._ Phenotypic and Functional Heterogeneity of Low-Density and High-Density 1003 Human Lung Macrophages. _Biomedicines_ **9** , 505 (2021). 
+
+- 1004 24. Woldringh, C. L., Binnerts, J. S. & Mans, A. Variation in Escherichia coli buoyant density measured 1005 in Percoll gradients. _J Bacteriol_ **148** , 58–63 (1981). 
+
+|1006|25.|Marotz, C., Zuniga, C., Zaramela, L., Knight, R. & Zengler, K. Host DNA Depletion in Saliva|
+|---|---|---|
+|1007||Samples for Improved Shotgun Metagenomics. in_The Oral Microbiome: Methods and Protocols_(ed.|
+|1008||Adami, G. R.) 87–92 (Springer US, New York, NY, 2021). doi:10.1007/978-1-0716-1518-8_6.|
+
+
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+51 
+
+- 1009 26. Marotz, C. A. _et al._ Improving saliva shotgun metagenomics by chemical host DNA depletion. 1010 _Microbiome_ **6** , 42 (2018). 
+
+- 1011 27. Ong, C. T. _et al._ Evaluation of Host Depletion and Extraction Methods for Shotgun Metagenomic 1012 Analysis of Bovine Vaginal Samples. _Microbiology Spectrum_ **10** , e00412-21 (2022). 
+
+- 1013 28. Pisciotta, A. _et al._ The DNA cytosine methylome revealed two methylation motifs in the upstream 1014 regions of genes related to morphological and physiological differentiation in Streptomyces 1015 coelicolor A(3)2 M145. _Sci Rep_ **13** , 7038 (2023). 
+
+|1016|29.|Nasrullah, Hussain, A., Ahmed, S., Rasool, M. & Shah, A. J. DNA methylation across the tree of life,|
+|---|---|---|
+|1017||from micro to macro-organism._Bioengineered_ **13**, 1666–1685 (2022).|
+|1018|30.|Song, L. & Xie, K. Engineering CRISPR/Cas9 to mitigate abundant host contamination for 16S|
+|1019||rRNA gene-based amplicon sequencing._Microbiome_ **8**, 80 (2020).|
+|1020|31.|Rajar, P._et al._Microbial DNA extraction of high-host content and low biomass samples: Optimized|
+|1021||protocol for nasopharynx metagenomic studies._Frontiers in Microbiology_ **13**, (2022).|
+|1022|32.|Ganda, E._et al._DNA Extraction and Host Depletion Methods Significantly Impact and Potentially|
+|1023||Bias Bacterial Detection in a Biological Fluid._mSystems_ **6**, 10.1128/msystems.00619-21 (2021).|
+|1024|33.|Amar, Y._et al._Pre-digest of unprotected DNA by Benzonase improves the representation of living|
+|1025||skin bacteria and efficiently depletes host DNA._Microbiome_ **9**, 123 (2021).|
+|1026|34.|Shen, J._et al._An improved workflow for accurate and robust healthcare environmental surveillance|
+|1027||using metagenomics._Microbiome_ **10**, 206 (2022).|
+|1028|35.|Emerson, J. B._et al._Schrödinger’s microbes: Tools for distinguishing the living from the dead in|
+|1029||microbial ecosystems._Microbiome_ **5**, 86 (2017).|
+|1030|36.|Banihashemi, A., Van Dyke, M. i. & Huck, P. m. Long-amplicon propidium monoazide-PCR|
+|1031||enumeration assay to detect viable Campylobacter and Salmonella._Journal of Applied Microbiology_|
+|1032||**113**, 863–873 (2012).|
+|1033|37.|Nocker, A., Cheung, C.-Y. & Camper, A. K. Comparison of propidium monoazide with ethidium|
+|1034||monoazide for differentiation of live vs. dead bacteria by selective removal of DNA from dead cells.|
+|1035||_Journal of Microbiological Methods_ **67**, 310–320 (2006).|
+
+
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+52 
+
+- 1036 38. van Frankenhuyzen, J. K., Trevors, J. T., Lee, H., Flemming, C. A. & Habash, M. B. Molecular 1037 pathogen detection in biosolids with a focus on quantitative PCR using propidium monoazide for 1038 viable cell enumeration. _Journal of Microbiological Methods_ **87** , 263–272 (2011). 
+
+- 1039 39. Nocker, A. & Camper, A. K. Selective Removal of DNA from Dead Cells of Mixed Bacterial 1040 Communities by Use of Ethidium Monoazide. _Applied and Environmental Microbiology_ **72** , 1997– 1041 2004 (2006). 
+
+- 1042 40. Chowdhury, N. _et al._ Azido carbonyl compounds as DNA cleaving agents. _Journal of_ 1043 _Photochemistry and Photobiology B: Biology_ **115** , 25–34 (2012). 
+
+- 1044 41. Zhang, L. _et al._ Comparison Analysis of Different DNA Extraction Methods on Suitability for Long1045 Read Metagenomic Nanopore Sequencing. _Front Cell Infect Microbiol_ **12** , 919903 (2022). 
+
+- 1046 42. Tansirichaiya, S., Songsomboon, K., Chaianant, N., Lertsivawinyu, W. & Al‐Haroni, M. Impact of cell 1047 lysis treatment before saliva metagenomic DNA extraction on the oral microbiome and the 1048 associated resistome. _Clin Exp Dent Res_ **10** , e905 (2024). 
+
+- 1049 43. Maghini, D. G., Moss, E. L., Vance, S. E. & Bhatt, A. S. Improved high-molecular-weight DNA 1050 extraction, nanopore sequencing and metagenomic assembly from the human gut microbiome. _Nat_ 1051 _Protoc_ **16** , 458–471 (2021). 
+
+- 1052 44. Heravi, F. S., Zakrzewski, M., Vickery, K. & Hu, H. Host DNA depletion efficiency of microbiome 1053 DNA enrichment methods in infected tissue samples. _Journal of Microbiological Methods_ **170** , 1054 105856 (2020). 
+
+- 1055 45. Bolger, A. M., Lohse, M. & Usadel, B. Trimmomatic: a flexible trimmer for Illumina sequence data. 1056 _Bioinformatics_ **30** , 2114–2120 (2014). 
+
+- 1057 46. Langmead, B. & Salzberg, S. L. Fast gapped-read alignment with Bowtie 2. _Nat Methods_ **9** , 357– 1058 359 (2012). 
+
+- 1059 47. Blanco-Míguez, A. _et al._ Extending and improving metagenomic taxonomic profiling with 1060 uncharacterized species using MetaPhlAn 4. _Nat Biotechnol_ 1–12 (2023) doi:10.1038/s41587-0231061 01688-w. 
+
+- 1062 48. Beghini, F. _et al._ Integrating taxonomic, functional, and strain-level profiling of diverse microbial 1063 communities with bioBakery 3. _eLife_ **10** , e65088. 
+
+bioRxiv preprint doi: https://doi.org/10.64898/2026.10.16.759757; this version posted October 19, 2026. The copyright holder for this preprint (which was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under a CC-BY 4.0 International license. 
+
+53 
+
+- 1064 49. Davis, N. M., Proctor, D. M., Holmes, S. P., Relman, D. A. & Callahan, B. J. Simple statistical 1065 identification and removal of contaminant sequences in marker-gene and metagenomics data. 1066 _Microbiome_ **6** , 226 (2018). 
+
+- 1067 50. Mallick, H. _et al._ Multivariable association discovery in population-scale meta-omics studies. _PLOS_ 1068 _Computational Biology_ **17** , e1009442 (2021). 
+
+- 1069

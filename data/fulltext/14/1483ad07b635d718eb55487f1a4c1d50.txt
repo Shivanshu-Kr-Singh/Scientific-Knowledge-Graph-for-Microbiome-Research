@@ -1,0 +1,511 @@
+**Name of Journal:** _World Journal of Gastroenterology_ 
+
+
+
+**Manuscript NO:** 123234 
+
+**Manuscript Type:** MINIREVIEWS 
+
+**Antibiotic-associated gut dysbiosis and intestinal failure in critically ill patients: Mechanisms and interventions** 
+
+Tian L _et al_ . Antibiotic-associated gut dysbiosis and intestinal failure 
+
+Liang Tian, Shan-Shan Xu 
+
+**Liang Tian, Shan-Shan Xu,** Department of Pharmacy, Shanghai Deji Hospital, Qingdao University Shanghai Clinical Medical College, Shanghai 200331, China 
+
+**Author contributions:** Tian L and Xu SS conceived and designed the study, analyzed the data and wrote the manuscript; Xu SS performed the systematic literature search and data extraction; Tian L supervised the study and critically revised the manuscript; and all authors have read and approved the final manuscript. 
+
+**Corresponding author: Liang Tian, MD, Associate Faculty, Chief Pharmacist,** Department of Pharmacy, Shanghai Deji Hospital, Qingdao University Shanghai Clinical Medical College, No. 378 Gulang Road, Putuo District, Shanghai 200331, China. tianliang@shneuro.org 
+
+**Received:** May 13, 2026 **Revised:** June 30, 2026 
+
+1 / 41 
+
+# **Abstract** 
+
+Antibiotic-associated gut dysbiosis is an important and potentially modifiable driver of intestinal failure in critically ill patients. Critically ill patients in the intensive care unit receive antibiotics in 70%-90% of cases, yet 20%-50% develop acute gastrointestinal injury (AGI). The pathophysiological link between antibiotic exposure and organ failure remains incompletely synthesized. To systematically elucidate the molecular cascade linking antibiotic-induced gut dysbiosis to intestinal failure, and to map current evidence for stage-specific interventions in critically ill patients. PubMed, Web of Science, EMBASE, CNKI, and Wanfang databases were searched from inception to December 31, 2025. Eligible studies included original research, systematic reviews, randomized controlled trials, animal models, and clinical guidelines. Two investigators independently screened 3214 records; 40 studies were included. Antibiotic exposure initiates a four-stage cascade: (1) Gut microbiota dysbiosis - Shannon diversity declines 30%-50% within 7 days; (2) Short-chain fatty acid depletion - butyrate falls 50%-80%; (3) Intestinal barrier injury - tight junction proteins decline 20%-60%, permeability increases 2-3-fold; and (4) Systemic inflammation - plasma lipopolysaccharide rises 1.5-3-fold, activating Toll-like receptor 4/nuclear factor kappa B, driving systemic inflammatory response syndrome and multiple organ dysfunction syndrome. Antimicrobial stewardship programs reduce broad-spectrum antibiotic use by 20%-30% and AGI incidence by 15%-25%. Fecal microbiota transplantation achieves 80%-90% success for _Clostridioides difficile_ -associated disease. Antibiotic-associated gut dysbiosis represents a mechanistically coherent, stage-specific, and clinically modifiable cascade driving intestinal failure in critically ill patients, with stage-targeted interventions offering measurable outcome benefits. 
+
+**Key Words:** Anti-bacterial agents; Gut microbiota dysbiosis; Critically ill patients; Intestinal failure; Short-chain fatty acids; Molecular mechanisms; Antibiotic stewardship 
+
+2 / 41 
+
+Tian L, Xu SS. Antibiotic-associated gut dysbiosis and intestinal failure in critically ill patients: Mechanisms and interventions. _World J Gastroenterol_ 2026; 00(0): 123234 **URL:** https://www.wjgnet.com/1007-9327/full/v/i/123234.htm **DOI:** https://doi.org/10.3748/wjg.v.i.123234 
+
+**Core Tip:** Broad-spectrum antibiotics precipitate a four-stage pathological cascade in critically ill patients: Gut microbiota dysbiosis, short-chain fatty acid depletion, intestinal barrier injury, and systemic inflammatory activation, ultimately driving multiple organ dysfunction syndrome. This review maps each cascade stage to a specific intervention, proposing a stage-based therapeutic framework. Three clinical priorities: Microbiome surveillance after prolonged antibiotic exposure, early enteral nutrition within 48 hours, and integration of days-of-therapy/antibiotic spectrum index metrics into stewardship decisions. 
+
+# **<u>INTRODUCTION</u>** 
+
+Intestinal failure is a clinically important complication in critically ill patients with profound implications for prognosis, and is increasingly recognized as a systemic pathological process driven by dysregulation of the “gut-immune-metabolic axis”. Patients in the intensive care unit (ICU) are inherently high-risk, often presenting with severe infection, shock, or multiple organ dysfunction (MODS); 70%-90% require antibiotic therapy. While broad-spectrum, prolonged, or combination regimens are often necessary to control infection, they markedly perturb the gut microbiota, and approximately 20%-50% of affected patients progress to acute gastrointestinal injury (AGI) or outright intestinal failure. More than half ultimately develop MODS or die[1]. 
+
+Although critical illness itself induces gut dysbiosis, multiple prospective studies identify antibiotic exposure as an independent, modifiable iatrogenic factor. Exposure duration is the primary determinant of early microbiota structural change after ICU admission: Within 24-72 hours, gut microbial α-diversity falls by 30%-50%, with depletion of key short-chain fatty acid (SCFA)-producing taxa, overgrowth of 
+
+3 / 41 
+
+opportunistic pathogens, and erosion of colonization resistance[2]. Animal models and healthy-volunteer studies further suggest that broad-spectrum antibiotics alone may induce this structural dysbiosis independently of disease[3]. Although antibiotics are lifesaving, their overuse is a critical, potentially reversible factor in the transition from AGI to intestinal failure. Current strategies - antimicrobial stewardship programs (ASPs) and nutritional support - can partially slow disease progression, but the tension between antimicrobial necessity and microbiota preservation remains unresolved. This review integrates molecular biology, microbiomics, and clinical evidence to systematically examine the mechanisms and intervention strategies for antibiotic-associated intestinal failure, with the aim of providing a theoretical basis for precision microbiota-targeted therapy in critically ill patients. 
+
+While several reviews have addressed gut dysbiosis in the context of general critical illness, the present narrative review makes four distinct contributions that differentiate it from prior work. First, we focus specifically on antibiotic-associated dysbiosis rather than dysbiosis attributable to critical illness in general, thereby isolating a modifiable iatrogenic variable. Second, we propose a structured “microbiota-metabolism-barrierinflammation cascade” as a sequential pathophysiological model, providing an integrated mechanistic framework that extends beyond description of individual disrupted pathways. Third, we compile a quantitative evidence body - including effect estimates (odds ratios, adjusted hazard ratios, relative risks) for antibiotic exposure risk factors and percentage decreases in SCFA concentrations - to ground mechanistic claims in measurable clinical data. Fourth, we introduce a stage-based intervention pathway that explicitly aligns therapeutic modalities with the dominant pathological process at each phase of the cascade, offering a practical clinical decision framework. Together, these contributions aim to advance the conceptual and translational understanding of antibiotic-associated intestinal failure in the ICU setting. 
+
+# **<u>LITERATURE REVIEW</u>** 
+
+4 / 41 
+
+A structured literature search was conducted across five databases - PubMed, Web of Science, EMBASE, CNKI, and Wanfang database - from inception through December 31, 2025. Search terms included “antibiotic”, “anti-bacterial agents”, “gut microbiota dysbiosis”, “intestinal dysbiosis”, “intestinal failure”, “gut failure”, “acute gastrointestinal injury”, “critically ill”, “ICU”, “short-chain fatty acids”, “intestinal barrier”, “bacterial translocation”, and related Medical Subject Headings and free-text terms combined with Boolean operators. Reference lists of retrieved articles and key journals - _Critical Care_ , _Gut_ , _Nature Medicine_ , _JAMA_ , and _Intensive Care Medicine_ - were manually searched for additional eligible publications. Eligible study types included original research articles, systematic reviews, meta-analyses, randomized controlled trials (RCTs), observational cohorts, interventional studies, animal experiments, and clinical guidelines addressing antibiotic-related gut dysbiosis, molecular mechanisms of intestinal failure, or microbiome-targeted interventions. Case reports, conference abstracts, duplicate publications, and articles without accessible full text were excluded. Two investigators independently screened titles, abstracts, and full texts; discrepancies were resolved by consensus. Forty high-quality publications were ultimately included (Figure 1). 
+
+# **<u>ANTIBIOTIC EXPOSURE AND DISRUPTION OF GUT HOMEOSTASIS</u>** 
+
+# **_Systemic consequences of antibiotic overuse_** 
+
+Antibiotic exposure in ICU patients encompasses cumulative dose, treatment duration, spectrum breadth, and combination regimens - collectively representing the degree of iatrogenic gut microbiota injury. Overuse refers specifically to the preferential selection of broad-spectrum agents, prolonged or repeated courses, and multi-drug combinations; in essence, it is associated with disruption of host-microbiome homeostasis, and may directly contribute to dysbiosis and accelerate the progression to intestinal failure. The global EPIC III study reported antibiotic use in 70%-90% of ICU patients[1]; in Chinese sepsis cohorts, carbapenem use exceeds 30%, with combination regimens in up to 72% of cases[4]. No consensus definition of antibiotic overuse currently exists; commonly used 
+
+5 / 41 
+
+quantitative metrics include days of therapy, defined daily dose, and antibiotic spectrum index. Key exposure risk factors and their quantified effect estimates are summarized in Table 1[1,5-12]. 
+
+# **_The normal gut microbiota - an integrated functional network_** 
+
+The gut microbiota constitutes the body’s largest commensal microbial community, comprising approximately 10<sup>13</sup> -10<sup>14</sup> microorganisms, with Firmicutes (60%-70%) and Bacteroidetes (20%-30%) predominating. Far from a passive microbial reservoir, it functions as a dynamic network[13] that is integral to host homeostasis: It establishes colonization resistance through competitive exclusion and niche occupation; maintains barrier integrity by regulating tight junction proteins, the mucus layer, and epithelial renewal; promotes regulatory T-cell (Treg) differentiation to sustain immune homeostasis; and produces SCFAs that serve as the primary energy source for colonocytes while modulating inflammation and metabolic stability. The gut microbiota is therefore best understood as a dynamic system that integrates barrier function, immune regulation, and metabolic activity - one whose stability depends on both diversity and functional redundancy. When this equilibrium is disrupted, dysbiosis ensues, leading to barrier breakdown, heightened inflammation. 
+
+# **_Antibiotic-induced systemic imbalance_** 
+
+Antibiotic exposure is associated with disruption of gut microbiota homeostasis within 24-72 hours, initiating a sequence of pathological changes. Studies show that microbial diversity falls sharply following exposure, with community restructuring characterized by loss of commensals and relative expansion of opportunistic pathogens; SCFAproducing taxa are selectively depleted while Enterobacteriaceae and Enterococcus proliferate[14]. Concurrently, SCFA production declines, luminal pH rises, and the resulting ecological vacuum may facilitate colonization by resistant organisms. These changes extend beyond community structure and appear to alter host metabolism and immune function, potentially exacerbating intestinal injury and may contribute to 
+
+6 / 41 
+
+sustained inflammation - ultimately suggesting a self-reinforcing cycle of dysbiosis and immune dysregulation[15]. 
+
+# **<u>MOLECULAR NETWORK MECHANISMS OF ANTIBIOTIC-ASSOCIATED</u>** 
+
+# **<u>INTESTINAL FAILURE</u>** 
+
+To contextualize the detailed mechanistic sections that follow, we first outline the stepwise pathological sequence through which antibiotic exposure is hypothesized to mediate intestinal failure and ultimately MODS. Understanding each transition point clarifies why a multi-level therapeutic approach is necessary: (1) Antibiotic exposure → microbial diversity loss. Broad-spectrum antibiotics non-selectively suppress susceptible commensals; Shannon diversity indices decline by 30%-50% within 24-72 hours of exposure, with loss of SCFA-producing Firmicutes and Bacteroidetes being particularly consistent across studies[16]; (2) Microbial diversity loss → SCFA depletion. Butyrateproducing taxa are disproportionately depleted; fecal and serum butyrate concentrations may fall by 50%-80%, and total SCFA concentrations by 40%-70%[17]. This appears to shift the luminal metabolic environment from homeostatic to proinflammatory; (3) SCFA depletion → hypoxia-inducible factor-1α (HIF-1α) downregulation. Butyrate stabilizes HIF-1α under physiological oxygen gradients; its depletion is linked to reduced HIF-1α transcriptional activity, which in turn is associated with impaired expression of tight junction proteins and mucin 2 (MUC2); (4) HIF-1α downregulation → Tight junction disruption and barrier permeability increase. Protein levels of occludin, claudin-5, and zonula occludens-1 (ZO-1) fall by 20%-60% in experimental models; _in vitro_ transepithelial electrical resistance decreases by 30%-50%, suggesting increased paracellular flux[18,19]; (5) Increased barrier permeability → lipopolysaccharide (LPS) translocation. LPS and bacterial products cross the compromised epithelium; plasma LPS-binding protein (LBP) and soluble CD14 (sCD14) are elevated 1.5- to 3-fold in critically ill patients relative to controls[20]; (6) LPS translocation → Toll-like receptor 4 (TLR4)/nuclear factor kappa B (NF-κB) activation. Translocated LPS engages TLR4, activating downstream NF-κB and mitogen-activated protein kinase (MAPK) signaling 
+
+7 / 41 
+
+cascades, with consequent upregulation of tumor necrosis factor (TNF)-α, interleukin (IL)-6, and IL-1β (serum levels rising 2- to 5-fold)[21]; and (7) TLR4/NF-κB activation → systemic inflammation → MODS. Sustained cytokine release is associated with immune dysregulation, distant organ injury _via_ portal and systemic circulation, and ultimately MODS. Each transition point represents a potential node for targeted therapeutic intervention, as elaborated in section “Clinical Evidence and Intervention Strategies”. 
+
+# **_Microbiota collapse and loss of colonization resistance - the initiating event_** 
+
+Declining microbial diversity is the earliest and most direct consequence of antibiotic exposure, rapidly followed by niche vacancy and weakened colonization resistance. Broad-spectrum, prolonged, or combination regimens are associated with disruption of the structural equilibrium of the gut microbiota by eliminating susceptible commensals. Shannon, Simpson, and Chao1 indices fall measurably within 24-72 hours; total diversity declines by 30%-50% within 7 days, with marked shifts in β-diversity[16]. Importantly, the duration of antibiotic exposure is the primary driver of microbiota compositional change after ICU admission, independently of disease severity. As diversity wanes, community structure shifts: Butyrate-producing Firmicutes and Bacteroidetes contract while Proteobacteria - particularly Enterobacteriaceae - and Enterococcus expand[22]. Broad-spectrum antibiotics and illness severity appear to act jointly to skew the Firmicutes-to-Bacteroidetes (F/B) ratio beyond the normal range within the first 7 days of admission, a finding closely associated with adverse outcomes. Multi-drug combinations may compound diversity loss, affording opportunistic pathogens a further competitive advantage[23]. 
+
+The consequences for colonization resistance are immediate. Under normal conditions, commensals suppress pathogen growth by competing for nutrients, secreting antimicrobial substances, and maintaining a low luminal pH through SCFA production. Antibiotic exposure is associated with erosion of this defense: SCFA generation falls, pH rises, the mucus layer thins, and pathogens such as _Clostridioides difficile_ and carbapenemresistant Enterobacteriaceae may colonize more readily[24]. Microbiota disruption is also 
+
+8 / 41 
+
+linked to increased intestinal permeability, potential LPS translocation, and impaired immune function - a self-reinforcing pathological cycle that may contribute to AGI progression toward intestinal failure and heightened nosocomial infection risk[25]. 
+
+Multi-omics analyses further illuminate the systemic nature of microbiota collapse. Integrating metagenomic and metabolomic data, studies document a 40%-70% reduction in SCFA biosynthetic gene cluster abundance following antibiotic exposure, concurrent with marked upregulation of LPS biosynthesis gene clusters; both correlate with plasma inflammatory markers (IL-6, TNF-α; _r_ = 0.62-0.78, _P_ < 0.001), suggesting a regulatory association between microbiota disruption and host immune activation[26,27]. This functional network restructuring not only may amplify colonization resistance failure but appears to provide a molecular substrate for the subsequent metabolic and inflammatory cascade. 
+
+# **_Metabolic disruption - SCFA depletion as the central mediator_** 
+
+Microbiota collapse is followed by marked changes in gut metabolic function, foremost among which is impaired SCFA production. SCFAs - particularly butyrate - are the primary energy substrate for colonocytes, modulate intestinal inflammation, and are linked to epithelial barrier homeostasis; they may be understood as the “metabolic hub” connecting microbiota changes to host responses. Under normal conditions, butyrateproducing Firmicutes ferment dietary fiber to generate abundant SCFAs, principally butyrate, propionate, and acetate. After antibiotic overuse, these taxa plummet and fecal and serum SCFA concentrations fall substantially: Butyrate levels may decline by 50%80%, total SCFAs by 40%-70%[17]. Shimizu _et al_ [13] identify SCFA depletion as one of the most fundamental metabolic consequences of antibiotic-induced intestinal injury. 
+
+Broad-spectrum antibiotic exposure is associated with systematic remodeling of the microbiota’s metabolic network - downregulating the SCFA synthesis module while upregulating LPS biosynthesis[28]. This imbalance appears to impair epithelial energy supply and may shift the intestinal milieu from homeostatic to proinflammatory, potentially functioning as the “metabolic switch” linking AGI to intestinal failure. 
+
+9 / 41 
+
+Specifically, SCFA depletion may precipitate multiple pathological effects: Butyrate deficiency is linked to destabilization of HIF-1α, potentially impairing transcription of tight junction proteins (occludin) and MUC2 and contributing to barrier injury; attenuated HDAC inhibition is associated with upregulation of proinflammatory genes ( _TNF-α_ , _IL-6_ , _IL-1β_ ); colonocyte energy metabolism may be impaired (butyrate supplies > 70% of colonocyte energy needs), potentially accelerating apoptosis and suppressing proliferation; and LPS/endotoxemia may worsen, with plasma LBP rising 1.5- to 3-fold, further supporting TLR4/NF-κB signaling and amplifying systemic inflammation. 
+
+Soranno _et al_ [29] found that fecal butyrate concentration in ICU patients correlates inversely with AGI scores ( _r_ = -0.62 to -0.75, _P_ < 0.001) and is an independent prognostic biomarker beyond Sequential Organ Failure Assessment (SOFA) score, supporting the hypothesis that microbiota metabolite imbalance may function as the “metabolic switch” linking AGI to intestinal failure and is closely associated with MODS. Restoring SCFA levels has thus emerged as an important therapeutic target in antibiotic-associated intestinal failure. 
+
+# **_Barrier dysfunction - from metabolic imbalance to structural injury_** 
+
+Metabolic disruption is associated with intestinal barrier failure through concurrent damage to the physical, chemical, and immunological barriers. The normal intestinal barrier comprises tight junction complexes, the mucus layer, and antimicrobial peptides[30]. Following antibiotic exposure, occludin, claudin-5, and ZO-1 protein levels fall by 20%-60%, while claudin-2 is upregulated - collectively appearing to increase paracellular permeability[18]. _In vitro_ Caco-2 and HT-29 monolayer models treated with antibiotic-conditioned serum show a 30%-50% reduction in transepithelial electrical resistance and a 2- to 3-fold increase in FITC-dextran (4 kDa) flux[19]. Animal models further demonstrate increased colonocyte apoptosis (enhanced caspase-3 activation, 40%70% more TUNEL-positive cells), suppressed proliferation (Ki-67 positivity reduced by > 30%), mucus layer thinning (Alcian blue staining and _MUC2_ mRNA/protein both 
+
+10 / 41 
+
+declining by > 50%), and reduced secretion of antimicrobial peptides (Reg3γ, α- defensins)[31,32]. 
+
+This transition from “selective permeability” to “pathological leakage” is associated with progression from AGI grade III-IV to intestinal failure, and correlates with MODS incidence and mortality. Clinical cohort data combining 16S rRNA sequencing with plasma LBP and intestinal fatty acid-binding protein (I-FABP) levels suggest that dysbiosis severity correlates positively with barrier permeability markers ( _r_ = 0.68, _P_ < 0.001), independently of SOFA score[33]. This shift from functional imbalance to structural injury may provide a conduit for microbial products to enter the systemic circulation - a pivotal turning point in the cascade. 
+
+# **_Microbial product translocation and immune activation_** 
+
+Bacteria and their products crossing the disrupted barrier into the bloodstream are linked to systemic inflammatory response syndrome (SIRS), which may represent a key amplifying event in the transition from intestinal failure to MODS. Antibiotic-driven dysbiosis and increased barrier permeability appear to allow viable bacteria, bacterial fragments, and LPS to traverse the injured epithelium into mesenteric lymph nodes, the portal vein, and the systemic circulation. Clinical evidence shows that plasma LPS and sCD14 are elevated 1.5- to 3-fold in critically ill patients relative to controls, and increased bacterial 16S rDNA copy numbers in blood support widespread enteric bacterial translocation[20]. Translocated bacterial products are associated with TLR4 signaling activation, engagement of NF-κB and related inflammatory cascades, and massive cytokine release - suggesting a vicious cycle of “gut injury → bacterial translocation → systemic inflammation → further gut injury” that may underlie the gut’s role as a “driver” of critical illness. Shimizu _et al_ [13] report that Enterobacteriaceae and Enterococcus are the predominant translocating organisms in critically ill patients, and their presence is independently associated with nosocomial infection and organ failure beyond SOFA score. This process may inflict hepatic injury _via_ the portal system and damage distant 
+
+11 / 41 
+
+organs through the systemic circulation, supporting a gut-centric model of multiorgan failure. 
+
+# **_Inflammatory amplification and systemic dysregulation_** 
+
+Under persistent inflammatory stimulation, the host may enter a state of amplified inflammation marked by sustained cytokine elevation and immune dysregulation. Antibiotic exposure appears to promote LPS-TLR4 binding, potentially activating downstream NF-κB and MAPK pathways: IκBα phosphorylation and degradation, NFκB p65 nuclear translocation, and upregulation of TNF-α, IL-6, and IL-1β mRNA and protein (serum levels increasing 2- to 5-fold, _P_ < 0.001) have been reported in experimental models. MAPK pathway activity (p38, Jun N-terminal kinase, extracellular signal-regulated kinase) is concurrently enhanced, potentially further amplifying the inflammatory response. At the innate immune level, dysbiosis is associated with a shift of monocytes and macrophages toward a proinflammatory phenotype, evidenced by upregulation of M1 markers (inducible nitric oxide synthase, CD86) and relative downregulation of M2 markers (Arg1, CD206)[21]. Single-cell transcriptomic studies suggest that this immunophenotypic shift is closely linked to gut microbiota disruption, is associated with risk of nosocomial infection and progressive organ dysfunction[34]. 
+
+Adaptive immune changes are equally notable: CD4+ T-cell frequency declines, the CD4+/CD8+ ratio falls, Treg numbers decrease, and T helper 17 (Th17) cells are relatively expanded - suggesting a disrupted Th17/Treg balance that may sustain local intestinal and systemic inflammation. Clinically, peripheral CD4+/CD8+ ratio correlates positively with Shannon diversity index, suggesting that immune status and microbiota perturbation are functionally associated[35]. 
+
+Multi-omics data provide further insight into the system-level architecture of inflammatory amplification. Integrating metagenomic, metabolomic, and host signaling pathway data reveals a regulatory network centered on IL-6, TNF, and protein kinase B 1 (AKT1), encompassing phosphoinositide 3-kinase (PI3K)/Akt, NF-κB, MAPK, and AMPK signaling. In cecal ligation and puncture (CLP) animal models, proteomic analysis 
+
+12 / 41 
+
+after broad-spectrum antibiotic intervention suggests reduced PI3K/Akt phosphorylation and increased NF-κB nuclear translocation, with amplification of systemic inflammatory networks; targeted knockdown of AKT1 or TLR4 appears to substantially reduce organ injury scores, suggesting that antibiotics may amplify damage through a multi-target network[28]. Human longitudinal studies and _in vitro_ cell experiments further suggest that antibiotic-conditioned serum is associated with a 40%60% increase in NF-κB-driven proinflammatory cytokine release, while exogenous SCFA supplementation appears to restore PI3K/Akt phosphorylation - supporting the hypothesis that antibiotics exert their injurious effects primarily by disrupting the microbiota-host metabolic-inflammatory network[36]. Together, these findings - spanning network prediction, animal validation, human correlation, and cellular mechanistic studies - suggest a comprehensive molecular regulatory network for antibiotic-associated intestinal failure (Figure 2), providing a framework for targeted intervention. 
+
+# **<u>CLINICAL EVIDENCE AND INTERVENTION STRATEGIES</u>** 
+
+Grounded in the “dysbiosis → metabolic disruption → barrier breakdown → inflammatory activation → systemic amplification” cascade, current interventions are shifting from infection control alone toward integrated, multi-level strategies. Different therapeutic modalities target distinct nodes along this pathway, and their clinical efficacy reflects this mechanistic specificity. 
+
+# **_Targeting the microbiota - antibiotic stewardship and microbial reconstitution_** 
+
+As the initiating event of the cascade, gut dysbiosis is addressed primarily through ASPs and microbiota reconstitution. ASPs reduce the microbiota insult at its source by optimizing antibiotic selection, shortening treatment duration, and curtailing unnecessary broad-spectrum coverage. Clinical data from Micek _et al_ [37] guideline update and multiple ICU cohorts show that ASP implementation reduces broadspectrum antibiotic use by 20%-30% and AGI incidence by 15%-25%, without increasing 
+
+13 / 41 
+
+the risk of treatment failure. A comprehensive review by Cho _et al_ [38] in _Gut Microbes_ concludes that narrow-spectrum, short-course, precision antibiotic strategies can meaningfully preserve microbiota diversity and reduce dysbiosis-related nosocomial infection rates. 
+
+Probiotics and fecal microbiota transplantation (FMT) are used to restore microbial diversity and colonization resistance. Multiple meta-analyses[39-41] show that probiotics reduce the incidence of antibiotic-associated diarrhea to some extent, though their effects on major clinical endpoints in critically ill patients remain inconsistent. FMT demonstrates robust microbiota reconstitution capacity in refractory dysbiosis; the 2024 American Gastroenterological Association (AGA) clinical practice guideline recommends FMT for antibiotic-refractory severe _Clostridioides difficile_ -associated disease (CDAD), with success rates of 80%-90% and a significant reduction in 30-day mortality[42]. A clinical trial by Cibulkova _et al_ [43] showed that FMT is associated with effective treatment of antibiotic-associated diarrhea in ICU patients, reduced multidrugresistant organism colonization, improved intestinal barrier function and immune status, rapid restoration of microbial diversity, and lower risk of secondary infection; adverse event rates are low in immunocompetent patients, though rigorous donor screening is essential. Overall, restoration of microbiota structure alone can improve some outcomes but has limited impact on established systemic inflammation, underscoring the marked disease-stage dependence of these interventions. 
+
+It is critical to clarify that the strong evidence supporting FMT is restricted to CDAD per the 2024 AGA guideline[42]. For non-CDAD ICU-associated dysbiosis, evidence is limited to small case series and pilot RCTs; FMT should be regarded as investigational and used only within clinical trial frameworks. 
+
+# **_Targeting metabolism - nutritional support and SCFA restoration_** 
+
+Given the central role of SCFAs in linking microbiota perturbation to host injury, metabolic-level interventions are receiving increasing attention. Enteral nutrition - particularly fiber-enriched formulas - may improve the intestinal metabolic environment 
+
+14 / 41 
+
+by promoting SCFA production. Early enteral nutrition (initiated within 48 hours) is associated with reduced infection rates and improved clinical outcomes[44,45]. A prospective study by Liu _et al_ [46] in _JMDH_ found that higher dietary fiber intake during the first 3 days of ICU admission was significantly and inversely associated with AGI severity (odds ratio = 0.82-0.86), and that elevated SCFA levels correlated with improved prognosis. Fu _et al_ [47] suggest that dietary fiber supplementation is associated with increased abundance of butyrate-producing bacteria and attenuation of gut dysbiosis[48]. 
+
+Prebiotic and synbiotic supplementation may indirectly enhance SCFA production, thereby improving epithelial energy supply and reducing inflammation. A meta-analysis by Bagdadi _et al_ [49] encompassing multiple RCTs found that probiotics/synbiotics significantly reduced diarrhea incidence in ICU patients (relative risk = 0.70-0.80) and were associated with decreased risk of ventilator-associated pneumonia and sepsis, while shortening mechanical ventilation duration and ICU length of stay. Lou _et al_ [50] further demonstrated that synbiotic supplementation was associated with improved intestinal barrier markers (reduced I-FABP) and raised SCFA levels. However, a subgroup analysis by Lee _et al_ [51] from a high-quality RCT found that benefits were concentrated in lowerrisk patients; the risk-benefit profile in high-acuity ICU patients warrants careful assessment. Direct clinical evidence for exogenous SCFA supplementation in critically ill patients remains limited and requires further investigation. 
+
+# **_Targeting the barrier - intestinal barrier protection_** 
+
+When barrier dysfunction is established, interventions shift toward maintaining or restoring epithelial integrity. Enteral nutrition supports this structurally - in addition to its metabolic benefits - by stimulating epithelial renewal and mucus secretion. Compared with parenteral nutrition, enteral nutrition is associated with significantly reduced bloodstream infection incidence (odds ratio = 0.73, 95% confidence interval: 0.57-0.93), shortened ICU stay, and decreased overall infectious complications, while appearing to preserve gut microbial homeostasis and immunomodulatory function[52]. 
+
+15 / 41 
+
+The role of glutamine supplementation in barrier maintenance has been explored, but its clinical benefit remains contested[53,54]. A 2024 meta-analysis found no significant overall improvement in intestinal permeability with glutamine supplementation; a benefit was observed only in high-dose (> 30 g/day), short-duration (< 2 weeks) subgroups, and most high-quality trials have not demonstrated clear gains in infection rates or mortality[55]. The fundamental limitation at this stage is the absence of barrierspecific repair strategies; once structural injury is established, reversibility appears poor - reinforcing the primacy of early intervention. 
+
+# **_Targeting inflammation - immunomodulation and anti-inflammatory therapy_** 
+
+Once the cascade has entered the inflammatory activation phase, clinical management typically focuses on controlling excessive inflammation to limit ongoing multiorgan injury. Current strategies encompass three broad approaches: Optimizing infection control to reduce inflammatory triggers; minimizing the input of microbial products such as endotoxin; and modulating the immune response. More precise antibiotic prescribing within an ASP framework reduces bacterial burden; limiting endotoxin translocation depends on upstream barrier protection and microbiota interventions. Immunomodulatory strategies - including low-dose corticosteroids, ulinastatin, thymosin, and cytokine inhibitors - have been explored to reduce proinflammatory cytokine burden, though the evidence is inconsistent. A meta-analysis of over 5000 patients suggested that immunomodulatory therapy reduces mortality risk in sepsis overall (relative risk = 0.87, 95% confidence interval: 0.81-0.93), but effects vary substantially across interventions, and most high-quality trials have not demonstrated durable long-term benefit[56]. It bears emphasis that targeting inflammation in isolation rarely alters the disease trajectory, since upstream drivers - gut dysbiosis and metabolic imbalance - persist and may sustain or rekindle the inflammatory response. Antiinflammatory therapy is therefore best positioned as one component of a multi-level integrated strategy, delivered in concert with microbiota reconstitution, barrier protection, and metabolic support. 
+
+16 / 41 
+
+# **_System-level intervention and clinical outcome improvement_** 
+
+In the late stages of the cascade, patients commonly manifest SIRS and MODS. Treatment priorities shift to organ support, including hemodynamic management, continuous renal replacement therapy (CRRT), mechanical ventilation, and enteral or parenteral nutritional support, aiming to preserve vital organ function and stabilize the internal environment. Current guidelines and meta-analyses indicate that standardized implementation of these measures can improve short-term outcomes and reduce acutephase mortality[57]. However, organ support measures differ substantially in their quality of evidence and in their capacity to address the upstream pathological drivers identified in preceding sections. 
+
+High-quality evidence supports hemodynamic optimization (including early goaldirected fluid resuscitation and vasopressor use per surviving sepsis guidelines) as improving short-term survival in septic shock[57]. However, hemodynamic support does not address gut dysbiosis, SCFA depletion, or barrier dysfunction; its benefits are confined to stabilization of macrovascular perfusion. Similarly, lung-protective mechanical ventilation strategies reduce ventilator-induced lung injury and acute-phase mortality, but do not modify intestinal microbiota composition, epithelial integrity, or systemic inflammatory pathway activation; the evidence base is high quality for the pulmonary endpoint but indirect with respect to gut-specific pathology. 
+
+Moderate-quality evidence supports CRRT in managing fluid overload, acid-base disturbances, and cytokine clearance in sepsis-associated acute kidney injury. Some studies suggest that CRRT may attenuate circulating inflammatory mediators; however, whether this translates into meaningful attenuation of microbiota-driven inflammatory amplification remains uncertain, and CRRT does not reverse upstream dysbiosis or barrier injury. Nutritional support - early enteral nutrition in particular - is supported by moderate-to-high quality evidence for reducing infectious complications and preserving gut barrier function[52], and is the only organ support modality with demonstrated mechanistic relevance to the upstream gut-centric cascade. 
+
+17 / 41 
+
+Low-quality evidence characterizes most other organ support strategies in the context of gut-specific endpoints. No current organ support measure has been shown to restore intestinal microbial diversity, normalize SCFA concentrations, or reverse structural epithelial injury. This underscores the fundamental limitation of late-stage reactive approaches: Organ support is necessary to prevent immediate death but insufficient to alter the gut-driven pathological trajectory. Soranno _et al_ [29] emphasize that positioning the gut as a central driver of critical illness highlights the inadequacy of relying solely on late supportive care to modify the overall disease course. Clinical practice is therefore increasingly emphasizing earlier intervention - optimizing antibiotic use, promoting microbiota recovery, protecting the intestinal barrier, and improving metabolic status - ideally before the cascade becomes self-sustaining. Future studies should evaluate whether combined upstream (microbiota/metabolic) and downstream (organ support) strategies produce additive or synergistic benefits in high-acuity ICU patients. 
+
+# **_A mechanism-based clinical decision pathway_** 
+
+Drawing on the mechanistic cascade and available clinical evidence, interventions can be roughly stratified according to disease stage to better match therapeutic strategies to the dominant pathological process at each phase. The overarching principle is to intervene as early as possible in upstream pathology, integrating additional levels of treatment as the disease progresses. 
+
+In the early phase, characterized predominantly by gut dysbiosis, the focus is on minimizing unnecessary microbiota disruption - emphasizing ASPs and microbiotaprotective strategies, with preference for narrow-spectrum, short-course, targeted antibiotic regimens to preserve commensal diversity and colonization resistance. 
+
+As the disease evolves and metabolic abnormalities and barrier dysfunction become apparent, intensified enteral nutritional support is warranted, with supplemental dietary fiber and prebiotics to promote SCFA-producing taxa, thereby potentially improving epithelial energy supply and barrier integrity. 
+
+18 / 41 
+
+In the inflammation-dominated phase, the priority shifts to balancing infection control with immunomodulation: Standardized antimicrobial therapy is combined with immune regulation and supportive care - including low-dose corticosteroids or other immunomodulatory agents as clinically appropriate - while upstream microbiota stabilization and barrier maintenance remain integral concerns. In the late phase, organ support predominates, and emerging studies are exploring multi-target approaches that combine microbiota and metabolic interventions, though the evidence base remains limited. 
+
+In practice, SOFA score can guide stratification: Patients with SOFA score < 6 are managed primarily with optimized antibiotic strategies and early enteral nutrition[57]; patients with SOFA score ≥ 6 may benefit from combined microbiota and metabolic interventions; those with severe AGI (SOFA > 9) warrant individualized multi-level therapeutic planning. The major clinical interventions across levels, along with supporting evidence, are summarized in Table 2. 
+
+The present review makes several novel contributions relative to prior narrative reviews on gut dysbiosis in critical illness. First, whereas previous reviews have addressed dysbiosis as a consequence of the general critical illness state, we specifically focus on antibiotic-associated dysbiosis as a modifiable iatrogenic exposure, enabling clearer delineation of a potentially reversible causal pathway. Second, the “microbiotametabolism-barrier-inflammation cascade” framework proposed here offers a sequential pathophysiological model - rather than a descriptive enumeration of individual disrupted pathways - and identifies specific molecular transitions (SCFA depletion → HIF-1α downregulation → tight junction disruption → LPS translocation → TLR4/NFκB activation) as potential intervention nodes. Third, we compile a quantitative evidence body - including odds ratio, adjusted hazard ratio, relative risk values, and percentage changes in SCFA concentrations - providing a structured, data-anchored mechanistic framework that extends beyond qualitative description. Fourth, the stage-based intervention pathway introduced in Figure 2B explicitly maps therapeutic modalities to dominant pathological processes at each cascade stage, offering a practical clinical 
+
+19 / 41 
+
+decision framework. Together, these contributions are intended to advance both the conceptual understanding of antibiotic-associated intestinal failure and its clinical management in the ICU setting. 
+
+# **<u>LIMITATIONS AND FUTURE DIRECTIONS</u>** 
+
+# **_Methodological limitations_** 
+
+The literature is dominated by observational studies and animal experiments; highquality, large-sample RCTs are scarce, limiting causal inference. Most multi-omics investigations are cross-sectional in design, making it difficult to reconstruct the temporal causal sequence of the “microbiota collapse → SCFA depletion → barrier injury → inflammatory activation” cascade. Inconsistent definitions of “intestinal failure” - with AGI grading systems and intestinal failure criteria used interchangeably across studies - generate substantial heterogeneity and impede cross-study comparisons. ICU cohorts are generally small, and follow-up is typically confined to the inpatient period, leaving the long-term prognostic consequences of gut dysbiosis poorly characterized. 
+
+# **_Mechanistic gaps_** 
+
+Research depth is uneven across different nodes of the cascade. The relationship between SCFA depletion and the HIF-1α/tight junction axis is reasonably well established _in vitro_ , but dose-response relationships in ICU patients _in vivo_ remain unclear. The association between bacterial translocation and MODS has been supported in CLP animal models, yet human clinical evidence relies largely on surrogate markers - LBP and I-FABP - with limited specificity. The system-level molecular network proposed in this review is primarily derived from correlative metagenomic-metabolomic analyses, and functional validation of key network nodes (AKT1, TLR4) comes mainly from gene-knockdown animal models, whose applicability to the human critical illness context requires confirmation. The potential contribution of epigenetic regulation to antibiotic-associated dysbiosis remains largely unexplored - a likely key to understanding interindividual variability in response. Specifically, two research directions merit prioritization: (1) DNA 
+
+20 / 41 
+
+methylation at tight junction gene promoters (TJP1, OCLN), constituting a durable epigenetic record of antibiotic-induced barrier injury; and (2) The regulatory roles of noncoding RNAs (miR-21, miR-155, lncRNA H19) in antibiotic-induced epithelial injury and immune dysregulation. 
+
+# **_Translational challenges_** 
+
+Multiple challenges complicate the clinical translation of these findings. An inherent tension exists between the clinical necessity of antibiotic use and the imperative to protect the microbiota; while ASPs can reduce broad-spectrum antibiotic exposure, no established metric yet enables real-time quantification of individual microbiota injury risk, leaving precision decision-making largely experience-dependent. The appropriate indications, donor selection criteria, and optimal timing of FMT and probiotic interventions in ICU populations lack consensus; available safety data derive mainly from immunocompetent individuals and cannot be directly extrapolated to critically ill patients. There is also a lack of point-of-care biomarkers for early detection of “metabolic switch” activation - that is, significant SCFA decline - meaning metabolic-level interventions typically lag behind the actual pathological timeline and miss the optimal therapeutic window. 
+
+Notwithstanding these limitations, current progress offers important guidance for refining future intervention strategies. Several directions warrant prioritization. First, building longitudinal multi-omics cohort platforms through dynamic sampling from ICU admission to discharge, integrating metagenomics, metabolomics, and host transcriptomics to validate the temporal causal and dose-response relationships among cascade nodes, generating more convincing human mechanistic evidence. Second, developing targeted SCFA-based precision interventions - establishing point-of-care assays for real-time monitoring of fecal and serum butyrate levels, and systematically evaluating the efficacy of butyrate enemas and oral precursor supplementation ( _e.g._ , resistant starch, inulin) in early intestinal failure - to define effective intervention windows and dosing thresholds. Third, constructing individualized microbiota 
+
+21 / 41 
+
+intervention decision models by integrating baseline microbial diversity metrics (Shannon index, F/B ratio) with SOFA scores into composite stratification systems, defining candidate populations for FMT and prebiotic therapy and advancing the clinical translation of “microbiota-guided treatment”. Fourth, validating key molecular targets in humans through peripheral blood single-cell transcriptomics and intestinal organoid models to characterize dose-dependent perturbation of TLR4/NF-κB and PI3K/Akt pathways by antibiotic exposure, providing translational evidence for targeted interventions. 
+
+# **<u>CONCLUSION</u>** 
+
+Antibiotic-associated gut dysbiosis is a core, potentially modifiable pathogenic contributor to intestinal failure in critically ill patients. Through a sequential pathological cascade - microbiota collapse → SCFA depletion → barrier injury → inflammatory amplification → systemic dysregulation - antibiotic overuse appears to amplify the risk of intestinal failure and MODS beyond that attributable to critical illness alone. This mechanistic understanding, grounded in converging evidence from multi-omics studies, animal models, clinical cohorts, and intervention trials, identifies the gut microbiota as a tractable therapeutic target in the ICU setting. Critically, the cascade model underscores that late-stage organ support, while necessary, is insufficient to alter the disease trajectory when upstream pathological drivers remain unaddressed. 
+
+Three evidence-supported, clinically actionable recommendations emerge from this analysis. First, antibiotic stewardship should be prioritized from ICU admission: Preference for narrow-spectrum, short-course, targeted regimens can reduce iatrogenic microbiota disruption by 20%-30% and is associated with reduced AGI incidence, without increasing treatment failure risk[37,38]. Second, early enteral nutrition - initiated within 48 hours - combined with dietary fiber supplementation should be implemented as standard practice in eligible critically ill patients, as it is associated with preserved barrier function, promoted SCFA production, reduced infectious complications (odds ratio = 0.73), and attenuated gut dysbiosis[44,46,52]. Third, microbiota monitoring should 
+
+22 / 41 
+
+be integrated into risk stratification for high-risk ICU patients: Baseline microbial diversity metrics (Shannon index, F/B ratio) combined with SOFA score can potentially identify patients at elevated risk of progressive intestinal failure, informing timely decisions regarding FMT or prebiotic therapy. These recommendations are intended as practical clinical guidance while acknowledging that the evidence base for individualized microbiome-targeted interventions remains evolving. 
+
+Future research priorities should encompass three interrelated domains. First, the PRISMA-structured evidence base assembled in this review highlights the predominance of observational and cross-sectional data; prospective longitudinal multi-omics cohort studies are urgently needed to validate temporal causal relationships within the cascade and to generate dose-response data applicable to ICU populations. Second, multi-omics validation of the proposed molecular network - particularly the HIF-1α/tight junction axis, TLR4/NF-κB pathway activation, and PI3K/Akt suppression - in human critical illness contexts is essential to move from correlative to mechanistic evidence. Third, the development of precision microbiome medicine strategies - including point-of-care SCFA monitoring, standardized FMT protocols for ICU patients, and biomarker-guided intervention timing - represents the translational frontier. Realizing the clinical potential of microbiome-targeted therapy in critical care will require coordinated investment in mechanistic research, large-scale randomized trials, and implementation science. 
+
+# **REFERENCES** 
+
+1 **Vincent JL** , Sakr Y, Singer M, Martin-Loeches I, Machado FR, Marshall JC, Finfer S, Pelosi P, Brazzi L, Aditianingsih D, Timsit JF, Du B, Wittebole X, Máca J, Kannan S, Gorordo-Delsol LA, De Waele JJ, Mehta Y, Bonten MJM, Khanna AK, Kollef M, Human M, Angus DC; EPIC III Investigators. Prevalence and Outcomes of Infection Among Patients in Intensive Care Units in 2017. _JAMA_ 2020; **323** : 1478-1487 [PMID: 32207816 DOI: 10.1001/jama.2020.2717] 
+
+2 **Schlechte J** , Zucoloto AZ, Yu IL, Doig CJ, Dunbar MJ, McCoy KD, McDonald B. Dysbiosis of a microbiota-immune metasystem in critical illness is associated with 
+
+23 / 41 
+
+nosocomial infections. _Nat Med_ 2023; **29** : 1017-1027 [PMID: 36894652 DOI: 10.1038/s41591-023-02243-5] 
+
+3 **Xu J** , Li S, Hu Y, Liu D, Zhang J, Zhang B, Yuan S, Zhang X. Construction and Validation of a Risk Prediction Model for Acute Gastrointestinal Injury in Non-ICU Elderly Critically Ill Patients. _J Gen Intern Med_ 2025; **40** : 2643-2651 [PMID: 40341485 DOI: 10.1007/s11606025-09573-9] 
+
+4 **Vincent JL** , Rello J, Marshall J, Silva E, Anzueto A, Martin CD, Moreno R, Lipman J, Gomersall C, Sakr Y, Reinhart K; EPIC II Group of Investigators. International study of the prevalence and outcomes of infection in intensive care units. _JAMA_ 2009; **302** : 23232329 [PMID: 19952319 DOI: 10.1001/jama.2009.1754] 
+
+5 **Chen Z** , Wu J, Ye X, Li Z, JingWang, Tian Y, Zhou L, Ni J, Jin J, Zhang W. Spectrum, dose, and duration of antibiotic exposure and risk of intensive care unit-acquired carbapenem-resistant gram-negative bacteria: a prospective cohort study. _Ann Intensive Care_ 2025; **15** : 190 [PMID: 41320739 DOI: 10.1186/s13613-025-01605-1] 
+
+6 **Kaki R** , Elligsen M, Walker S, Simor A, Palmay L, Daneman N. Impact of antimicrobial stewardship in critical care: a systematic review. _J Antimicrob Chemother_ 2011; **66** : 12231230 [PMID: 21460369 DOI: 10.1093/jac/dkr137] 
+
+7 **Nunes PHC** , Moreira JPL, Thompson AF, Machado TLDS, Cerbino-Neto J, Bozza FA. Antibiotic Consumption and Deviation of Prescribed Daily Dose From the Defined Daily Dose in Critical Care Patients: A Point-Prevalence Study. _Front Pharmacol_ 2022; **13** : 913568 [PMID: 35784694 DOI: 10.3389/fphar.2022.913568] 
+
+8 **Freedberg DE** , Zhou MJ, Cohen ME, Annavajhala MK, Khan S, Moscoso DI, Brooks C, Whittier S, Chong DH, Uhlemann AC, Abrams JA. Pathogen colonization of the gastrointestinal microbiome at intensive care unit admission and risk for subsequent death or infection. _Intensive Care Med_ 2018; **44** : 1203-1211 [PMID: 29936583 DOI: 10.1007/s00134-018-5268-8] 
+
+9 **Teshome BF** , Park T, Arackal J, Hampton N, Kollef MH, Micek ST. Preventing New Gram-negative Resistance Through Beta-lactam De-escalation in Hospitalized Patients 
+
+24 / 41 
+
+With Sepsis: A Retrospective Cohort Study. _Clin Infect Dis_ 2024; **79** : 826-833 [PMID: 38842541 DOI: 10.1093/cid/ciae253] 
+
+10 **Barbier F** , Dupuis C, Buetti N, Schwebel C, Azoulay É, Argaud L, Cohen Y, Hong Tuan Ha V, Gainnier M, Siami S, Forel JM, Adrie C, de Montmollin É, Reignier J, Ruckly S, Zahar JR, Timsit JF; OutcomeRéa Study Group. Single-drug versus combination antimicrobial therapy in critically ill patients with hospital-acquired pneumonia and ventilator-associated pneumonia due to Gram-negative pathogens: a multicenter retrospective cohort study. _Crit Care_ 2024; **28** : 10 [PMID: 38172969 DOI: 10.1186/s13054023-04792-0] 
+
+11 **Vaughn VM** , Flanders SA, Snyder A, Conlon A, Rogers MAM, Malani AN, McLaughlin E, Bloemers S, Srinivasan A, Nagel J, Kaatz S, Osterholzer D, Thyagarajan R, Hsaiky L, Chopra V, Gandhi TN. Excess Antibiotic Treatment Duration and Adverse Events in Patients Hospitalized With Pneumonia: A Multihospital Cohort Study. _Ann Intern Med_ 2019; **171** : 153-163 [PMID: 31284301 DOI: 10.7326/M18-3640] 
+
+12 **Magill SS** , O'Leary E, Janelle SJ, Thompson DL, Dumyati G, Nadle J, Wilson LE, Kainer MA, Lynfield R, Greissman S, Ray SM, Beldavs Z, Gross C, Bamberg W, Sievers M, Concannon C, Buhr N, Warnke L, Maloney M, Ocampo V, Brooks J, Oyewumi T, Sharmin S, Richards K, Rainbow J, Samper M, Hancock EB, Leaptrot D, Scalise E, Badrun F, Phelps R, Edwards JR; Emerging Infections Program Hospital Prevalence Survey Team. Changes in Prevalence of Health Care-Associated Infections in U.S. Hospitals. _N Engl J Med_ 2018; **379** : 1732-1744 [PMID: 30380384 DOI: 10.1056/NEJMoa1801550] 
+
+13 **Shimizu K** , Ogura H, Oda J. Gut dysbiosis and its treatment in patients with critical illness. _Acute Med Surg_ 2025; **12** : e70068 [PMID: 40469413 DOI: 10.1002/ams2.70068] 
+
+14 **Chernevskaya E** , Sorokina E, Polyakov P, Gorshkov K, Kovaleva N, Zakharchenko V, Beloborodova N. Evaluation and Modulation of Gut Microbiome Dysfunction in Chronically Critically Ill Patients: A Prospective Pilot Study. _Int J Mol Sci_ 2025; **26** : 9778 [PMID: 41097043 DOI: 10.3390/ijms26199778] 
+
+15 **Cho NA** , Schlechte J, Yu IL, Bains I, Fahlman T, Mackenzie C, McDonald B. Impaired systemic antibody response against gut microbiota pathobionts in critical illness and 
+
+25 / 41 
+
+susceptibility to nosocomial infections. _Intensive Care Med Exp_ 2026; **14** : 9 [PMID: 41591701 DOI: 10.1186/s40635-026-00860-1] 
+
+16 **Ojima M** , Shimizu K, Motooka D, Ishihara T, Nakamura S, Shintani A, Ogura H, Iida T, Yoshiya K, Shimazu T. Gut Dysbiosis Associated with Antibiotics and Disease Severity and Its Relation to Mortality in Critically Ill Patients. _Dig Dis Sci_ 2022; **67** : 2420-2432 [PMID: 33939152 DOI: 10.1007/s10620-021-07000-7] 
+
+17 **Lee S** , Wischmeyer PE, Mintz CD, Serbanescu MA. Recent Insights into the Evolving Role of the Gut Microbiome in Critical Care. _Crit Care Clin_ 2025; **41** : 379-396 [PMID: 40021286 DOI: 10.1016/j.ccc.2024.11.002] 
+
+18 **Yoseph BP** , Klingensmith NJ, Liang Z, Breed ER, Burd EM, Mittal R, Dominguez JA, Petrie B, Ford ML, Coopersmith CM. Mechanisms of Intestinal Barrier Dysfunction in Sepsis. _Shock_ 2016; **46** : 52-59 [PMID: 27299587 DOI: 10.1097/SHK.0000000000000565] 
+
+19 **Wang Y** , Zhang J, Zhang B, Lu M, Ma J, Liu Z, Huang J, Ma J, Yang X, Wang F, Tang X. Modified Gegen Qinlian decoction ameliorated ulcerative colitis by attenuating inflammation and oxidative stress and enhancing intestinal barrier function in vivo and in vitro. _J Ethnopharmacol_ 2023; **313** : 116538 [PMID: 37086872 DOI: 10.1016/j.jep.2023.116538] 
+
+20 **Saha B** , Tornai D, Kodys K, Adejumo A, Lowe P, McClain C, Mitchell M, McCullough A, Dasarathy S, Kroll-Desrosiers A, Barton B, Radaeva S, Szabo G. Biomarkers of Macrophage Activation and Immune Danger Signals Predict Clinical Outcomes in Alcoholic Hepatitis. _Hepatology_ 2019; **70** : 1134-1149 [PMID: 30891779 DOI: 10.1002/hep.30617] 
+
+21 **Wei J** , Meng Z, Li Z, Dang D, Wu H. New insights into intestinal macrophages in necrotizing enterocolitis: the multi-functional role and promising therapeutic application. _Front Immunol_ 2023; **14** : 1261010 [PMID: 37841247 DOI: 10.3389/fimmu.2023.1261010] 
+
+22 **Marfil-Sánchez A** , Zhang L, Alonso-Pernas P, Mirhakkak M, Mueller M, Seelbinder B, Ni Y, Santhanam R, Busch A, Beemelmanns C, Ermolaeva M, Bauer M, Panagiotou G. An integrative understanding of the large metabolic shifts induced by antibiotics in 
+
+26 / 41 
+
+critical illness. _Gut Microbes_ 2021; **13** : 1993598 [PMID: 34793277 DOI: 10.1080/19490976.2021.1993598] 
+
+23 **Jiang X** , Wu L, Duan S, Bian J, Lv T, Zheng L, Zhao Y, Shen P, He J, Chen Y. LongTerm Antibiotic-Driven Gut Microbiota Disruption Promotes Toxigenic Clostridioides difficile Proliferation: A Four-Year Retrospective Study of a Single ICU Patient. _Infect Drug Resist_ 2026; **19** : 562973 [PMID: 41859067 DOI: 10.2147/IDR.S562973] 
+
+24 **Yang J** , Zhou Y, Du A, Zhang Z, Wang B, Tian Y, Liu H, Cai L, Pang F, Li Y, Du C, Wu X, Yan C, Wu W, Jiang M, Shen K, Zhang C, Feng Y, Kang Y, Shen B, Zong Z. Microbiomemediated colonization resistance to carbapenem-resistant Klebsiella pneumoniae in ICU patients. _NPJ Biofilms Microbiomes_ 2025; **11** : 157 [PMID: 40783567 DOI: 10.1038/s41522025-00791-x] 
+
+25 **Choi MH** , Kim D, Lee KH, Kim HJ, Sul WJ, Jeong SH. Dysbiosis of the gut microbiota is associated with in-hospital mortality in patients with antibiotic-associated diarrhoea: A metagenomic analysis. _Int J Antimicrob Agents_ 2024; **64** : 107330 [PMID: 39244165 DOI: 10.1016/j.ijantimicag.2024.107330] 
+
+26 **Lankelma JM** , van Vught LA, Belzer C, Schultz MJ, van der Poll T, de Vos WM, Wiersinga WJ. Critically ill patients demonstrate large interpersonal variation in intestinal microbiota dysregulation: a pilot study. _Intensive Care Med_ 2017; **43** : 59-68 [PMID: 27837233 DOI: 10.1007/s00134-016-4613-z] 
+
+27 **Schirmer M** , Smeekens SP, Vlamakis H, Jaeger M, Oosting M, Franzosa EA, Ter Horst R, Jansen T, Jacobs L, Bonder MJ, Kurilshikov A, Fu J, Joosten LAB, Zhernakova A, Huttenhower C, Wijmenga C, Netea MG, Xavier RJ. Linking the Human Gut Microbiome to Inflammatory Cytokine Production Capacity. _Cell_ 2016; **167** : 1125-1136.e8 [PMID: 27814509 DOI: 10.1016/j.cell.2016.10.020] 
+
+28 **Schuijt TJ** , Lankelma JM, Scicluna BP, de Sousa e Melo F, Roelofs JJ, de Boer JD, Hoogendijk AJ, de Beer R, de Vos A, Belzer C, de Vos WM, van der Poll T, Wiersinga WJ. The gut microbiota plays a protective role in the host defence against pneumococcal pneumonia. _Gut_ 2016; **65** : 575-583 [PMID: 26511795 DOI: 10.1136/gutjnl-2015-309728] 
+
+27 / 41 
+
+29 **Soranno DE** , Coopersmith CM, Brinkworth JF, Factora FNF, Muntean JH, Mythen MG, Raphael J, Shaw AD, Vachharajani V, Messer JS. A review of gut failure as a cause and consequence of critical illness. _Crit Care_ 2025; **29** : 91 [PMID: 40011975 DOI: 10.1186/s13054-025-05309-7] 
+
+30 **Wang Z** , Li F, Liu J, Luo Y, Guo H, Yang Q, Xu C, Ma S, Chen H. Intestinal Microbiota - An Unmissable Bridge to Severe Acute Pancreatitis-Associated Acute Lung Injury. _Front Immunol_ 2022; **13** : 913178 [PMID: 35774796 DOI: 10.3389/fimmu.2022.913178] 
+
+31 **Araki Y** , Mukaisyo K, Sugihara H, Fujiyama Y, Hattori T. Increased apoptosis and decreased proliferation of colonic epithelium in dextran sulfate sodium-induced colitis in mice. _Oncol Rep_ 2010; **24** : 869-874 [PMID: 20811666 DOI: 10.3892/or.2010.869] 
+
+32 **Suzuki K** , Nakamura K, Shimizu Y, Yokoi Y, Ohira S, Hagiwara M, Wang Y, Song Y, Aizawa T, Ayabe T. Decrease of α-defensin impairs intestinal metabolite homeostasis via dysbiosis in mouse chronic social defeat stress model. _Sci Rep_ 2021; **11** : 9915 [PMID: 33972646 DOI: 10.1038/s41598-021-89308-y] 
+
+33 **Oami T** , Shimazui T, Yumoto T, Otani S, Hayashi Y, Coopersmith CM. Gut integrity in intensive care: alterations in host permeability and the microbiome as potential therapeutic targets. _J Intensive Care_ 2025; **13** : 16 [PMID: 40098052 DOI: 10.1186/s40560025-00786-y] 
+
+34 **Li Q** , Song XC, Li K, Wang J. Gut-lung immunometabolic crosstalk in sepsis: from microbiota to respiratory failure. _Front Med (Lausanne)_ 2025; **12** : 1685044 [PMID: 41244772 DOI: 10.3389/fmed.2025.1685044] 
+
+35 **Luo Y** , Gao J, Su X, Li H, Li Y, Qi W, Han X, Han J, Zhao Y, Zhang A, Zheng Y, Qian F, He H. Unraveling the immunological landscape and gut microbiome in sepsis: a comprehensive approach to diagnosis and prognosis. _EBioMedicine_ 2025; **113** : 105586 [PMID: 39893935 DOI: 10.1016/j.ebiom.2025.105586] 
+
+36 **Tao P** , Ji J, Wang Q, Cui M, Cao M, Xu Y. The role and mechanism of gut microbiotaderived short-chain fatty in the prevention and treatment of diabetic kidney disease. _Front Immunol_ 2022; **13** : 1080456 [PMID: 36601125 DOI: 10.3389/fimmu.2022.1080456] 
+
+28 / 41 
+
+37 **Micek ST** , Vazquez Guillamet MC, Reynolds D, Matuszak S, Kolodziej L, Kollef MH. Optimal antibiotic use in the intensive care unit. _Crit Care_ 2025; **29** : 434 [PMID: 41088481 DOI: 10.1186/s13054-025-05653-8] 
+
+38 **Cho NA** , Strayer K, Dobson B, McDonald B. Pathogenesis and therapeutic opportunities of gut microbiome dysbiosis in critical illness. _Gut Microbes_ 2024; **16** : 2351478 [PMID: 38780485 DOI: 10.1080/19490976.2024.2351478] 
+
+39 **Hempel S** , Newberry SJ, Maher AR, Wang Z, Miles JN, Shanman R, Johnsen B, Shekelle PG. Probiotics for the prevention and treatment of antibiotic-associated diarrhea: a systematic review and meta-analysis. _JAMA_ 2012; **307** : 1959-1969 [PMID: 22570464 DOI: 10.1001/jama.2012.3507] 
+
+40 **McFarland LV** . Meta-analysis of probiotics for the prevention of antibiotic associated diarrhea and the treatment of Clostridium difficile disease. _Am J Gastroenterol_ 2006; **101** : 812-822 [PMID: 16635227 DOI: 10.1111/j.1572-0241.2006.00465.x] 
+
+41 **Huang C** , Hu T, Zeng Q. [Evaluation of the application effect of probiotics combined with early enteral nutrition in patients with severe stroke]. _Zhongguo Yiyao Zhinan_ 2025; **23** : 92-95 [DOI: 10.15912/j.issn.1671-8194.2025.17.028] 
+
+42 **Peery AF** , Kelly CR, Kao D, Vaughn BP, Lebwohl B, Singh S, Imdad A, Altayar O; AGA Clinical Guidelines Committee. AGA Clinical Practice Guideline on Fecal Microbiota-Based Therapies for Select Gastrointestinal Diseases. _Gastroenterology_ 2024; **166** : 409-434 [PMID: 38395525 DOI: 10.1053/j.gastro.2024.01.008] 
+
+43 **Cibulkova I** , Rehorova V, Soukupova H, Waldauf P, Cahova M, Manak J, Matejovic M, Duska F. Allogenic faecal microbiota transplantation for antibiotic-associated diarrhoea in critically ill patients (FEBATRICE)-Study protocol for a multi-centre randomised controlled trial (phase II). _PLoS One_ 2024; **19** : e0310180 [PMID: 39729440 DOI: 10.1371/journal.pone.0310180] 
+
+44 **Doig GS** , Heighes PT, Simpson F, Sweetman EA, Davies AR. Early enteral nutrition, provided within 24 h of injury or intensive care unit admission, significantly reduces mortality in critically ill patients: a meta-analysis of randomised controlled trials. _Intensive Care Med_ 2009; **35** : 2018-2027 [PMID: 19777207 DOI: 10.1007/s00134-009-1664-4] 
+
+29 / 41 
+
+45 **Li M** , Liu K, Zheng LX, Dai YN, Sun KJ, Gao T. [Research progress on dietary fiber, intestinal microbiota, and related diseases]. _Shipin Anquan Zhiliang Jiance Xuebao_ 2021; **12** : 249-254 
+
+46 **Liu T** , Wang HF, Jiang XS, Wang YY, Wang C, Cai JZ. Early Dietary Fiber Intake in ICU Patients and Its Associations with Acute Gastrointestinal Injury: A Prospective Observational Study. _J Multidiscip Healthc_ 2026; **19** : 570464 [PMID: 41859533 DOI: 10.2147/JMDH.S570464] 
+
+47 **Fu J** , Zheng Y, Gao Y, Xu W. Dietary Fiber Intake and Gut Microbiota in Human Health. _Microorganisms_ 2022; **10** : 2507 [PMID: 36557760 DOI: 10.3390/microorganisms10122507] 
+
+48 **Makki K** , Deehan EC, Walter J, Bäckhed F. The Impact of Dietary Fiber on Gut Microbiota in Host Health and Disease. _Cell Host Microbe_ 2018; **23** : 705-715 [PMID: 29902436 DOI: 10.1016/j.chom.2018.05.012] 
+
+49 **Bagdadi B** , Alqazlane A, Alotaibi M, Alamoudi A, Baghdadi L, MohammadMahmood A, Al-Neami I, Fageehi I, Salamah M, Majrabi S. The effectiveness of probiotics or synbiotics in the prevention and treatment of diarrhea among critically ill adults: A systematic review and meta-analysis. _Clin Nutr ESPEN_ 2025; **65** : 218-226 [PMID: 39638033 DOI: 10.1016/j.clnesp.2024.11.025] 
+
+50 **Lou J** , Cui S, Huang N, Jin G, Chen C, Fan Y, Zhang C, Li J. Efficacy of probiotics or synbiotics in critically ill patients: A systematic review and meta-analysis. _Clin Nutr ESPEN_ 2024; **59** : 48-62 [PMID: 38220407 DOI: 10.1016/j.clnesp.2023.11.003] 
+
+51 **Lee ZY** , Lew CCH, Ortiz-Reyes A, Patel JJ, Wong YJ, Loh CTI, Martindale RG, Heyland DK. Benefits and harm of probiotics and synbiotics in adult critically ill patients. A systematic review and meta-analysis of randomized controlled trials with trial sequential analysis. _Clin Nutr_ 2023; **42** : 519-531 [PMID: 36857961 DOI: 10.1016/j.clnu.2023.01.019] 
+
+52 **Baik SM** , Kim M, Lee JG. Comparison of Early Enteral Nutrition Versus Early Parenteral Nutrition in Critically Ill Patients: A Systematic Review and Meta-Analysis. _Nutrients_ 2024; **17** : 10 [PMID: 39796444 DOI: 10.3390/nu17010010] 
+
+30 / 41 
+
+53 **Zhang J** , Zhu L, Li WY, Song Y. [Effects of probiotics combined with glutamine on intestinal mucosal barrier function in patients with severe acute pancreatitis]. _Zhongguo Zhongxiyi Jiehe Xiaohua Zazhi_ 2018; **26** : 293-296 
+
+54 **Yang C** , Wen J, Xia M, Wang SR. [Effects of glutamine nutritional support on intestinal mucosal barrier function and inflammatory response in patients with severe acute pancreatitis]. _Hainan Yikedaxue Xuebao_ 2017; **23** : 1896-1899 
+
+55 **Abbasi F** , Haghighat Lari MM, Khosravi GR, Mansouri E, Payandeh N, Milajerdi A. A systematic review and meta-analysis of clinical trials on the effects of glutamine supplementation on gut permeability in adults. _Amino Acids_ 2024; **56** : 60 [PMID: 39397201 DOI: 10.1007/s00726-024-03420-7] 
+
+56 **Yu B** , Chen L, Huang D. Immunomodulatory Therapy and Mortality in Patients with Sepsis: A Meta-Analysis. _Int Arch Allergy Immunol_ 2025: 1-15 [PMID: 41385455 DOI: 10.1159/000549235] 
+
+57 **Prescott HC** , Antonelli M, Alhazzani W, Møller MH, Alshamsi F, Azevedo LCP, Belley-Cote E, De Waele J, Derde L, Dionne JC, Evans L, Gershengorn HB, Hodgson CL, Honarmand K, Kesecioglu J, McIntyre L, Mer M, Nunnally ME, Oczkowski SJW, Rochwerg B, Akinola OO, Akuamoah-Boateng KA, Alberto L, Angus DC, Arabi YM, Azoulay E, Cecconi M, Convocar PF, De Pascale G, Doi K, Du B, Egi M, Elie-Turenne MC, Ferrer R, Fox-Robichaud A, French C, Freund Y, Gong MN, Hale CP, Hammond NE, Hashmi M, Heunks L, Iwashyna TJ, Jacob ST, Klompas M, Kwizera A, Leeies M, Lejnieks JD, Levy MM, Machado FR, Maia MO, Masur H, Maves RC, McGloughlin S, McPeake J, Mohr NM, Myatra SN, Ostermann M, Peake SL, Pletz MW, Roberts JA, Rosa RG, Sawyer RG, Schorr CA, Simpson SQ, Weng L, Wiersinga WJ, Rhodes A, Coopersmith CM. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026. _Crit Care Med_ 2026; **54** : 725-812 [PMID: 41869847 DOI: 10.1097/CCM.0000000000007075] 
+
+31 / 41 
+
+# **Footnotes** 
+
+**Conflict-of-interest statement:** All the authors report no relevant conflicts of interest for this article. 
+
+**AI contribution statement:** AI tools (specifically Claude, Anthropic, version claudesonnet-4-6) were used solely for linguistic refinement, structural organization assistance, and formatting of the manuscript. No AI tool was involved in the generation of research data, interpretation of results, formulation of scientific conclusions, design of figures, or selection of references. All AI-generated outputs, including language suggestions and text organization, were critically reviewed, substantively revised, and verified for accuracy by the authors. The authors take full responsibility for the accuracy, originality, and integrity of the final manuscript in accordance with ICMJE and COPE guidelines. 
+
+**Open-Access:** This article is an open access article distributed under the terms and conditions of the <u>Creative Commons Attribution-NonCommercial</u> (CC BY-NC 4.0) license. No commercial re-use. See <u>Permissions.</u> **Published by** Baishideng Publishing Group Inc. 
+
+**Peer review:** Externally peer reviewed. 
+
+**Peer-review model:** Single blind 
+
+**Specialty type:** Gastroenterology and hepatology 
+
+**Country of origin:** China 
+
+**Peer-review report’s classification** 
+
+**Scientific quality:** Grade B, Grade B 
+
+**Novelty:** Grade B, Grade C 
+
+**Creativity or innovation:** Grade B, Grade C 
+
+**Scientific significance:** Grade A, Grade B 
+
+32 / 41 
+
+**P-Reviewer:** Sun JZ, Professor, China; Zhu WJ, PhD, China **S-Editor:** Wang JJ **L-Editor:** 
+
+A **P-Editor:** 
+
+
+
+33 / 41 
+
+# **Figures and Tables** 
+
+
+
+# **Figure 1 PRISMA 2020 flow diagram - literature search and selection.** PRISMA 2020 
+
+flow diagram summarizing the literature search and study selection process. Five databases (PubMed, Web of Science, EMBASE, CNKI, Wanfang) were searched from _n_ inception to December 31, 2025. Records identified: = 3214. After removal of duplicates _n_ ( = 843), 2371 records were screened by title and abstract. Of these, 2218 were excluded as irrelevant. Full-text assessment was performed for 153 records; 113 were excluded for the following reasons: Not addressing antibiotic-related dysbiosis or intestinal failure _n n_ mechanisms ( = 48), insufficient methodological quality ( = 31), conference abstracts or _n n_ inaccessible full text ( = 22), case reports ( = 12). Forty studies were ultimately included in this narrative review. 
+
+34 / 41 
+
+
+
+
+
+**Figure 2 Mechanistic cascade of antibiotic-associated intestinal failure ＆ stage-based** 
+
+**intervention pathway.** A: Schematic representation of the “microbiota-metabolismbarrier-inflammation cascade” hypothesized to link antibiotic exposure to multiple organ dysfunction syndrome (MODS) in critically ill patients. Antibiotic exposure is associated with rapid microbial diversity loss, depletion of short-chain fatty acid (SCFA)-producing taxa, and reduced SCFA concentrations. SCFA depletion is linked to downregulation of hypoxia-inducible factor-1α and impaired transcription of tight junction proteins, leading 
+
+35 / 41 
+
+to increased intestinal barrier permeability. The disrupted barrier may allow translocation of lipopolysaccharide and microbial products, engaging pattern recognition receptors including Toll-like receptor 4, activating nuclear factor kappa B signaling, and promoting release of proinflammatory cytokines [tumor necrosis factor-α, interleukin (IL)-6, IL-1β]. Sustained innate immune activation involves polymorphonuclear leukocytes and macrophage polarization toward proinflammatory phenotypes. Microbeassociated molecular patterns and damage-associated molecular patterns further amplify the inflammatory response. These events are collectively associated with systemic inflammatory response syndrome and, in severe cases, MODS. Arrows indicate postulated directional associations based on available experimental and clinical evidence; causal relationships in humans require further validation through prospective longitudinal studies; B: Stage-based intervention pathway aligned with the mechanistic cascade depicted in Figure 2A. Five sequential pathological stages are shown, with corresponding therapeutic strategies mapped to each stage. Stage 1 (dysbiosis): Primary intervention is antibiotic stewardship program implementation to minimize microbiota disruption. Stage 2 (metabolic dysfunction/SCFA depletion): Dietary fiber supplementation and prebiotic use to support SCFA-producing bacterial taxa. Stage 3 (barrier injury): Early enteral nutrition to support epithelial renewal, mucus production, and barrier integrity. Stage 4 (inflammatory activation): Immunomodulatory strategies (low-dose corticosteroids, cytokine modulation) combined with upstream microbiota and metabolic interventions. Stage 5 (MODS): Organ support measures including hemodynamic optimization, continuous renal replacement therapy, and mechanical ventilation. The principle underlying this framework is that early upstream intervention offers greater potential for disease modification than late-stage organ support alone. This framework is proposed as a conceptual guide and requires validation in prospective clinical trials. SCFA: Short-chain fatty acid; MODS: Multiple organ dysfunction syndrome; ZO-1: Zonula occludens-1; PRR: Pattern recognition receptor; TLR4: Toll-like receptor 4; NF-κB: Nuclear factor kappa B; PMNs: Polymorphonuclear leukocytes; M1: Proinflammatory macrophages; SIRS: Systemic inflammatory response syndrome; ASP: 
+
+36 / 41 
+
+Antibiotic stewardship program; PN: Parenteral nutrition; IL-6: Interleukin-6; CRRT: Continuous renal replacement therapy; EN: Enteral nutrition; HIF-1α: Hypoxia-inducible factor-1α; LPS: Lipopolysaccharide; MAMPs: Microbe-associated molecular patterns; TNF: Tumor necrosis factor; Treg: Regulatory T cell; Th17: T helper 17. 
+
+
+
+37 / 41 
+
+**Table 1 Risk factors and quantitative effects of antibiotic exposure in critically ill patients** 
+
+|**Category**|**Risk factor**|**Metric definition**|**Effect size (OR/aHR)**|**_P_ value**|**Study design**|**Ref.**|
+|---|---|---|---|---|---|---|
+|Exposure|Elevated ASI|Per 1-unit increase|aHR = 1.14 (1.09-1.19)|< 0.001|Prospective cohort (_n_=|[5]|
+|intensity|||||422)||
+||Cumulative DOT|Per 1-day increase|OR = 1.05-1.08|< 0.01|ICU cohort|[6]|
+||Cumulative DDD|Per 10 DDD|OR = 1.12|0.02|Retrospective study|[7]|
+|Spectrum|Broad-spectrum<br>β-lactams|_Vs_<br>non-broad-|OR = 2.3-3.5|< 0.001|Multicenter cohort|[1]|
+|breadth|(carbapenems)|spectrum|||||
+||Anti-anaerobic<br>coverage<br>(metronidazole/piperacillin-<br>tazobactam)|Present_vs_absent|OR = 1.8-2.6|< 0.01|ICU microbiome study|[8]|
+|Prescribing|Combination therapy (≥ 2 agents)|_Vs_monotherapy|OR = 1.9-2.7|< 0.01|Retrospective study|[9]|
+|pattern|≥ 3 antibiotics combined|_Vs_monotherapy|OR = 3.1|< 0.001|Retrospective study|[10]|
+|Exposure|Prolonged course (> 7 days)|_Vs_≤ 7 days|OR = 2.0-2.8|< 0.01|Follow-up study|[11]|
+|duration|Repeated exposure (≥ 2 courses)|Yes_vs_no|OR = 2.5|0.003|ICU study|[12]|
+|Disease<br>severity|Elevated SOFA score|Per 1-point increase|OR = 1.12-1.18|< 0.001|Multicenter study|[1]|
+
+
+
+Data were derived from the included cohort studies and meta-analyses. Risk-stratification thresholds: Antibiotic spectrum index > 3.0 = high risk (operational threshold, no universal consensus); cumulative days of therapy > 7 days associated with sustained dysbiosis (odds ratio = 2.0-2.8); defined daily dose > 30 during admission = high cumulative burden. OR: Odds 
+
+38 / 41 
+
+ratio; aHR: Adjusted hazard ratio; ASI: Antibiotic spectrum index; DOT: Days of therapy; DDD: Defined daily dose; ICU: Intensive care unit; SOFA: Sequential Organ Failure Assessment. 
+
+
+
+39 / 41 
+
+**Table 2 Summary of multi-level clinical interventions for intestinal failure in critically ill patients** 
+
+|**Intervention**|**Primary strategy**|**Key measures**||**Primary**<br>**clinical**|**Effect size/results**|**Ref.**|
+|---|---|---|---|---|---|---|
+|**level**||||**outcomes**|||
+|Microbiota|ASP|Optimize selection,|shorten|Broad-spectrum|Use rate ↓ 20%-30%; AGI incidence|[37]|
+|||courses,<br>reduce|broad-|antibiotic use rate, AGI|↓ 15%-25%||
+|||spectrum coverage||incidence|||
+|Microbiota|Microbial<br>reconstitution|Probiotic/synbiotic||Antibiotic-associated|RR = 0.70-0.80|[49]|
+||(probiotics/synbiotics)|supplementation||diarrhea incidence|||
+|Microbiota|Microbial<br>reconstitution|FMT||CDAD success rate, 30-|Success rate 80%-90%; mortality|[42,|
+||(FMT)|||day mortality|significantly reduced|43]|
+|Metabolic|Nutritional support and|Fiber-enriched|enteral|AGI severity, butyrate-|OR = 0.82-0.86|[46]|
+||SCFA restoration|nutrition||producing<br>bacteria|||
+|||||abundance|||
+|Metabolic/bar|Early enteral nutrition|Initiated within 48 ho|urs|Bloodstream infection|OR = 0.73 (95%CI: 0.57-0.93)|[52]|
+|rier||||rate, ICU length of stay|||
+|Barrier|Barrier protection|Glutamine supplemen|tation|Intestinal permeability|Improved in high-dose, short-<br>course subgroup; no significant<br>benefit otherwise|[55]|
+
+
+
+40 / 41 
+
+Inflammatory Immunomodulation and Low-dose corticosteroids, _etc_ Mortality in sepsis RR = 0.87 (95%CI: 0.81-0.93) [56] anti-inflammatory therapy Systemic Organ support (highHemodynamic management, Short-term prognosis, Standardized implementation [57] quality evidence) mechanical ventilation acute-phase mortality improves short-term outcomes; does not address upstream dysbiosis Systemic CRRT (moderate-quality Continuous renal replacement Cytokine clearance, Some attenuation of circulating [57] evidence) therapy fluid balance mediators; effect on gut microbiota unproven ASP: Antibiotic stewardship program; AGI: Acute gastrointestinal injury; RR: Relative risk; FMT: Fecal microbiota transplantation; CDAD: _Clostridioides difficile_ -associated disease; SCFA: Short-chain fatty acid; ICU: Intensive care unit; OR: Odds ratio; CI: Confidence interval; CRRT: Continuous renal replacement therapy. 
+
+41 / 41

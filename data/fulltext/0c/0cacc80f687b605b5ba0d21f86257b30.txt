@@ -1,0 +1,543 @@
+Volume 11, Issue 8, August – 2026                                          International Journal of Innovative Science and Research Technology 
+
+ISSN No:-2456-2165                                                                                                                 https://doi.org/10.38124/ijisrt/26aug134 
+
+# **<mark>The Human Gut Microbiome: Mechanistic Insights into Obesity, Diabetes and Systemic Autoimmunity</mark>** 
+
+## <mark>Rifah Sadiq</mark><sup>1</sup> 
+
+Publication Date: 2026/08/11 
+
+**Abstract: The human microbiome, a complex of microorganisms outnumbering human cells by approximately ten to one, serves as a critical regulator of systemic health. This paper investigates the intricate relationship between microbial dysbiosis and the pathogenesis of obesity, type 2 diabetes (T2DM), and autoimmune disorders. By synthesizing recent metagenomic data and clinical findings, this review explores how the loss of microbial diversity and alterations in the** **_Firmicutes/Bacteroidetes_ ratio contribute to increased energy harvest and metabolic inflammation. Key results highlight the role of short-chain fatty acids (SCFAs), such as butyrate and propionate, in modulating insulin sensitivity and appetite regulation. Furthermore, the review examines how the 'leaky gut' phenomenon allows lipopolysaccharides (LPS) to trigger chronic systemic inflammation, driving both insulin resistance and autoimmune responses. Specific attention is given to therapeutic interventions; findings indicate that Fecal Microbiota Transplantation (FMT) can achieve up to 100% donor engraftment when combined with lifestyle changes, significantly improving glycemic markers. The study concludes that while animal models provide foundational insights, large-scale clinical trials are essential to transition toward personalized, microbiome-targeted therapies in precision medicine.** 
+
+**_Keywords:_** _Dysbiosis, SCFAs, FMT, Gut-Brain Axis._ 
+
+**How to Cite:** <mark>Rifah Sadiq</mark> (2026) <mark>The Human Gut Microbiome: Mechanistic Insights into Obesity, Diabetes and Systemic Autoimmunity.</mark> _International Journal of Innovative Science and Research Technology_ , 11(8), 122-136. https://doi.org/10.38124/ijisrt/26aug134 
+
+### **I. INTRODUCTION** 
+
+The human microbiome encompasses the diverse community of microorganisms including bacteria, fungi, and viruses and their collective genetic material, known as the metagenome, that inhabit the human body. In a healthy adult, these microbial cells outnumber human cells by a ratio of approximately ten to one (Thursby & Juge, 2017). While microbial populations exist in various anatomical niches such as the skin, lungs, and urogenital tract, the gut microbiota is the most significant in its influence on host physiology. 
+
+The gut microbiota is fundamental to maintaining homeostasis through its critical roles in digestion, immunity, and metabolism (Thursby & Juge, 2017). These microorganisms facilitate the fermentation of complex carbohydrates into short-chain fatty acids (SCFAs), synthesize essential vitamins such as B12 and K, and contribute to the metabolism of bile acids. Furthermore, the microbiome is essential for training the host immune system by providing a protective barrier against pathogens and regulating systemic inflammatory responses. 
+
+Scientific research has further elucidated the microbiome-gut-brain axis, a bidirectional communication system linking the brain and the gastrointestinal tract through neural, endocrine, immune, and humoral pathways (Rai et al., 
+
+2023). This axis underscores the role of the gut microbiome in modulating systemic communication and overall cognitive well-being. 
+
+However, the stability of this ecosystem is vulnerable to dysbiosis, a state of microbial imbalance characterized by the loss of beneficial microbiota and a decrease in diversity. Dysbiosis is now recognized as a primary driver of various chronic conditions, including obesity, type 2 diabetes, and systemic autoimmune diseases such as rheumatoid arthritis and multiple sclerosis (Van der Vossen et al., 2022; Bajinka et al., 2023; Mousa et al., 2022). 
+
+The transition from an ancestral to an industrialized lifestyle has precipitated a profound depletion of specific protective, fiber-fermenting gut bacterial taxa, resulting in a state of "microbiota insufficiency syndrome" that serves as a primary driver for the global rise in autoimmune diseases. While non-Westernized and hunter-gatherer populations maintain robust communities of complex carbohydrate degraders, industrialized cohorts have largely lost crucial symbionts such as _Treponema_ species (specifically _Treponema succinifaciens_ ), which are highly specialized in fermenting high-fiber plant materials into anti-inflammatory short-chain fatty acids (SCFAs) (Harvard Medical School, 2021; Nature Publishing Group, 2019). 
+
+IJISRT26AUG134                                                            www.ijisrt.com                                                                                           122 
+
+Volume 11, Issue 8, August – 2026                                          International Journal of Innovative Science and Research Technology 
+
+ISSN No:-2456-2165                                                                                                                 https://doi.org/10.38124/ijisrt/26aug134 
+
+Furthermore, modern Western populations exhibit a marked depletion of highly sensitive ancestral keystone species, including _Eubacterium rectale_ , _Faecalibacterium prausnitzii_ , and several unclassified lineages within the _Ruminococcaceae_ and _Lachnospiraceae_ families. Concurrently, ancient and highly co-evolved species, such as _Helicobacter pylori_ , have been systematically eradicated from the upper gastrointestinal tracts of urban populations due to improved sanitation and the widespread use of antibiotics (Gut Microbiota for Health, 2019; Medical News Today, 2025). 
+
+Mechanistically, the loss of these specific ancestral taxa deprives the human host of vital baseline molecules essential for early-life immune education. The absence of the continuous, high-volume butyrate synthesis historically provided by lost _Treponema_ and _Ruminococcaceae_ leads to a chronic reduction in the induction of colonic regulatory T cells (Tregs), causing a systematic failure in peripheral selftolerance (PMC, 2025; Nature Publishing Group, 2019). Deprived of the immunoregulatory signaling molecules provided by this ancestral microbial heritage, the modern industrialized immune system is increasingly prone to hyperreactivity, unchecked Th1/Th17 inflammatory cascades, and a weakened gut epithelial barrier. These factors directly accelerate the pathobiology of chronic conditions, including multiple sclerosis, rheumatoid arthritis, and inflammatory bowel diseases. 
+
+This paper synthesizes current findings to explore how the human microbiome influences health and disease, while considering how these microbial insights may shape future therapeutic interventions such as probiotics and fecal microbiota transplantation. 
+
+### **II. LITERATURE REVIEW** 
+
+###  _Microbiome and Obesity_ 
+
+The human gut microbiome, a complex ecosystem consisting of trillions of microorganisms, is a fundamental regulator of host metabolism and a significant factor in the pathogenesis of obesity (Van der Vossen et al., 2022). 
+
+Dysbiosis, defined as a disruption in microbial balance or a loss of diversity, is directly linked to increased adipose tissue storage, chronic inflammation, and altered metabolic signaling, all of which facilitate weight gain (Van der Vossen et al., 2022; Mousa et al., 2022). Research indicates that approximately 90% of the bacterial species in the gut belong to the _Firmicutes_ and _Bacteroidetes_ phyla, though other groups such as _Actinobacteria_ ( _Bifidobacterium_ spp.), _Proteobacteria_ , and _Verrucomicrobia_ ( _Akkermansia_ spp.) play critical roles in health (Zsálig, 2023). 
+
+A primary mechanism by which the microbiome influences obesity is through energy harvesting. Obese individuals frequently exhibit an elevated ratio of _Firmicutes_ to _Bacteroidetes_ , a shift that enhances the body's ability to extract more calories from the same quantity of food (Van der Vossen et al., 2022; Zsálig, 2023). While early mouse models and some human studies supported this ratio as a primary predictor of obesity risk, more recent metagenomic analyses and meta-analyses suggest the relationship is complex; for instance, while obese twins often show lower bacterial diversity, significant differences in the _Firmicutes_ ratio are not always present (Zsálig, 2023). 
+
+Beyond caloric extraction, gut microbiota modulates systemic appetite and hunger through the regulation of hormones such as ghrelin and leptin (Van der Vossen et al., 2022). Dysbiosis can disrupt these signaling pathways, potentially leading to overeating and impaired satiety. Furthermore, obesity is characterized by chronic, low-grade inflammation triggered by the interaction between gut bacteria and the innate immune system. Bacteria interact with intestinal cells via microbial-associated molecular patterns that bind to pattern recognition receptors (PRRs) (Van der Vossen et al., 2022). Specifically, lipopolysaccharide (LPS), a component of certain bacterial cell walls has been shown to induce inflammation and insulin resistance. High-fat or highfructose diets increase LPS-producing bacteria, which can impair leptin signaling and promote fat storage in white adipose tissue (Van der Vossen et al., 2022). Conversely, certain dietary components like pectins can block LPS from activating inflammatory receptors. 
+
+
+
+Fig 1 <mark>Mechanisms by Which the Gut Microbiota Can Influence Host Metabolism</mark> 
+
+IJISRT26AUG134                                                            www.ijisrt.com                                                                                           123 
+
+Volume 11, Issue 8, August – 2026                                          International Journal of Innovative Science and Research Technology 
+
+ISSN No:-2456-2165                                                                                                                 https://doi.org/10.38124/ijisrt/26aug134 
+
+Furthermore, short-chain fatty acids (SCFAs), primarily acetate, propionate, and butyrate, typically in a 3:1:1 ratio, are produced during the fermentation of complex carbohydrates. While SCFAs generally provide energy, regulate the gut environment, and improve insulin sensitivity, an overproduction of SCFAs, particularly propionate, has been observed in obese individuals and may contribute to increased energy intake and weight gain. 
+
+Immunological responses further drive obesity-related dysfunction. Obesity is characterized by ongoing low-level inflammation caused by the interaction between gut bacteria and pattern recognition receptors (PRRs) in epithelial and immune cells. Research by Cani et al. (2007) identified that lipopolysaccharide (LPS), a component of certain gramnegative bacteria, causes low-grade inflammation in mice, a phenomenon also observed in humans following high energy 
+
+intake. LPS triggers fat cells to produce inflammatory substances and impairs leptin signaling, which can lead to increased fat storage in white adipose tissue via the increased activity of lipoprotein lipase. Diet plays a crucial role here; while diets high in fructose or fat increase LPS-producing bacteria and cause liver inflammation, pectins can block LPS from activating these receptors. 
+
+The relationship between dietary patterns and microbial composition is evident in specific populations. The Hadza tribe of Tanzania exhibits low obesity rates due to a diverse microbiome supported by a seasonal plant-based diet. In contrast, the Inuit of the Canadian Arctic consume a diet rich in animal fats and proteins, resulting in a microbiome similar to Western populations and high rates of obesity (52.4% of men and 58% of women). 
+
+<mark>Table 1 Comparative Analysis of Dietary Patterns, Gut Microbiome Signatures, and Obesity Prevalence Across Ancestral, Industrialized, and Agricultural Populations.</mark> 
+
+
+
+Additionally, specific species like _Prevotella_ have been identified as potential biomarkers; individuals with high _Prevotella_ abundance lose significantly more weight on whole-grain wheat diets compared to those with low abundance. 
+
+To manage obesity, therapeutic strategies focus on restoring microbial balance. This includes tailored diets rich in fiber and fermented foods, as well as the use of probiotics (such as _Lactobacillus_ ) and prebiotics. Fecal microbiota transplantation (FMT) from healthy donors has also shown significant promise. In a study of 61 obese patients, repeated FMT combined with lifestyle interventions achieved 100% donor engraftment at 24 weeks, leading to increased beneficial bacteria ( _Bifidobacterium_ and _Lactobacillus_ ) and reductions in liver stiffness and LDL cholesterol. 
+
+ _Circadian Rhythm Disruption and Microbial Metabolism_ 
+
+Circadian rhythm disruption, primarily driven by sleep deprivation or shift work, triggers severe metabolic misalignment by flattening the natural diurnal oscillations of the gut microbiota and skewing microbial metabolite production to favor adipose accumulation. Under normal, 
+
+synchronized conditions, peripheral clocks and timing cues orchestrate rhythmic fluctuations in microbial communities that sequentially optimize metabolic pathways throughout a 24-hour cycle. However, when sleep-wake and eating schedules are fractured, this synchronization collapses, inducing an explicit drop in the production of short-chain fatty acids (SCFAs), particularly butyrate, acetate, and propionate (Bishehsari et al., 2020; Cedernaes et al., 2016). 
+
+The systemic consequences of this microbial flattening include an intestinal barrier compromise, where depleted butyrate levels downregulate tight junction proteins, leading to heightened gut permeability and the translocation of lipopolysaccharide (LPS) into systemic circulation (Voigt et al., 2025). This results in metabolic endotoxemia, as systemic LPS binds to Toll-like Receptor 4 (TLR4) on host adipocytes and liver cells, fueling chronic low-grade inflammation that suppresses insulin signaling via the activation of JNK and IKK pathways (Gao et al., 2025; Wang & Bass, 2026). Furthermore, disrupted appetite signaling, which are caused by reduced propionate and acetate, decreases satiety hormones like GLP-1 and PYY while upregulating ghrelin, reinforcing excessive energy intake. Simultaneously, 
+
+IJISRT26AUG134                                                            www.ijisrt.com                                                                                           124 
+
+Volume 11, Issue 8, August – 2026                                          International Journal of Innovative Science and Research Technology 
+
+ISSN No:-2456-2165                                                                                                                 https://doi.org/10.38124/ijisrt/26aug134 
+
+circadian desynchronization alters secondary bile acid conjugation and compromises colonic glutathione metabolic rhythms, downregulating host mitochondrial oxidative capacity (Teo et al., 2026; Voigt et al., 2025). Deprived of dynamic microbial signaling, the host transitions into an energy-conserving state characterized by expanded adipocyte hypertrophy and impaired glucose disposal, ultimately accelerating the progression toward obesity (Turek & Allada, 2019). 
+
+###  _Microbiome and Diabetes_ 
+
+<mark>The gut microbiome serves as a fundamental regulator in the development and progression of diabetes, where dysbiosis is directly linked to chronic inflammation, poor glucose control, and insulin resistance. A landmark study by Qin et al. (2012) demonstrated that individuals with type 2 diabetes possess a distinct gut microbiome compared to healthy cohorts, specifically characterized by a reduction in bacteria that produce beneficial short-chain fatty acids (SCFAs). This microbial imbalance can precipitate a "leaky gut" condition, where a weakened intestinal barrier allows bacteria and their toxins to enter the bloodstream, triggering the systemic inflammation and insulin resistance that elevate diabetes risk. Conversely, a diverse and balanced microbiome is essential for supporting healthy glucose metabolism and robust immune function. Consequently, researchers are investigating the use of probiotics, prebiotics, and personalized dietary interventions to improve gut health, with some studies suggesting that dietary fibers may naturally regulate blood sugar by increasing SCFA production.</mark> 
+
+Type 2 diabetes mellitus (T2DM) represents a significant global health burden; projections by Schmidt et al. (2021) suggest the disease will affect one in three adult Americans by 2050. As of 2019, approximately 463 million adults worldwide were living with diabetes, 95% of whom were diagnosed with T2DM (Ballan and Saad, 2021). The pathogenic mechanism of T2DM centers on insulin resistance, which can be either genetic or acquired. Recent medical advancements have identified specific microbial configurations that drive this insulin resistance and 
+
+inflammation (Dash and Al Bataineh, 2021). Human physiology and metabolism are deeply influenced by the interaction between diet and gut microbiota (Mokkala et al., 2021). Notably, normoglycemic individuals who are in the process of developing T2DM already exhibit a "diabeteslike" microbiota (Wang et al., 2021a, b). Furthermore, the gut microbiota is known to modulate glucose metabolism through treatments like metformin, which strengthens intestinal permeability against lipopolysaccharides, increases SCFA production, and interacts with bile acids to modulate the immune response (Lee et al., 2021). 
+
+- _Pathways of Interactions Between Gut Microbiota and T2DM_ 
+
+The microbial imbalance observed in T2DM is influenced by various factors, including excessive antibiotic use, cesarean delivery, infant feeding practices, adult diet, and psychological stressors like anxiety. This dysbiosis enables harmful bacteria to release lipopolysaccharides (LPS) within the gut, leading to inflammation and insulin resistance. LPS initiates immune responses that cause cytokine release and damage the gut's protective barrier, allowing bacteria to enter the circulation and disrupt insulin function. 
+
+The consumption of a high-fat diet further reduces beneficial SCFAs and bile acids, which are critical for insulin protection. The interaction between LPS and immune cells activates specific signaling pathways that further degrade the gut barrier, allowing harmful substances to circulate and resulting in endotoxemia. This signaling pathway is initiated when LPS binds to and activates TLR4 on innate cells such as macrophages, leading to the recruitment of adaptor molecules like MyD88 and the activation of the IKK complex. While the IKK complex typically keeps NF-kB inactive, its activation allows NF-kB to enter the nucleus and trigger inflammatory cytokine responses. Crucially, the activation of JNK and IKK via the serine phosphorylation of insulin receptor substrates (IRS) is a primary driver of early insulin resistance (Bajinka et al., 2020a, b). 
+
+
+
+<mark>Fig 2 Intestinal Flora Interrogating the Mechanisms and Pathways of Type 2 Diabetes Mellitus.</mark> 
+
+IJISRT26AUG134                                                            www.ijisrt.com                                                                                           125 
+
+Volume 11, Issue 8, August – 2026                                          International Journal of Innovative Science and Research Technology 
+
+ISSN No:-2456-2165                                                                                                                 https://doi.org/10.38124/ijisrt/26aug134 
+
+
+
+<mark>Fig 3 Gut Dysbiosis and “Leaky Gut” Resulting in Alteration in Glucose Metabolism and Cognitive Impairment.</mark> 
+
+- _Microbiome Composition in Healthy Cohorts vs. T2DM and Its Implications_ 
+
+In healthy cohorts, the gut microbiome typically maintains a balanced composition consisting of 64% _Firmicutes_ , 23% _Bacteroidetes_ , 8% _Proteobacteria_ , and 3% _Actinobacteria_ . However, this balance is significantly altered in individuals with Type 2 Diabetes Mellitus (T2DM). Research by Larsen et al. observed a distinct shift characterized by a decreased number of _Firmicutes_ , an increased number of _Bacteroidetes_ , an elevated B/F ratio, and an expansion of _Proteobacteria_ . This increased ratio is clinically significant, as it correlates with an increase in plasma glucose following a glucose load. Conversely, Sedighi et al. reported a different pattern of dysbiosis, observing an increased number of _Firmicutes_ and _Proteobacteria_ , a decreased number of _Bacteroidetes_ , and an increased F/B ratio. 
+
+These microbial shifts have profound implications for systemic health. Beneficial species such as _Akkermansia muciniphila_ and _Faecalibacterium prausnitzii_ appear to provide essential protection against the development of T2DM. _A. muciniphila_ is vital for maintaining the intestinal mucin layer and decreasing inflammation, while supplementation with _F. prausnitzii_ has been shown to improve insulin resistance and reduce systemic inflammation. Furthermore, animal studies demonstrate that supplementation with strains of _Clostridium butyrium_ can reduce both insulin resistance and inflammation. 
+
+In T2DM patients, there is often a noted increase in _Lactobacillus_ species and a decrease in _Clostridium_ species. A reduction in key taxa like _Bacteroides, Prevotella,_ and _Bifidobacterium_ is also observed, which enhances intestinal permeability—a condition often associated with the progression of metabolic disease. 
+
+- _Role of Gut Microbial Metabolites_ 
+
+Microbial metabolites serve as critical mediators in microbe-to-host signaling pathways. During the fermentation process, the gut microbiota produces various metabolites, including short-chain fatty acids (SCFAs), branch-chain amino acids, indole, imidazole, and succinate. 
+
+SCFAs, such as butyrate, possess potent antiinflammatory properties and help reduce oxidative stress. Important gut microbes, including _Clostridium, Bacteroides, Lactobacillus,_ and _Bifidobacterium_ , are responsible for modulating the synthesis and signaling of these metabolites, as well as bile acids. In T2DM, gut dysbiosis alters the production of these metabolites, leading to significant disturbances in the signaling pathways between the microbe and the host. 
+
+Bile acids, synthesized from cholesterol, possess antimicrobial properties that suppress harmful bacterial growth within the intestine. These acids interact with specific receptors, such as FXR (Farnesoid X receptor) and G-protein receptor-5 (TGR-5), to regulate metabolic processes. Their interactions are known to: 
+
+- <mark>Decrease gluconeogenesis (the production of glucose).</mark> 
+
+- <mark>Increase glycogenesis (the storage of glucose).</mark> 
+
+- <mark>Inhibit GLP-1 and promote fibroblast growth factor (FGF19).</mark> 
+
+Additionally, certain microbes like _Lactobacillus_ and _Bifidobacterium_ can increase bile salt hydrolyses, which has been linked to the stimulation of GLP-1, a hormone essential for insulin synthesis and secretion. When these microbial roles are disturbed, it creates an environment conducive to inflammation and the onset of autoimmune or metabolic diseases. 
+
+IJISRT26AUG134                                                            www.ijisrt.com                                                                                           126 
+
+Volume 11, Issue 8, August – 2026                                          International Journal of Innovative Science and Research Technology ISSN No:-2456-2165                                                                                                                 https://doi.org/10.38124/ijisrt/26aug134 
+
+
+
+<mark>Fig 4 Role of Gut Microbial Metabolite — Short-Chain Fatty Acids (SCFAs).</mark> 
+
+Blood and the central nervous system (CNS) contain various metabolic by-products originating from the microbiota, which are essential for maintaining effective gutbrain communication (Rai et al., 2023). The vagus nerve serves as a direct link between gut bacteria and brain behavior and is significantly involved in anxiety-like behavior; this has been demonstrated in mouse models with chemical colitis, where symptoms were positively modulated by the administration of the probiotic _Bifidobacterium longum_ NCC300 (Rai et al., 2023). 
+
+The function of the CNS is profoundly influenced by microbial-derived neurotransmitters, short-chain fatty acids (SCFAs), and folate, all of which are sensitive to external factors such as stress, diet, and medications that can precipitate dysbiosis (Rai et al., 2023). Cognitive impairment linked to gut dysbiosis is primarily driven by inflammatory processes; specifically, an increase in gram-negative bacteria induces low-grade gastrointestinal tract (GIT) inflammation, which damages the intestinal epithelium and results in a "leaky gut" (Rai et al., 2023). This condition facilitates an increase in systemic inflammation and oxidative stress through the translocation of pathogen-associated molecular patterns, most notably lipopolysaccharides (LPS) (Rai et al., 2023). 
+
+###  _The Gut Mycobiome in T2D Pathophysiology_ 
+
+The gut mycobiome (fungal community) drives systemic inflammation in Type 2 Diabetes (T2D) through mechanisms distinct from bacterial dysbiosis, utilizing unique cellular structures and signaling pathways that heavily influence host immune response and glucose tolerance. While bacterial dysbiosis in T2D is characterized by a loss of protective, short-chain fatty acid (SCFA)-producing taxa and an overgrowth of Gram-negative pathobionts that release lipopolysaccharide (LPS) endotoxins via Toll-like Receptor 4 (TLR4) paths, fungal dysbiosis operates largely through the 
+
+expansion of opportunistic fungal classes like _Saccharomycetes_ , specifically the genus _Candida_ . 
+
+Fungi possess distinct structural cell wall components, such as _β_ -glucans and mannans, which serve as highly potent Pathogen-Associated Molecular Patterns (PAMPs) recognized by specialized C-type lectin receptors, primarily Dectin-1 and Mincle. Upon binding, Dectin-1 initiates an intracellular signaling cascade involving spleen tyrosine kinase (Syk) and the critical adaptor protein caspase recruitment domain-containing protein 9 (CARD9). While bacterial LPS triggers MyD88-dependent NF- _κ_ B pathways to release classical cytokines like TNF- _α_ and IL-6, the fungal Dectin-1/CARD9 axis promotes the differentiation of T- helper 17 (Th17) cells and induces an influx of IL-23 and IL17. 
+
+This sustained Th17 polarization drives chronic tissue inflammation, especially within adipose tissue and the liver. Furthermore, pathogenic fungi like _Candida albicans_ can worsen metabolic endotoxemia and systemic insulin resistance by producing virulent factors like candidalysin, which directly damages the gut epithelium and allows the translocation of both bacterial and fungal debris into systemic circulation. Fungal overgrowth also skews host lipid absorption and synthesizes metabolic derivatives that directly contribute to hepatic macrosteatosis, illustrating a profound cross-kingdom disruption where fungal-specific immune activation exacerbates the baseline inflammatory damage caused by bacterial dysbiosis. 
+
+<mark>The gut virome, predominantly composed of bacteriophages, plays a key role in the progression of Multiple Sclerosis (MS) by shaping the composition and function of the gut bacterial community, which ultimately modulates central nervous system (CNS) inflammation (Meylan et al., 2022). Research indicates that patients with relapsing-remitting MS exhibit significant dysbiosis and</mark> 
+
+IJISRT26AUG134                                                            www.ijisrt.com                                                                                           127 
+
+Volume 11, Issue 8, August – 2026                                          International Journal of Innovative Science and Research Technology 
+
+ISSN No:-2456-2165                                                                                                                 https://doi.org/10.38124/ijisrt/26aug134 
+
+<mark>reduced alpha diversity within their gut virome compared to healthy individuals, marking a structural shift in viralbacterial networks (Biorxiv, 2023; ResearchGate, 2023). Specific alterations in phage populations, including shifts in the relative abundance of</mark> _<mark>Caudovirales</mark>_ <mark>(specifically families like</mark> _<mark>Siphoviridae</mark>_ <mark>,</mark> _<mark>Myoviridae</mark>_ <mark>, and</mark> _<mark>Podoviridae</mark>_ <mark>) and</mark> _<mark>Microviridae</mark>_ <mark>, drive changes in the surrounding bacterial flora through predatory lysis or lysogenic conversion (Biorxiv, 2023; ResearchGate, 2023). This phage-mediated selective pressure leads to a severe microbial imbalance, characterized by the depletion of beneficial, anti-inflammatory, and shortchain fatty acid (SCFA)-producing bacteria such as</mark> _<mark>Prevotella</mark>_ <mark>,</mark> _<mark>Faecalibacterium</mark>_ <mark>, and</mark> _<mark>Bifidobacterium</mark>_ <mark>, alongside an overgrowth of pro-inflammatory taxa like</mark> _<mark>Akkermansia muciniphila</mark>_ <mark>(Meylan et al., 2022; ResearchGate, 2026). Mechanistically, the resulting reduction in neuroprotective metabolites like butyrate and propionate weakens the integrity of both the intestinal epithelium and the blood-brain barrier (BBB), allowing immunogenic bacterial antigens and inflammatory cytokines to pass into systemic circulation (PMC, 2024; ResearchGate, 2026). Furthermore, the interaction between these phagealtered bacteria and the mucosal immune system promotes the peripheral activation, differentiation, and migration of pathogenic Th1 and Th17 cells into the CNS, where they activate resident microglia and astrocytes (PMC, 2024; ResearchGate, 2026). This cascading axis is increasingly targeted by disease-modifying therapies (DMTs); for example, treatments like fingolimod, teriflunomide, and dimethyl fumarate inadvertently suppress pro-inflammatory gut microbes, while experimental interventions like fecal microbiota transplantation (FMT) and targeted bacteriophage therapy aim to restore virome-bacteriome homeostasis to decelerate neurodegeneration (MDPI, 2020; PMC, 2024).</mark> 
+
+###  _<mark>Chronobiotic Interventions and Insulin Resistance</mark>_ 
+
+Early time-restricted eating (eTRE), the practice of aligning daily meal windows with early-day gut microbial peaks, offers a powerful, calorie-independent chronobiotic strategy to reverse insulin resistance and improve glycemic control in Type 2 Diabetes Mellitus (T2DM) (Cedernaes et al., 2016; Gao et al., 2025; Saplontai & Shibata, 2025; Velasco & Garcia, 2024; Wang & Zhao, 2026; Zalman et al., 2024). Human gut microbiota undergo natural 24-hour oscillatory cycles that regulate the time-dependent production of short-chain fatty acids (SCFAs), predominantly butyrate and propionate (Wang & Zhao, 2026). 
+
+When food intake is synchronized with these morning and early afternoon microbial peaks, elevated SCFA levels reinforce intestinal barrier integrity and activate FFAR2/3 receptors on enteroendocrine cells. This localized receptor binding stimulates the postprandial release of GLP-1 and PYY to lower nocturnal blood glucose levels and improve peripheral insulin sensitivity (Saplontai & Shibata, 2025; Wang & Zhao, 2026). Conversely, late-night nutrient intake creates severe circadian misalignment, flattening microbial oscillations, increasing gut permeability, and allowing bacterial lipopolysaccharides (LPS) to enter systemic circulation, where they trigger inflammatory cascades that 
+
+disrupt insulin receptor signaling (Velasco & Garcia, 2024; Wang & Zhao, 2026). 
+
+Clinical trials confirm that eTRE protocols (such as an 8-hour feeding window ending by mid-afternoon) significantly reduce fasting glucose, decrease glycemic variability, and restore the high-amplitude daily cycles of beneficial bacteria like _Akkermansia muciniphila_ . Extended overnight fasting enables a prominent nocturnal peak in _Akkermansia_ , which reinforces the colonic mucous barrier and prevents systemic endotoxin leakage (Gao et al., 2025; Wang & Zhao, 2026; Zalman et al., 2024). 
+
+At the molecular level, morning SCFA surges travel via the portal vein to act as systemic time cues ( _zeitgebers_ ) in the liver, where they activate PPARγ and inhibit HDACs to entrain core clock genes (BMAL1 and CLOCK) (Saplontai & Shibata, 2025; Wang & Zhao, 2026; Zalman et al., 2024). Proper BMAL1 alignment downregulates pro-inflammatory JNK and IKKβ pathways, preventing the inhibitory serine phosphorylation of Insulin Receptor Substrate-1 (IRS-1) and restoring normal tyrosine phosphorylation (Wang & Zhao, 2026; Zalman et al., 2024). This restored signaling reactivates the downstream PI3K/Akt pathway, driving glycogen synthesis and inhibiting FoxO1-mediated nocturnal gluconeogenesis to effectively rebuild systemic insulin responsiveness (Saplontai & Shibata, 2025; Wang & Zhao, 2026). 
+
+
+
+Fig 5 <mark>Gut Dysbiosis and “Leaky Gut” Resulting in Alteration in Glucose Metabolism and Cognitive Impairment.</mark> 
+
+IJISRT26AUG134                                                            www.ijisrt.com                                                                                           128 
+
+Volume 11, Issue 8, August – 2026                                          International Journal of Innovative Science and Research Technology 
+
+ISSN No:-2456-2165                                                                                                                 https://doi.org/10.38124/ijisrt/26aug134 
+
+###  _Microbiome and Autoimmune Diseases_ 
+
+The human microbiome is deeply involved in the development of autoimmune diseases, serving as a critical regulator of immune homeostasis. When the microbial balance is disrupted, the immune system may overreact and begin attacking the body’s own tissues. This dysbiosis can weaken the gut barrier, allowing harmful bacterial products to enter the bloodstream and trigger chronic systemic inflammation. Furthermore, some bacterial components exhibit molecular mimicry, resembling the body’s own proteins and tricking the immune system into attacking healthy tissue. 
+
+- _Studies Demonstrate that Specific Autoimmune Disorders are Characterized by Distinct Microbial Signatures:_ 
+
+- Mechanisms of Systemic Immune Modulation Microbial dysbiosis drives systemic autoimmune 
+
+- diseases through several complex mechanisms. Gut microbes directly interact with the host immune system by: 
+
+- <mark>Modulating host microRNAs, which affects gene expression at the post-transcriptional level.</mark> 
+
+- <mark>Producing microbial metabolites that interact with cellular receptors, such as Toll-like receptors (TLRs) and G protein-coupled receptors (GPCRs).</mark> 
+
+- <mark>Regulating crucial immune functions, including the differentiation of lymphocytes, the production of interleukins, and controlling the leakage of inflammatory molecules from the gut into systemic circulation.</mark> 
+
+###  _The Role of Dysbiosis in Type 1 Diabetes (T1D)_ 
+
+### <mark></mark> _<mark>Rheumatoid Arthritis (RA):</mark>_ 
+
+<mark>Patients with RA often exhibit an overgrowth of</mark> _<mark>Prevotella copri</mark>_ <mark>in the gut. This enrichment of</mark> _<mark>P. copri</mark>_ <mark>stimulates the differentiation of Th17 cells, leading to the upregulation of proinflammatory cytokines and systemic inflammation. Additionally, RA is associated with a shift in the balance between</mark> _<mark>Firmicutes</mark>_ <mark>and</mark> _<mark>Bacteroidetes</mark>_ <mark>and a depletion of bacteria that produce the beneficial antiinflammatory metabolite butyrate.</mark> 
+
+### <mark></mark> _<mark>Inflammatory Bowel Disease (IBD) and Colitis:</mark>_ 
+
+<mark>Dysbiosis is a primary driver of local inflammatory conditions like colitis and IBD, where patients typically have fewer beneficial bacteria, such as</mark> _<mark>Faecalibacterium prausnitzii</mark>_ <mark>.</mark> 
+
+### <mark></mark> _<mark>Multiple Sclerosis (MS):</mark>_ 
+
+<mark>The gut microbiome is connected to the brain through the gut-brain axis, which may influence the progression of neurological autoimmune diseases like MS. MS patients often exhibit altered microbiota composition, including lower abundances of</mark> _<mark>F. prausnitzii</mark>_ <mark>,</mark> _<mark>Prevotella</mark>_ <mark>, and</mark> _<mark>Bacteroides</mark>_ <mark>, alongside higher abundances of</mark> _<mark>Akkermansia muciniphila</mark>_ <mark>. Proinflammatory bacteria in the gut induce the differentiation of Th1 and Th17 cells, which can migrate to the brain and recruit more proinflammatory cells, contributing to demyelination.</mark> 
+
+### <mark></mark> _<mark>Ankylosing Spondylitis (AS):</mark>_ 
+
+<mark>Notable shifts in the gut microbiome have been observed in AS patients, specifically a reduction in</mark> _<mark>Ruminococcus</mark>_ <mark>bacteria and an increase in</mark> _<mark>Veillonella</mark>_ <mark>.</mark> 
+
+
+
+Type 1 Diabetes (T1D) is a systemic autoimmune disease fundamentally linked to microbial dysbiosis. Both preclinical and clinical T1D are frequently associated with gastrointestinal pathogenesis, such as celiac disease or increased intestinal permeability (leaky gut) potentially caused by dysbiosis. 
+
+The onset of Type 1 Diabetes (T1D) is characterized by distinct microbial shifts, specifically a marked decrease in the abundance of _Bifidobacterium_ , _Lactobacilli_ , _Bacteroides_ , _Faecalibacterium_ , and _Akkermansia_ , while other taxa such as _Fusobacterium_ become enriched. In a healthy state, these microbes perform fundamental roles in glucose metabolism: 
+
+- _<mark>Bifidobacterium</mark>_ <mark>: This genus increases glucose uptake in the heart, muscle, and liver tissues and stimulates glucagon synthesis.</mark> 
+
+- _<mark>Lactobacillus</mark>_ <mark>: These bacteria stimulate cellular receptors involved in glucose transport, promote the production of insulin receptor substrates, and actively suppress hyperglycemia.</mark> 
+
+- _<mark>Bacteroides</mark>_ <mark>and</mark> _<mark>Faecalibacterium</mark>_ <mark>: These taxa are primary producers of butyrate, which binds to G proteincoupled receptors (GPCR). This interaction activates the production of the GLP-1 hormone, a critical mediator in insulin synthesis, secretion, and sensitivity.</mark> 
+
+- _<mark>Lactobacilli</mark>_ <mark>and</mark> _<mark>Akkermansia</mark>_ <mark>: These microbes exert an inhibitory effect on the alpha-glucosidase enzyme, which prevents the rapid breakdown of complex carbohydrates and the subsequent rise in sugar levels.</mark> 
+
+- <mark>Bile Salt Hydrolyses: Both</mark> _<mark>Lactobacillus</mark>_ <mark>and</mark> _<mark>Bifidobacterium</mark>_ <mark>increase bile salt hydrolyses, further leading to the stimulation of the GLP-1 hormone.</mark> 
+
+If these integral microbial roles are disturbed through dysbiosis, systemic inflammation and autoimmune diseases may arise (Mousa et al., 2022). 
+
+IJISRT26AUG134                                                            www.ijisrt.com                                                                                           129 
+
+Volume 11, Issue 8, August – 2026                                          International Journal of Innovative Science and Research Technology ISSN No:-2456-2165                                                                                                                 https://doi.org/10.38124/ijisrt/26aug134 
+
+
+
+<mark>Fig 6 The Integral Role of the balanced Gut Microbes in Maintaining Glucose Level and Suppressing Hyperglycemia.</mark> 
+
+- _The Role of Microbiome Dysbiosis in Triggering Multiple Sclerosis (MS)_ 
+
+Multiple sclerosis (MS) is a chronic systemic autoimmune disease characterized by the demyelination of neurons, which leads to progressive neuroaxonal degeneration in the brain and spinal cord (Mousa et al., 2022). While the exact etiology remains unclear, current research suggests that both genetic predispositions and microbial factors are heavily implicated in its pathogenesis. 
+
+Patients with MS frequently exhibit an altered gut microbiota composition compared to healthy cohorts. This shift typically includes lower abundances of beneficial taxa such as _Faecalibacterium prausnitzii_ , _Prevotella_ , and _Bacteroides_ , alongside higher abundances of _Akkermansia muciniphila_ . Furthermore, pediatric MS patients demonstrate a significant reduction in SCFA-producing _Ruminococcaceae_ . 
+
+- _The Immunological Mechanisms Driving MS Involve a Delicate Balance of T-Cell Differentiation:_ 
+
+- <mark>Proinflammatory Response: An increase in proinflammatory bacteria induces the differentiation of Th1 and Th17 cells. These cells migrate to the brain and recruit additional proinflammatory cells that produce inflammatory cytokines, exacerbating demyelination.</mark> 
+
+- <mark>Anti-inflammatory Response: In contrast, a decrease in proinflammatory bacteria (or the presence of beneficial microbes) induces the differentiation of regulatory T cells (Treg). These cells produce anti-inflammatory cytokines that balance or counteract the Th1/Th17 response.</mark> 
+
+Although the exact directionality of this association remains under investigation, the relationship is recognized as complex and bidirectional, as MS-modifying drugs themselves have been shown to alter microbiota composition (Mousa et al., 2022). 
+
+
+
+Fig 7 <mark>Mechanistic T-Cell Differentiation and Migration in the Multiple Sclerosis Gut-Brain Axis.</mark> 
+
+IJISRT26AUG134                                                            www.ijisrt.com                                                                                           130 
+
+Volume 11, Issue 8, August – 2026                                          International Journal of Innovative Science and Research Technology 
+
+ISSN No:-2456-2165                                                                                                                 https://doi.org/10.38124/ijisrt/26aug134 
+
+- _The Role of Microbial Dysbiosis in Triggering Rheumatoid Arthritis (RA)_ 
+
+Rheumatoid arthritis (RA) is a systemic autoimmune disease that primarily affects the joints, although it can also impact other internal organs, leading to chronic inflammation and swelling. Research has established that the gut microbiome in RA patients is notably enriched with specific microbial taxa, most notably _Prevotella_ , _Lactobacillus_ , and segmented filamentous bacteria. Elevated levels of these specific microbes facilitate the production of proinflammatory metabolites, including serum amyloid A protein, which stimulates the production of Th1 and Th17 cells. These immune cells migrate systemically throughout the body, contributing significantly to the progression of the disease. 
+
+The genus _Prevotella_ is particularly significant in this context, as various members are implicated in a broad spectrum of inflammatory and autoimmune conditions, ranging from low-grade systemic inflammation to localized issues such as periodontitis and bacterial vaginosis. Within this genus, different species exhibit contrasting effects on host health: 
+
+- _<mark>P. histicola</mark>_ <mark>plays a protective role by upregulating tight junctions in the intestinal lining, which prevents the leakage of proinflammatory metabolites and subsequently reduces inflammation.</mark> 
+
+- _<mark>P. copri</mark>_ <mark>acts as a driver of disease by stimulating the differentiation of Th17 cells, leading to the upregulation of proinflammatory cytokine production and the onset of systemic inflammation (Scher et al., 2013).</mark> 
+
+Furthermore, individuals with RA often experience a significant shift in the balance between the two primary bacterial phyla, _Firmicutes_ and _Bacteroidetes_ , accompanied by a decrease in beneficial bacteria that produce butyrate, an anti-inflammatory substance. This microbial dysbiosis serves as a primary driver for systemic autoimmune responses by directly interacting with the immune system through the modulation of host microRNAs and the production of metabolites that interact with cellular receptors such as TLRs and GPCRs (Mousa et al., 2022). These interactions are critical in modulating immune functions, such as lymphocyte differentiation and the production of interleukins, while controlling the leakage of inflammatory molecules from the gut into the systemic circulation. 
+
+
+
+Fig 8 <mark>The Influence of</mark> _<mark>Prevotella</mark>_ <mark>Species in Preventing or Mediating RA</mark> _<mark>.</mark>_ 
+
+- _The Gut Virome and Predatory Lysis in Multiple Sclerosis (MS)_ 
+
+Recent research indicates that the gut virome, primarily composed of bacteriophages, is a fundamental regulator of central nervous system (CNS) inflammation in MS. Patients with relapsing-remitting MS exhibit significant dysbiosis and reduced alpha diversity within their gut virome, marking a structural shift in viral-bacterial networks (Biorxiv, 2023; ResearchGate, 2023). Specific alterations in phage populations, particularly shifts in the relative abundance of _Caudovirales_ (including the _Siphoviridae_ , _Myoviridae_ , and _Podoviridae_ families) and _Microviridae_ , drive changes in the surrounding bacterial flora through predatory lysis or lysogenic conversion (Biorxiv, 2023; ResearchGate, 2023). 
+
+This phage-mediated selective pressure precipitates a severe microbial imbalance characterized by the depletion of beneficial, anti-inflammatory, and SCFA-producing bacteria such as _Prevotella_ , _Faecalibacterium_ , and _Bifidobacterium_ (Meylan et al., 2022; ResearchGate, 2026). Conversely, this process allows for the overgrowth of pro-inflammatory taxa like _Akkermansia muciniphila_ , which can weaken the integrity of both the intestinal barrier and the blood-brain barrier (BBB), allowing immunogenic bacterial antigens and inflammatory cytokines into systemic circulation (PMC, 2024; ResearchGate, 2026). This promotes the peripheral activation, differentiation, and migration of pathogenic Th1 and Th17 cells into the CNS (PMC, 2024; ResearchGate, 2026). 
+
+IJISRT26AUG134                                                            www.ijisrt.com                                                                                           131 
+
+Volume 11, Issue 8, August – 2026                                          International Journal of Innovative Science and Research Technology 
+
+ISSN No:-2456-2165                                                                                                                 https://doi.org/10.38124/ijisrt/26aug134 
+
+###  _Mechanistic Role of Postbiotics: Indoles and Urolithin A_ 
+
+Beyond live microbes, the production of postbiotics, metabolic by-products such as tryptophan-derived indole derivatives (e.g., indole-3-propionic acid [IPA], indole-3aldehyde [IAld], and indole-lactate [ILA]) and urolithin A (UA), plays a critical role in neuroprotection (MDPI, 2025; PMC, 2024). These small lipophilic molecules are capable of crossing the blood-brain barrier via passive diffusion or organic anion transport mechanisms to interact directly with glial cells and infiltrating immune populations (Wiley Online Library, 2025). Mechanistically, these postbiotics act as potent exogenous ligands for the Aryl Hydrocarbon Receptor (AhR) (PMC, 2021). Activation of the AhR pathway within peripheral and central antigen-presenting cells suppresses major histocompatibility complex class II (MHC-II), CD80, and CD86 expression, while blocking STAT3 signaling in CD4+ T cells (PMC, 2021). This suppresses the differentiation of naive T cells into pathogenic Th17 lineages and halts the secretion of pro-inflammatory cytokines like IL17, IL-6, and TNF-α (MDPI, 2025; PMC, 2021). Furthermore, postbiotics like urolithin A and indole-lactate promote mitochondrial homeostasis, stimulate mitophagy, and encourage remyelination within damaged oligodendrocytes and oligodendrocyte precursor cells (OPCs) (PMC, 2024; ResearchGate, 2026). 
+
+###  _Secondary Bile Acids (SBAs) and Immune Tolerance_ 
+
+In general autoimmunity, microbial-derived secondary bile acids (SBAs), synthesized by commensal bacteria encoding bile acid inducible ( _bai_ ) gene clusters, serve as essential chemical signaling vectors for maintaining immune tolerance (Cell Press, 2025; Frontiers Media, 2026). Structural derivatives such as isoallolithocholic acid (isoalloLCA) bind directly to the nuclear hormone receptor NR4A1 in naive CD4+ T cells (PubMed Central, 2022). This interaction induces mitochondrial ROS and facilitates open histone acetylation at the promoter region and conserved noncoding sequence 1 (CNS1) enhancer locus of the _Foxp3_ gene, driving and stabilizing Foxp3+ regulatory T cell (Treg) lineage commitment crucial for preventing host tissue autoaggression (MDPI, 2023; PubMed Central, 2022). Concurrently, SBAs like 3-oxolithocholic acid (3-oxoLCA) act as specific antagonists against RORγt, effectively blocking the development of autoaggressive Th17 cells and depressing the transcription of pathogenic IL-17A and IL-17F cytokines (PubMed Central, 2020). A deficit in these metabolites, caused by dysbiosis and the loss of _bai_ geneencoding bacterial strains, compromises systemic Treg stability and fuels progressive tissue destruction in diseases like rheumatoid arthritis (RA), inflammatory bowel disease (IBD), and multiple sclerosis (MS) (Cell Press, 2025; PubMed, 2025). 
+
+###  _Therapeutic Potential_ 
+
+The human microbiome exerts a remarkably powerful influence on human health, playing an essential role in metabolism, immunity, and overall well-being. Consequently, therapies such as probiotics, prebiotics, and fecal microbiota transplantation (FMT) are being extensively 
+
+studied not only for gut-related diseases but also for systemic conditions including obesity, diabetes, skin disorders, and even certain cancers. For example, FMT has already been successfully utilized to treat _Clostridium difficile_ infections, a dangerous bacterial illness. Probiotics serve to replenish beneficial microbes, while prebiotics provide the specific nutrients needed for these microbes to thrive. Furthermore, scientists are investigating postbiotics, which are the chemical products synthesized by bacteria,such as shortchain fatty acids (SCFAs), that offer direct health benefits. In the future, personalized medicine may become a reality, allowing for treatments to be designed based on an individual’s unique microbial profile. While microbiomebased therapies are still emerging, they have the potential to transform healthcare by offering safer and more natural interventions for chronic diseases. 
+
+Fecal microbiota transplantation (FMT) is a therapeutic approach that involves transferring gut bacteria from a healthy donor to a patient to restore microbial balance. Recent research, summarized by Vassallo (2025), indicates that FMT can influence both type 1 and type 2 diabetes by improving gut microbiota composition and regulating immune responses. 
+
+In Type 1 Diabetes (T1D), FMT has been reported to preserve beta-cell function, enhance regulatory T-cell activity, and reduce inflammatory markers such as IL-17A. Clinical cases further demonstrate that FMT can improve fasting and postprandial blood glucose levels, as well as HbA1c, in newly diagnosed patients. 
+
+In Type 2 Diabetes (T2DM), a significant study involving 61 obese patients reported that repeated FMT significantly increased the engraftment of healthy donor microbiota (Vassallo, 2025). By week 24 of the study, the following engraftment outcomes were observed: 
+
+- 100% of patients receiving FMT combined with lifestyle intervention achieved ≥20% donor bacteria engraftment. 
+
+- 88.2% of patients receiving FMT alone achieved this level of engraftment. 
+
+- 22% of the control group achieved ≥20% engraftment. 
+
+Patients who underwent FMT showed measurable increases in beneficial bacteria, such as _Bifidobacterium_ and _Lactobacillus_ , alongside significant reductions in liver stiffness and LDL cholesterol. Some studies also reported notable improvements in fasting blood glucose, HbA1c, and overall weight.The outcomes of FMT, as illustrated in patient data, suggest that the procedure can effectively restore microbial balance and improve clinical outcomes in conditions linked to dysbiosis. While current research is promising, more large-scale and long-term clinical trials are necessary to confirm the effectiveness and safety of these treatments. Nevertheless, the integration of these therapies may define the future of managing chronic metabolic and autoimmune diseases. 
+
+IJISRT26AUG134                                                            www.ijisrt.com                                                                                           132 
+
+Volume 11, Issue 8, August – 2026                                          International Journal of Innovative Science and Research Technology ISSN No:-2456-2165                                                                                                                 https://doi.org/10.38124/ijisrt/26aug134 
+
+<mark>Table 2 FMT Engraftment Outcomes in Type 2 Diabetes Patients (Week 24).</mark> 
+
+
+
+While Fecal Microbiota Transplantation (FMT) has shown success in improving glycemic markers, its efficacy in treating metabolic syndrome is often limited by a lack of donor-recipient compatibility (Cureus, 2025; WJGD, 2022). Current limitations suggest that FMT success rates are heavily dictated by ethnic-specific gut signatures, baseline microbial ecology, long-term dietary adaptations, and hostimmune co-evolution across human populations (MDPI, 2026; PMC, 2024). 
+
+###  _The Case for Precision FMT_ 
+
+The biological distance between a donor’s microbial ecosystem and a recipient’s socio-dietary substrate is a primary predictor of engraftment success (PMC, 2022; PMC, 2024). For example, if a lean donor’s microbiota is dominated by fiber-fermenting _Prevotella_ (common in non-Westernized diets) but is transplanted into a recipient whose gut is adapted to a Western, fat-rich diet dominated by _Bacteroides_ , the donor taxa may lack the metabolic machinery required to colonize the host gut (PMC, 2024). This mismatch prevents the anticipated post-procedural improvements in insulin sensitivity, HDL cholesterol, and HbA1c levels (ResearchGate, 2023; WJGD, 2022). Furthermore, these distinct ethnic signatures govern how the recipient's mucosal immune system reads donor-derived pathogen-associated molecular patterns (PAMPs). Incompatible donor-recipient pairing can trigger local inflammatory defense pathways rather than promoting metabolic homeostasis, directly stalling the generation of short-chain fatty acids (SCFAs) like butyrate needed to downregulate low-grade systemic inflammation and repair gut-barrier permeability (MDPI, 2026; PMC, 2022). Moving toward "Precision FMT" involves matching donors and recipients based on populationlevel microbial profiles and geographical backgrounds to ensure predictable metabolic benefits (MDPI, 2026; PMC, 2024). 
+
+### **III. LIMITATIONS AND FUTURE DIRECTIONS** 
+
+While research into the human microbiome has achieved significant progress over the years, several critical limitations remain. A primary challenge is that many current studies are based on small sample sizes or utilize animal models, which makes it difficult to fully understand and establish direct cause-and-effect relationships in human subjects. Furthermore, results can vary significantly between individuals due to the complex interplay of genetics, diet, and environmental factors. To confirm the clinical effectiveness of treatments such as probiotics and fecal microbiota transplantation (FMT), more large-scale and long-term clinical trials are necessary (Vassallo, 2025). Future research is also expected to focus on personalized microbiome-based medicine, where therapies are specifically engineered according to each person’s unique microbial profile to improve treatment outcomes. 
+
+### **IV. CONCLUSION** 
+
+The human microbiome plays a fundamental role in maintaining host health by supporting digestion, metabolism, and immunity (Thursby & Juge, 2017). It is responsible not only for breaking down complex dietary components and producing essential vitamins but also for training the immune system to recognize and combat harmful pathogens. When the stability of these microorganisms is disrupted, it can lead to serious and chronic health problems.Extensive research has demonstrated that the gut microbiome is intrinsically connected to the development of obesity, diabetes, and autoimmune diseases, proving that these microbes exert a much larger impact on human physiology than was once believed (Van der Vossen et al., 2022; Bajinka et al., 2023; Mousa et al., 2022). For example, differences in the types of gut bacteria can fundamentally alter how food is processed, how fat is stored, and how the immune system reacts to 
+
+IJISRT26AUG134                                                            www.ijisrt.com                                                                                           133 
+
+Volume 11, Issue 8, August – 2026                                          International Journal of Innovative Science and Research Technology 
+
+ISSN No:-2456-2165                                                                                                                 https://doi.org/10.38124/ijisrt/26aug134 
+
+internal and external triggers. Looking forward, treatments including probiotics, prebiotics, and microbiome transplants (FMT) may be increasingly used to restore microbial balance and prevent the onset of disease (Vassallo, 2025). Ultimately, understanding and protecting the human microbiome represents one of the most important steps toward improving overall health and advancing modern medicine. 
+
+- [11]. Bishehsari, F., Voigt, R. M., & Keshavarzian, A. (2020). Disrupted diurnal oscillation of gut-derived short chain fatty acids: A mechanism linking circadian misalignment to metabolic syndrome. _Sleep Medicine_ , 72, 114-122. 
+
+- [12]. Cedernaes, J., Benedict, C., & Schiöth, H. B. (2016). Gut microbiota and glucometabolic alterations in response to recurrent partial sleep deprivation in normal-weight young individuals. _Molecular Metabolism_ , 5(12), 1175-1186. 
+
+### **REFERENCES** 
+
+   - [13]. Cell Press. (2025). Microbiota-produced immune regulatory bile acid metabolites prevent central nervous system autoimmunity. _Cell Reports Medicine_ , 6(3), 100101. 
+
+- [1]. Recent insights into the role of microbiome in the pathogenesis of obesity. Van der Vossen, E. W. J., et al. (2022). Recent insights into the role of microbiome in the pathogenesis of obesity. _Therapeutic Advances in Gastroenterology, 15_ , 17562848221115320. DOI: https://doi.org/10.1177/17562848221115320 
+
+   - [14]. Chen, Y., Zhang, X., & Wang, L. (2025). Gut mycobiome in cardiometabolic disease progression. _Frontiers in Microbiology_ , 16, 1659654. 
+
+- [2]. A review of the relationship between gut microbiome and obesity. Zsálig, D. (2023). A review of the relationship between gut microbiome and obesity. _Applied Sciences, 13_ (1), DOI: https://doi.org/10.3390/app13010610 
+
+   - [15]. Cureus. (2025). Fecal Microbiota Transplantation as an Alternative Method in the Treatment of Obesity. _Cureus_ , 17(1), e310028. 
+
+   - [16]. Frontiers Media. (2026). Microbial transformation of secondary bile acids: Roles in gut microbial ecology and immune function with an emphasis on autoimmune disorders. _Frontiers in Immunology_ , 17, 1769792. 
+
+- [3]. The gut microbiota pathway mechanisms of diabetes. Bajinka, O., Tan, Y., Darboe, A., Ighaede-Edwards, I. G., & Abdelhalim, K. A. (2023). The gut microbiota pathway mechanisms of diabetes. _AMB Express, 13_ , 16. DOI:  https://doi.org/10.1186/s13568-023-015203 
+
+   - [17]. Gao, T., Sun, Y., & Wang, J. (2025). A systematic review of shift work and gut microbiota dysbiosis: Implications for metabolic syndrome. _Nutrients_ , 17(17), 2894. 
+
+- [4]. The microbiota–gut–brain axis and diabetic cognitive impairment: A memorable journey. Rai, S., Souparnika, S., Devang, N., & Alva, P. (2023). The microbiota–gut–brain axis and diabetic cognitive impairment: A memorable journey. _Clinical Diabetology_ .                           DOI: https://doi.org/10.5603/DK.a2023.0025 
+
+   - [18]. Gao, T., Sun, Y., & Wang, J. (2025). Chrononutrition and energy balance: How meal timing and frequency interact with circadian rhythms to influence metabolic health. _Nutrients_ , 17(13), 2135. 
+
+   - [19]. Gut Microbiota for Health. (2019). _The impact of industrialization on the gut microbiota: Major triggers and what we can do to improve health_ . Gut Microbiota for Health Hub. 
+
+- [5]. Microbial dysbiosis in the gut drives systemic autoimmune diseases. Mousa, W. K., Chehadeh, F., & Husband, S. (2022). Microbial dysbiosis in the gut drives systemic autoimmune diseases. _Frontiers in Immunology, 13_ , 906258 DOI: https://doi.org/10.3389/fimmu.2022.906258 
+
+   - [20]. Harvard Medical School. (2021). _The guts of our ancestors_ . Harvard Medical School News. 
+
+   - [21]. Huang, W., & Li, C. (2024). Role of CARD9 in celland organ-specific immune responses in various infections. _International Journal of Molecular Sciences_ , 25(5), 2598. 
+
+- [6]. The role of fecal microbiota transplantation in diabetes. Vassallo, G. A. (2025). The role of fecal infections. microbiota transplantation in diabetes. _Acta Sciences_ , 25(5), 2598. _Diabetologica_ .                                                                                                                            [22]. DOI:  https://doi.org/10.1007/s00592-025-02508-0 
+
+   - [22]. Jayasinghe, T. N., & Williams, S. (2020). Gut mycobiomes are altered in people with type 2 diabetes. _BMC Microbiology_ , 20(1), 345-353. 
+
+- [7]. Introduction to the Human Gut Microbiota Thursby, E., & Juge, N. (2017). Introduction to the human gut [23]. microbiota. _Biochemical Journal, 474_ (11), 1823– 1836.                                                                                                                            markers. DOI:  https://doi.org/10.1042/BCJ20160510 [24]. 
+
+   - [23]. Karim, A., & Roberts, J. (2024). Changes in the type 2 diabetes gut mycobiome associate with metabolic markers. _mBio_ , 15(3), e00169-24. 
+
+   - [24]. Liu, S., & Zhao, Y. (2026). Gut mycobiome in metabolic diseases: Mechanisms and clinical implication. _Journal of Advanced Research_ , 58, 112125. 
+
+- [8]. Al-Mansoori, L., Al-Jaber, H., & Al-Thani, A. (2025). TNF-α/NF-κB mediated upregulation of Dectin-1 in metabolic inflammation. _Journal of Translational Medicine_ , 23(1), 630-639. 
+
+   - [25]. MDPI. (2020). The Microbiome as a Therapeutic Target for Multiple Sclerosis. _Nutrients/Biomedicines_ , 8(3), 33. 
+
+- [9]. Bajinka, O., Tan, Y., Darboe, A., Ighaede-Edwards, I. G., & Abdelhalim, K. A. (2023). The gut microbiota pathway mechanisms of diabetes. _AMB Express_ , 13, 16. 
+
+   - [26]. MDPI. (2023). Gut microbial-derived metabolites as immune modulators of T helper 17 and regulatory T cells. _International Journal of Molecular Sciences_ , 24(2), 1806. 
+
+- [10]. Biorxiv. (2023). _Insight into the gut virome in patients with multiple sclerosis_ . bioRxiv preprint. 
+
+IJISRT26AUG134                                                            www.ijisrt.com                                                                                           134 
+
+Volume 11, Issue 8, August – 2026                                          International Journal of Innovative Science and Research Technology 
+
+ISSN No:-2456-2165                                                                                                                 https://doi.org/10.38124/ijisrt/26aug134 
+
+- [27]. MDPI. (2026). Gut Microbiota in Metabolic Syndrome: Differences in Microbial Signatures and Therapeutic Implications. _Medicina_ , 62(8), 1435. 
+
+- [28]. Medical News Today. (2025). _Global data show why gut microbiomes in industrialized regions look increasingly alike_ . News Medical Life Sciences. 
+
+- [29]. Meylan, F., et al. (2022). The gut virome in autoimmune diseases: Progress and prospects. _Frontiers in Immunology_ , 13, 915234. 
+
+- [30]. Mousa, W. K., Chehadeh, F., & Husband, S. (2022). Microbial dysbiosis in the gut drives systemic autoimmune diseases. _Frontiers in Immunology_ , 13, 906258. 
+
+- [31]. Nature Publishing Group. (2019). The ancestral and industrialized gut microbiota and implications for human health. _Nature Reviews Microbiology_ , 17(8), 523–530. 
+
+- [32]. PMC. (2022). Human gut microbiome across different lifestyles. _Frontiers in Cellular and Infection Microbiology_ , 12, 908726. 
+
+- [33]. PMC. (2022). The interplay of gut microbiota between donors and recipients determines the efficacy of fecal microbiota transplantation. _npj Biofilms and Microbiomes_ , 8, 56. 
+
+- [34]. PMC. (2022). What are the consequences of the disappearing human microbiota? _Current Opinion in Biotechnology_ , 73, 102554. 
+
+- [35]. PMC. (2024). Ethnic variations in metabolic syndrome components and their associations with the gut microbiome. _Scientific Reports_ , 14, 6712. 
+
+- [36]. PMC. (2024). Impact of Disease-Modifying Therapies on Gut–Brain Axis in Multiple Sclerosis. _International Journal of Molecular Sciences_ , 25(3), 10818907. 
+
+- [37]. PMC. (2024). Recipient microbiome-related features predicting metabolic outcomes after fecal microbiota transplantation. _Nature Communications_ , 15, 3612. 
+
+- [38]. PMC. (2024). Restoring the multiple sclerosis associated imbalance of gut indole lactate corrects metabolic and inflammatory dysfunction. _Nature Communications_ , 15, 9123. 
+
+- [39]. PMC. (2025). The role of gut microbiota in autoimmune disease progression and immune modulation. _Frontiers in Microbiomes_ , 4, 1553243. 
+
+- [40]. PubMed. (2025). Gut microbiota-derived metabolites modulate Treg/Th17 balance: Novel therapeutic targets in autoimmune diseases. _PubMed Central / Reference Reviews_ , 41, 41293163. 
+
+- [41]. PubMed Central. (2020). Bile acid metabolites control Th17 and Treg cell differentiation. _Nature_ , 577(7790), 410–415. 
+
+- [42]. PubMed Central. (2022). A bacterial bile acid metabolite modulates Treg activity through the nuclear hormone receptor NR4A1. _Cell Host & Microbe_ , 29(9), 1366–1377. 
+
+- [43]. Rai, S., Souparnika, S., Devang, N., & Alva, P. (2023). The microbiota–gut–brain axis and diabetic cognitive impairment: A memorable journey. _Clinical Diabetology_ . 
+
+- [44]. ResearchGate. (2023). Effects of fecal microbiota transplantation in metabolic syndrome: A meta- 
+
+   - analysis of randomized controlled trials. _Diabetes Research and Clinical Practice_ , 202, 110795. 
+
+- [45]. ResearchGate. (2023). _Insight into the gut virome in patients with multiple sclerosis_ . ResearchGate Repository. 
+
+- [46]. ResearchGate. (2026). _Modulating the Gut Microbiome as a Therapeutic Approach in Multiple Sclerosis: Implications for Gut-Brain Interactions and Immune Pathways_ . ResearchGate Narrative Review. 
+
+- [47]. ResearchGate. (2026). The gut–myelin axis: Microbial metabolites in oligodendrocyte biology and remyelination. _Preprints_ , 202602, 1855. 
+
+- [48]. Saplontai, M., & Shibata, S. (2025). Understanding the interplay between circadian rhythms and nutrient timing: Implications for type 2 diabetes pathobiology. _Journal of Biological Rhythms and Chrononutrition_ , 14(2), 145-158. 
+
+- [49]. Teo, S. M., Inouye, M., & Johnstone, L. (2026). Gut microbiota-regulated glutathione metabolic rhythms govern host systemic and colonic inflammatory oscillations independently of the core molecular clock. _Gut Microbes_ , 18(1), 2670048. 
+
+- [50]. Thursby, E., & Juge, N. (2017). Introduction to the human gut microbiota. _Biochemical Journal_ , 474(11), 1823–1836. 
+
+- [51]. Turek, F. W., & Allada, R. (2019). The effect of circadian and sleep disruptions on obesity risk. _Nature Reviews Endocrinology_ , 15(5), 257-268. 
+
+- [52]. Van der Vossen, E. W. J., et al. (2022). Recent insights into the role of microbiome in the pathogenesis of obesity. _Therapeutic Advances in Gastroenterology_ , 15, 17562848221115320. 
+
+- [53]. Vassallo, G. A. (2025). The role of fecal microbiota transplantation in diabetes. _Acta Diabetologica_ . 
+
+- [54]. Velasco, M., & Garcia, L. (2024). Chrononutrition in type 2 diabetes mellitus and obesity: A narrative review of meal synchronization. _Nutrición Hospitalaria_ , 41(1), 88-97. 
+
+- [55]. Voigt, R. M., Forsyth, C. B., & Green, S. J. (2025). Shift work, gut dysbiosis, and circadian misalignment: Mechanistic links to obesity and metabolic tissue dysfunction. _Chronobiology International_ , 42(3), 312327. 
+
+- [56]. Wang, H., & Sun, J. (2023). Abnormal proliferation of gut mycobiota contributes to the aggravation of type 2 diabetes. _Biomedicine & Pharmacotherapy_ , 162, 114639. 
+
+- [57]. Wang, L., & Zhao, Y. (2026). Circadian rhythms of gut microbiota modulate nocturnal blood glucose control and insulin sensitivity in T2DM. _Frontiers in Microbiology_ , 17, 1834999. 
+
+- [58]. Wang, Y., & Bass, J. (2026). Circadian rhythm disruption, sleep disorders, and their role in obesitylinked diabetes: Impacts on cellular and mitochondrial handling. _Journal of Clinical Investigation_ , 136(4), e40124. 
+
+- [59]. Wiley Online Library. (2025). The role of gut microbiota‐derived metabolites in neurological disorders. _Neurology and Clinical Neuroscience_ , 13(2), 70001. 
+
+IJISRT26AUG134                                                            www.ijisrt.com                                                                                           135 
+
+Volume 11, Issue 8, August – 2026                                          International Journal of Innovative Science and Research Technology 
+
+ISSN No:-2456-2165                                                                                                                 https://doi.org/10.38124/ijisrt/26aug134 
+
+- [60]. WJGD. (2022). Fecal microbiota transplantation in the metabolic diseases: Progress and pitfalls. _World Journal of Gastroenterology_ , 28(23), 2546–2558. 
+
+- [61]. Zalman, R., Clock, O., & Gen, M. (2024). Interaction between early meals (big-breakfast diet), clock genes, and gut microbiota oscillation in the management of type 2 diabetes. _International Journal of Molecular Sciences_ , 25(22), 12355. 
+
+- [62]. Zhang, Y., & Wu, X. (2025). The gut microbiome and diabetes pathobiology. _Research Journal of Pharmacology and Pharmacodynamics_ , 17(4), 211219. 
+
+- [63]. Zsálig, D. (2023). A review of the relationship between gut microbiome and obesity. _Applied Sciences_ , 13(1), 610. 
+
+- _List of Sources_ 
+
+         - <mark>13-906258-HTML/image_m/fimmu-13-906258g001.jpg</mark> 
+
+      - [71]. <mark>Gut-Brain T-Cell Signaling in MS Figure Title: Mechanistic T-Cell Differentiation and Migration in the Multiple Sclerosis Gut-Brain Axis. URL: https://images-</mark> 
+
+         - <mark>provider.frontiersin.org/api/ipx/w=480&f=webp/https ://www.frontiersin.org/files/Articles/906258/fimmu13-906258-HTML/image_m/fimmu-13-906258g003.jpg</mark> 
+
+      - [72]. Role of _<mark>Prevotella</mark>_ in RA Mediation <mark>Figure Title: The influence of Prevotella species in preventing or mediating RA. URL: https://imagesprovider.frontiersin.org/api/ipx/w=480&f=webp/https ://www.frontiersin.org/files/Articles/906258/fimmu13-906258-HTML/image_m/fimmu-13-906258g003.jpg</mark> 
+
+- [64]. <mark>Gut Microbiota and Metabolic Regulation Figure Title: Mechanisms by which the gut microbiota can influence host metabolism. URL:</mark> https://journals.sagepub.com/cms/10.1177/17562848 221115320/asset/c039b47a-8c15-4fe6-8b6a- 
+
+   - 07e2c2b400f5/assets/images/large/10.1177_1756284 8221115320-fig1.jpg 
+
+- [65]. <mark>Variations in Diet, Microbiota, and Obesity Prevalence. Figure Title: Comparative Analysis of Dietary Patterns, Gut Microbiome Signatures, and Obesity Prevalence Across Ancestral, Industrialized, and Agricultural Populations. URL: https://pub.mdpires.com/img/table.png</mark> 
+
+- [66]. <mark>Gut Microbiota and T2DM Pathways Figure Title: Intestinal flora interrogating the mechanisms and pathways of Type 2 Diabetes Mellitus. URL: https://media.springernature.com/lw685/springerstatic/image/art%3A10.1186%2Fs13568-023-015203/MediaObjects/13568_2023_1520_Fig1_HTML.png</mark> 
+
+<mark>?as=webp</mark> 
+
+- [67]. <mark>Gut-Brain Axis and Metabolic Dysfunction Figure Title: Gut Dysbiosis and “Leaky Gut” Resulting in Alteration in Glucose Metabolism and Cognitive Impairment. URL:https://journals.viamedica.pl/clinical_diabetolog y/article/viewFile/94387/73384/398044</mark> 
+
+[68]. <mark>Role of Microbial SCFAs Figure Title: Role of Gut Microbial Metabolite — Short-Chain Fatty Acids (SCFAs). URL:https://journals.viamedica.pl/clinical_diabetolog y/article/viewFile/94387/73384/398045</mark> 
+
+- [69]. <mark>Gut-Brain Axis and Metabolic Dysfunction Figure Title: Gut Dysbiosis and “Leaky Gut” Resulting in Alteration in Glucose Metabolism and Cognitive Impairment. URL: https://ars.elscdn.com/content/image/1-s2.0-S1756464623005157gr1.jpg</mark> 
+
+- [70]. <mark>Microbial Regulation of Glucose Homeostasis Figure Title:The integral role of the balanced gut microbes in maintaining glucose level and suppressing hyperglycemia. URL: https://imagesprovider.frontiersin.org/api/ipx/w=480&f=webp/https ://www.frontiersin.org/files/Articles/906258/fimmu-</mark> 
+
+IJISRT26AUG134                                                            www.ijisrt.com                                                                                           136

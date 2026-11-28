@@ -12930,7 +12930,7 @@
       "unpaywall",
       "openaire"
     ],
-    "exhausted_at": "2026-07-12T18:10:00.531373"
+    "exhausted_at": "2026-11-28T17:08:28.691618"
   },
   "1c98606eeeeb9faac37dec0033e4e3f2": {
     "status": "exhausted",
@@ -16914,6 +16914,475 @@
   "5afc0db7d31f3dbf1bfd867f039506db": {
     "status": "success",
     "fetch_source": "unpaywall_web",
+    "fetch_tier": 2
+  },
+  "e5ce49e3cfc00125438428718595a7b5": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "82d993abfd62c1ff4143a1dd3478d936": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "787a39fe88338efafc0aaa4dca19eaa8": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "9d3ce0915419019d4eb4b6dcc3cada68": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "fdda46f6f5fbe7e9fecd64f21d22aa8b": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "a1a838de3d2a9d3d6e4cc15350bce36c": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "e50de2c789fbd16957b651004588567e": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "6125b8e02b098ca64a3c6932474b8ad0": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "2ee62cf97ffa716c82814bb1a3358cac": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "1a78623ae0c13035c9c294cdc2a17915": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "a9d6880895a940a9f641abf0b010db99": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "0d5b8480e730575d33e17d92e858c71b": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "a5fb426d9e2ce3827313eabd806c8fcd": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "e981f6ad95cb8370a14a65f070be0b97": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "4ff8d1392055e73eab363a3e5abc28fc": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "5ff1a7c806882d8c76f8d0c4460dff08": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "484a27d1f798fd1d8a7e72b57e3f0536": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "0948d70603c476d424e1191406ed330b": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "9a8ef9a8f648b2d27e8f49af414cba45": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "2a8a02a5b8dbf28bf38cd64f1f32dc0e": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "d019cb6e04687c12362468228fe9f0bf": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "4043d16aca1cac0ca1a7d95a86cb321a": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "ea994d5e0e8b317cf5510f634c81c9ac": {
+    "status": "success",
+    "fetch_source": "pmc_enricher",
+    "fetch_tier": 1
+  },
+  "20a0852a1cbb197d61561bfc7fec9157": {
+    "status": "exhausted",
+    "fetch_source": "abstract_only",
+    "tried": [],
+    "exhausted_at": "2026-11-28T17:08:07.692103"
+  },
+  "9926e143d701c495824ddb67ac8b9ca4": {
+    "status": "exhausted",
+    "fetch_source": "abstract_only",
+    "tried": [],
+    "exhausted_at": "2026-11-28T17:08:07.703254"
+  },
+  "b024174829c1c9cef6a19101632932e9": {
+    "status": "success",
+    "fetch_source": "ncbi_abstract",
+    "fetch_tier": 3
+  },
+  "26a63fbc564bb4458e9c1b680ba6a0ee": {
+    "status": "success",
+    "fetch_source": "ncbi_abstract",
+    "fetch_tier": 3
+  },
+  "c012a68e07b412dda3a992f3e3d7c2dc": {
+    "status": "success",
+    "fetch_source": "pdf",
+    "fetch_tier": 2
+  },
+  "a6804db37bb1060d8e56de8592c18001": {
+    "status": "success",
+    "fetch_source": "unpaywall_web",
+    "fetch_tier": 2
+  },
+  "24dc115bfde20c917cbdea3143029d6d": {
+    "status": "success",
+    "fetch_source": "ncbi_pmc",
+    "fetch_tier": 1
+  },
+  "831ae21e43fe02cb7afb6191195f5f2c": {
+    "status": "exhausted",
+    "fetch_source": "abstract_only",
+    "tried": [
+      "unpaywall",
+      "openaire"
+    ],
+    "exhausted_at": "2026-11-28T17:08:23.215242"
+  },
+  "850e54999c7068904601e7d1d19a39e2": {
+    "status": "exhausted",
+    "fetch_source": "abstract_only",
+    "tried": [
+      "unpaywall",
+      "openaire"
+    ],
+    "exhausted_at": "2026-11-28T17:08:23.517301"
+  },
+  "155f6176ee84aef514a17e5933feb35a": {
+    "status": "success",
+    "fetch_source": "ncbi_pmc",
+    "fetch_tier": 1
+  },
+  "3b17805d3d0f04ad28bc46fb38ee6084": {
+    "status": "exhausted",
+    "fetch_source": "abstract_only",
+    "tried": [
+      "unpaywall",
+      "openaire"
+    ],
+    "exhausted_at": "2026-11-28T17:08:24.590705"
+  },
+  "505f82d08214ad48facd149b8fc21b4a": {
+    "status": "success",
+    "fetch_source": "ncbi_pmc",
+    "fetch_tier": 1
+  },
+  "0ab974024a9b2ad2b07d959c019712af": {
+    "status": "success",
+    "fetch_source": "ncbi_pmc",
+    "fetch_tier": 1
+  },
+  "dfe9351143f8b63806890da6abdb475a": {
+    "status": "exhausted",
+    "fetch_source": "abstract_only",
+    "tried": [
+      "unpaywall",
+      "openaire"
+    ],
+    "exhausted_at": "2026-11-28T17:08:26.785981"
+  },
+  "3b131127a3c881590e8da8f63e8457ed": {
+    "status": "exhausted",
+    "fetch_source": "abstract_only",
+    "tried": [
+      "unpaywall",
+      "openaire"
+    ],
+    "exhausted_at": "2026-11-28T17:08:27.355324"
+  },
+  "6058f14ec25ebf3edb6956ba5a11871c": {
+    "status": "success",
+    "fetch_source": "xml",
+    "fetch_tier": 1
+  },
+  "9e48b233dda4818fda71b28f75c560c0": {
+    "status": "success",
+    "fetch_source": "xml",
+    "fetch_tier": 1
+  },
+  "324daf181c650bd0e2abc2753d7284bf": {
+    "status": "exhausted",
+    "fetch_source": "abstract_only",
+    "tried": [
+      "unpaywall",
+      "openaire"
+    ],
+    "exhausted_at": "2026-11-28T17:08:28.144635"
+  },
+  "0bda0e12d82bc73f0d41c026c6a15cce": {
+    "status": "exhausted",
+    "fetch_source": "abstract_only",
+    "tried": [
+      "unpaywall",
+      "openaire"
+    ],
+    "exhausted_at": "2026-11-28T17:08:28.664573"
+  },
+  "3fde47e0cff0b8e03af3d84a323e4b66": {
+    "status": "exhausted",
+    "fetch_source": "abstract_only",
+    "tried": [
+      "unpaywall",
+      "openaire"
+    ],
+    "exhausted_at": "2026-11-28T17:08:28.875142"
+  },
+  "9becd2bd5b53dc20db188cd379e79314": {
+    "status": "exhausted",
+    "fetch_source": "abstract_only",
+    "tried": [
+      "unpaywall",
+      "openaire"
+    ],
+    "exhausted_at": "2026-11-28T17:08:29.713911"
+  },
+  "6663b4044c1350a8329fa9b0559f370c": {
+    "status": "exhausted",
+    "fetch_source": "abstract_only",
+    "tried": [
+      "unpaywall",
+      "openaire"
+    ],
+    "exhausted_at": "2026-11-28T17:08:30.226534"
+  },
+  "2aad2bea78aadbdd4bf55ec6eab19766": {
+    "status": "success",
+    "fetch_source": "ncbi_pmc",
+    "fetch_tier": 1
+  },
+  "a805eb3b0771c9c7f2cb534971a39b47": {
+    "status": "exhausted",
+    "fetch_source": "abstract_only",
+    "tried": [
+      "unpaywall",
+      "openaire"
+    ],
+    "exhausted_at": "2026-11-28T17:08:31.073806"
+  },
+  "9b63d3064e86bdc04c39c7d640340666": {
+    "status": "exhausted",
+    "fetch_source": "abstract_only",
+    "tried": [
+      "unpaywall",
+      "openaire"
+    ],
+    "exhausted_at": "2026-11-28T17:08:31.264323"
+  },
+  "b2eb23677e6128f7c45b6209eab6010d": {
+    "status": "success",
+    "fetch_source": "ncbi_abstract",
+    "fetch_tier": 3
+  },
+  "038516b9fc5ac974a8ec65e6488a0ba4": {
+    "status": "success",
+    "fetch_source": "xml",
+    "fetch_tier": 1
+  },
+  "cd8c0b9f8f1d1bd05e56e6e81ce483d6": {
+    "status": "success",
+    "fetch_source": "ncbi_abstract",
+    "fetch_tier": 3
+  },
+  "364fa79df9da14d539269f2c65b48213": {
+    "status": "success",
+    "fetch_source": "ncbi_pmc",
+    "fetch_tier": 1
+  },
+  "66cbd4e47da9dfee725330d302e6b64f": {
+    "status": "success",
+    "fetch_source": "ncbi_abstract",
+    "fetch_tier": 3
+  },
+  "8037ac7e0fd188a8e3c4387235d1e56c": {
+    "status": "success",
+    "fetch_source": "ncbi_abstract",
+    "fetch_tier": 3
+  },
+  "c99dfbf399845c847f4e84cbffeb35a3": {
+    "status": "success",
+    "fetch_source": "ncbi_abstract",
+    "fetch_tier": 3
+  },
+  "3632e7963d0146a845e68d7590f6397f": {
+    "status": "success",
+    "fetch_source": "unpaywall_web",
+    "fetch_tier": 2
+  },
+  "b857711b8b42bfdb5723eb51f06aca0f": {
+    "status": "success",
+    "fetch_source": "ncbi_abstract",
+    "fetch_tier": 3
+  },
+  "b1ed2aa6cc0316c04fd3136b917b31be": {
+    "status": "success",
+    "fetch_source": "ncbi_abstract",
+    "fetch_tier": 3
+  },
+  "a9457549fa2c145c1b2f2594cb71980c": {
+    "status": "success",
+    "fetch_source": "xml",
+    "fetch_tier": 1
+  },
+  "1f456fc7972081e047b31a64759b638a": {
+    "status": "success",
+    "fetch_source": "ncbi_abstract",
+    "fetch_tier": 3
+  },
+  "ff6fd0066155ca711186473b11a03a39": {
+    "status": "exhausted",
+    "fetch_source": "abstract_only",
+    "tried": [
+      "pdf",
+      "unpaywall",
+      "openaire"
+    ],
+    "exhausted_at": "2026-11-28T17:08:43.760622"
+  },
+  "84f2e3cc9b5f62cc9190261beb77f3a8": {
+    "status": "success",
+    "fetch_source": "xml",
+    "fetch_tier": 1
+  },
+  "6b671e9fb3bbe3fa55390a2dfbc9a80f": {
+    "status": "success",
+    "fetch_source": "ncbi_abstract",
+    "fetch_tier": 3
+  },
+  "893005684cce16097edcb7a405c2813d": {
+    "status": "success",
+    "fetch_source": "ncbi_abstract",
+    "fetch_tier": 3
+  },
+  "322295fe76c47d8210de168d111b057f": {
+    "status": "success",
+    "fetch_source": "xml",
+    "fetch_tier": 1
+  },
+  "2840150b5c126df7960322446ce785bd": {
+    "status": "success",
+    "fetch_source": "unpaywall_pdf",
+    "fetch_tier": 2
+  },
+  "9cae58833b5e7a7d7e3d09e4c96eb276": {
+    "status": "success",
+    "fetch_source": "unpaywall_pdf",
+    "fetch_tier": 2
+  },
+  "8e689ffaafa2945aaafbbc33ddf27fd9": {
+    "status": "success",
+    "fetch_source": "unpaywall_pdf",
+    "fetch_tier": 2
+  },
+  "a677c605fb99afca5a6fb1be450aa88c": {
+    "status": "success",
+    "fetch_source": "unpaywall_pdf",
+    "fetch_tier": 2
+  },
+  "50205faa1b9da929cf48192f007ff22f": {
+    "status": "success",
+    "fetch_source": "pdf",
+    "fetch_tier": 2
+  },
+  "221925f255486efad245f26f0aa67604": {
+    "status": "success",
+    "fetch_source": "unpaywall_pdf",
+    "fetch_tier": 2
+  },
+  "d509366f1027791da2f7c163cc38fad9": {
+    "status": "exhausted",
+    "fetch_source": "abstract_only",
+    "tried": [
+      "unpaywall",
+      "openaire"
+    ],
+    "exhausted_at": "2026-11-28T17:09:05.015022"
+  },
+  "2a7d07aba757b43744aa98213937b7cb": {
+    "status": "success",
+    "fetch_source": "ncbi_abstract",
+    "fetch_tier": 3
+  },
+  "0646e6ed2df9df4d6a7ac07d8a9d72d0": {
+    "status": "success",
+    "fetch_source": "xml",
+    "fetch_tier": 1
+  },
+  "0cacc80f687b605b5ba0d21f86257b30": {
+    "status": "success",
+    "fetch_source": "unpaywall_pdf",
+    "fetch_tier": 2
+  },
+  "8f275e25fbd0f18d1d8074fd4195efd8": {
+    "status": "success",
+    "fetch_source": "unpaywall_pdf",
+    "fetch_tier": 2
+  },
+  "285f2426149e71d55c7babbeb4382bea": {
+    "status": "success",
+    "fetch_source": "pdf",
+    "fetch_tier": 2
+  },
+  "1483ad07b635d718eb55487f1a4c1d50": {
+    "status": "success",
+    "fetch_source": "unpaywall_pdf",
+    "fetch_tier": 2
+  },
+  "5e15c5f5df62b8c5d9c96892e734ff0b": {
+    "status": "success",
+    "fetch_source": "pdf",
+    "fetch_tier": 2
+  },
+  "04c7ce86757c4f6f276117ced967817b": {
+    "status": "success",
+    "fetch_source": "unpaywall_pdf",
+    "fetch_tier": 2
+  },
+  "6fe51977dcff525e21cf761de3e66713": {
+    "status": "success",
+    "fetch_source": "unpaywall_pdf",
+    "fetch_tier": 2
+  },
+  "4cb92f2f90b8c303767df19905dc24a2": {
+    "status": "success",
+    "fetch_source": "unpaywall_pdf",
     "fetch_tier": 2
   }
 }

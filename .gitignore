@@ -64,3 +64,6 @@ desktop.ini
 
 # ── Streamlit secrets — NEVER commit ──────────────────────────────
 .streamlit/secrets.toml
+
+# Neo4j Aura credentials file — NEVER commit
+Neo4j-*.txt

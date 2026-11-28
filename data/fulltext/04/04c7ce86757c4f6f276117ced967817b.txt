@@ -1,0 +1,1048 @@
+TYPE Perspective PUBLISHED 14 July 2026 DOI 10.3389/fddsv.2026.1898583 
+
+
+
+###### OPEN ACCESS 
+
+###### EDITED BY 
+
+José L. Medina-Franco, National Autonomous University of Mexico, Mexico 
+
+REVIEWED BY Edgar López-López, Uppsala University, Sweden 
+
+# Modulating the human gut microbiome-host system: a new drug discovery paradigm 
+
+#### Gonzalo Colmenarejo* 
+
+Cheminformatics & Artificial Intelligence Group, IMDEA Nutrition, Madrid, Spain 
+
+*CORRESPONDENCE 
+
+Gonzalo Colmenarejo, gonzalo.colmenarejo@imdea.org 
+
+RECEIVED 02 June 2026 REVISED 16 June 2026 ACCEPTED 17 June 2026 PUBLISHED 14 July 2026 
+
+###### CITATION 
+
+Colmenarejo G (2026) Modulating the human gut microbiome-host system: a new drug discovery paradigm. _Front. Drug Discov._ 6:1898583. doi: 10.3389/fddsv.2026.1898583 
+
+###### COPYRIGHT 
+
+© 2026 Colmenarejo. This is an openaccess article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms. 
+
+The human gut microbiome-host system represents a recently unleashed chemo-biological realm of crucial importance in human biology and health. So much so that new therapeutic approaches targeting it are emerging to prevent and treat a broad range of conditions, including inflammatory, metabolic, and cardiovascular diseases, infectious disorders, cancer, and neurodegeneration. From a drug discovery standpoint, this paradigm offers several distinctive advantages: it introduces novel therapeutic modalities (such as fecal microbiota transplantation, probiotics, prebiotics, and postbiotics), expands the biological search space to include the gut metagenome, unlocks new chemical space through microbial metabolites, and enables gut-localized pharmacokinetics with the potential to reduce systemic exposure and offtarget effects. However, realizing this therapeutic potential critically depends on establishing causal links between specific microbiome features, microbial metabolites, and disease phenotypes. Achieving such causality requires the integration of diverse experimental and computational approaches across multiple scales, including epidemiological and clinical studies, metagenomics and longitudinal multi-omic profiling, gnotobiotic animal models, strain isolation and cultivation, biochemical and molecular analyses, and synthetic biology—supported by Artificial Intelligence, Bioinformatics, and Cheminformatics. In this Perspective, we provide a concise overview of this rapidly evolving field. We review the gut microbiome–host system and the principal tools used to interrogate it, with an emphasis on approaches that enable causality inference. We further evaluate current strategies for therapeutic intervention and conclude with an assessment of key achievements to date, as well as the major challenges and opportunities that will shape the future of microbiome-based drug discovery. 
+
+###### KEYWORDS 
+
+bacteriophages, drug discovery, fecal microbiota transplantation, human gut microbiome, microbial metabolites, postbiotics, prebiotics, probiotics 
+
+## Introduction 
+
+The search for new drug discovery and development paradigms has been spurred in the last two decades by a convergence of structural challenges. These include: the observed high attrition rates to bring a new drug to the clinic (Sun et al., 2022; Waring et al., 2015); the limited exploitation of the human proteome due to the unknown or poorly characterized functions of a large fraction of its constituents (Oprea et al., 2018; Perdigão et al., 2015; Santos et al., 2017); the difficulty of designing effective modulators for many so-called “undruggable” proteins within the traditional orally bioavailable small-molecule paradigm (Duffy et al., 2022; Hopkins and Groom, 2002; Xie et al., 2023); and the risk of successive “patent cliffs” with increasing costs for drug discovery (Drug Discovery News, 2026; 
+
+01 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+Hemphill and Sampat, 2012). This situation is being addressed through different strategies, that include systematic efforts to functionally annotate and characterize understudied proteins (Kelleher et al., 2023; Orgaz et al., 2024; Sánchez-Ruiz and Colmenarejo, 2022; Sharma et al., 2024), the development of new chemical modalities beyond the classical “rule-of-five” space (Blanco et al., 2022; Valeur et al., 2017), drug repurposing initiatives (Pinzi et al., 2024; Tanoli et al., 2025), and innovative drug delivery technologies (Mitchell et al., 2021; Uzakova et al., 2026). 
+
+However, an alternative (although not excluding from the previous) approach comes from the discovery of whole new areas of human biology that open the door to unprecedented new ways to cure diseases. A prominent example is the human microbiome, whose central role in human biology—particularly within the gastrointestinal tract, the gut microbiome—has become increasingly evident (Brody, 2020; Gilbert et al., 2018; Lynch and Oluf, 2016; Proctor et al., 2019; Turnbaugh et al., 2007). The recognition that microbial cells in the gut engage in extensive mutualistic and commensal interactions with the host has led to a conceptual shift, in which humans and mammals in general are viewed as “composite organisms” or “holobionts” (Dietert and Dietert, 2012). 
+
+Research into the human gut microbiome has revealed its involvement in a broad range of diseases across multiple therapeutic areas, including metabolic diseases, inflammation, neurodegeneration, cardiovascular diseases (CVD), cancer, and infectious diseases (Anwer et al., 2025; Chaudhari et al., 2021a; Guggeis et al., 2025; Khalil et al., 2024; Lavelle and Sokol, 2020; Lynch and Oluf, 2016; Needham et al., 2020; Uzakova et al., 2026; Wu et al., 2021; Zhang et al., 2025). These insights have catalyzed the emergence of a new field in drug discovery aiming at the design of drugs targeting the human gut microbiome-host system (Cully, 2019; 2019; Elkrief et al., 2025; Karn et al., 2023; Liu W. et al., 2025; Nuzzo and Brown, 2020; O’Toole et al., 2017; Thomas et al., 2008; Woo et al., 2023). The distinctive characteristics of this system necessitate the adoption of fundamentally novel concepts and methodologies in drug discovery. Notably, the therapeutic target space is expanded to include the microbial proteome, which is estimated to be roughly two orders of magnitude larger than the human proteome (Grice and Segre, 2012). In addition, its confinement to the intestinal tract enables the possibility of a localized drug delivery, potentially reducing systemic exposure, off-target effects, and toxicity (McCoubrey et al., 2023). Moreover, microbial metabolites—key mediators in the hostmicrobiome communication—show alternative structures that differ from those of endogenous human metabolites, thereby expanding the accessible chemical space for mimetic small molecule modulators and calling for new physicochemical design principles (Gil-Pichardo et al., 2023). 
+
+This Perspective aims to provide a self-contained introduction to this rapidly evolving field of drug discovery, offering readers who are new to the area the conceptual framework necessary to understand its foundations and assess its current state. We summarize the key features of the gut microbiome–host system, review the methodologies used to infer causal relationships between the microbiome and disease, and outline the therapeutic strategies that have been pursued to date. The achievements, challenges and perspectives for the future of the field are discussed as well. The 
+
+resulting curated reference set is intended to serve as a starting point for deeper exploration of specific subfields within this expansive and multidisciplinary research landscape. 
+
+## The human gut microbiomehost system 
+
+The human gut microbiome is an incredibly diverse and dynamic ecosystem consisting of trillions of microorganisms, including bacteria, archaea, fungi, viruses, and protozoa (Brody, 2020; Chaudhari et al., 2021b; Elkrief et al., 2025; Gilbert et al., 2018; Hou K. et al., 2022; Khalil et al., 2024; Lavelle and Sokol, 2020; Sender et al., 2016). Often referred to as a “human organ” or a “second genome,” this community is fundamental to understand the functioning and regulation of human biology (Baquero and Nombela, 2012; Grice and Segre, 2012). In a healthy adult, the community is typically dominated by two major anaerobic bacterial phyla: _Firmicutes_ and _Bacteroidetes_ (Eckburg et al., 2005). 
+
+Through more than a billion years of mammalian-microbial coevolution, the host and its microbiome have become deeply interdependent (Ferretti et al., 2025; Zaneveld et al., 2008). The gut microbiome performs a vast repertoire of functions essential to the host’s survival, including the digestion of complex dietary fibers, the synthesis of essential vitamins (such as B and K) and amino acids (like tryptophan and phenylalanine), the metabolism of xenobiotics, the maturation of the immune system, and the provision of up to 10% of the host’s daily energy requirements through energy biogenesis (Agus et al., 2021; Fobofou and Savidge, 2022; Khalil et al., 2024; Lavelle and Sokol, 2020). It also acts as a primary defense against pathogens through “colonization resistance,” where commensal microbes outcompete pathogenic invaders for nutrients and produce antimicrobial substances (Hou K. et al., 2022; Miller et al., 1956). 
+
+The communication between the microbiome and the host is primarily mediated by bioactive small-molecule metabolites (<1,500 Da) that act as interkingdom signaling messengers (Agus et al., 2021; Fobofou and Savidge, 2022; Guggeis et al., 2025; Lavelle and Sokol, 2020). These molecules are generated through fermentation of dietary inputs, biotransformation of host compounds (like bile acids), _de novo_ microbial synthesis, and even host-modification of microbial biotransformation products (e.g., trimethylamine N-oxide, TMAO). Microbial metabolites group in several main classes of chemotypes, with different origins and host targets. The most important ones for human health are: 
+
+- **Short-Chain Fatty Acids (SCFAs):** SCFAs are saturated aliphatic organic acids of up to six carbons produced through the microbial saccharolytic fermentation of indigestible dietary fibers and resistant starch. The primary SCFAs—acetate, propionate, and butyrate—typically exist in a 3:1:1 ratio in the colon (Hou H. et al., 2022; Mann et al., 2024). Butyrate is the preferred energy source for colonocytes and maintains gut barrier integrity by stabilizing the hypoxia-inducible factor that promotes barrier repairment, and by upregulating the transcription and assembly of tight junction proteins (Kaiko et al., 2016; Kelly et al., 2015; Yu, 2012). Propionate serves as a 
+
+02 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+substrate for intestinal gluconeogenesis and regulates cholesterol levels in the liver, while acetate enters systemic circulation to influence appetite centrally and trigger thermogenesis in adipose tissue (Cao et al., 2022a; De Vadder et al., 2014; Frost et al., 2014). SCFAs exert their effects by activating specific G proteincoupled receptors (GPCRs), such as GPR41 (FFAR3), GPR43 (FFAR2), and GPR109A, or by acting as inhibitors of histone deacetylases (HDACs) to regulate immune cell differentiation and suppress inflammation (Mann et al., 2024; Zhang et al., 2022). 
+
+- **Secondary Bile Acids and bile acid derivatives:** Primary bile acids (mainly conjugated cholic and chenodeoxycholic acids, CA and CDCA, respectively) synthesized from cholesterol in the liver are secreted into the gut, where microbial bile salt hydrolases (BSH) deconjugate them into their unconjugated derivatives (Agus et al., 2021; Collins et al., 2023; Thomas et al., 2008). A specialized group of bacteria further performs 7α-dehydroxylation to generate secondary bile acids, such as deoxycholic acid (DCA) and lithocholic acid (LCA); additional bacterial modifications include oxidation/epimerization, desulfation, esterification and amidation (Collins et al., 2023; Guzior and Quinn, 2021). These metabolites act as hormone-like signals engaging mainly the nuclear farnesoid X receptor (FXR), pregnane X receptor (PXR), and vitamin D receptor (VDR), plus the membrane G-protein–coupled receptor TGR5 (GPBAR1) (Chiang and Ferrell, 2019; Collins et al., 2023; Fiorucci and Distrutti, 2015). This signaling axis regulates lipid and glucose homeostasis, insulin sensitivity, and the expansion of RORγ+ regulatory T cells in the gut (Agus et al., 2021). 
+
+- **Tryptophan and Indole Derivatives:** Bacteria in the colon directly degrade the essential amino acid tryptophan into a suite of indole metabolites, including indole-3-propionic acid (IPA), indole-3-aldehyde (I3A), and tryptamine (Cao et al., 2022b; Wikoff et al., 2009; Zhang and Davies, 2016). Many of these act as ligands for the aryl hydrocarbon receptor (AhR) and PXR, which are vital for maintaining mucosal tolerance, enhancing tight junction expression, and stimulating the release of IL-22 to protect against infections like _Clostridium difficile_ (Illés et al., 2020; Natividad et al., 2018; Scott et al., 2020; Venkatesh et al., 2014). Conversely, dysbiotic bacteria like _Morganella morganii_ can produce genotoxic indolimines that cause DNA damage and exacerbate inflammation (Cao et al., 2022a; Duan et al., 2024). 
+
+- **Choline and Carnitine:** Gut microbes metabolize dietary choline and L-carnitine (found in red meat and eggs) into trimethylamine (TMA), which is then oxidized in the host liver by flavin monooxygenases to TMAO (Agus et al., 2021). Elevated TMAO is a potent risk factor for CVD, as it promotes atherosclerosis, platelet hyperreactivity, and thrombosis (Wang et al., 2011), through a not clear mechanism. 
+
+- **Phenylalanine and Tyrosine Metabolites:** microbial metabolism of phenylalanine produces phenylacetylglutamine (PAGln), which enhances thrombosis potential by acting via host adrenergic receptors (Liu W. et al., 2025; Nemet et al., 2020; Zhu et al., 2023). In turn, tyrosine microbial metabolites include p-cresol and p-cresyl sulfate, both uremic toxins that impair 
+
+- barrier integrity and associate with chronic kidney disease progression (Ito and Yoshida, 2014). 
+
+- **Histidine Metabolites:** The gut microbiota metabolizes the essential amino acid histidine into mainly imidazole propionate (ImP) and histamine. ImP is generated through the microbial urocanate reductase (UrdA) and acts by activating the p38γ/p62/mTORC1 signaling axis, which contextually impairs insulin signaling and contributes to type 2 diabetes (T2D, Koh et al., 2018). Additionally, ImP has been identified as a driver of atherosclerosis, where it signals through the imidazoline-1 receptor (I1R) in myeloid cells to trigger systemic and local inflammation (Mastrangelo et al., 2025). Microbial histamine, synthesized via bacterial histidine decarboxylase, serves as a regulator of gastrointestinal functions by activating host H2 receptors to suppress intestinal inflammation (Gao et al., 2015). 
+
+- **Amino Acids and Polyamines:** Branched-chain amino acids (BCAAs), such as leucine, isoleucine, and valine, are both utilized and produced by the microbiome; their accumulation in blood is a strong biomarker for insulin resistance and T2D (Agus et al., 2021; Vanweert et al., 2022). Additionally, microbes ferment arginine to produce polyamines (putrescine, spermidine, spermine), which are essential for epithelial proliferation and wall stability (Tsvetikova and Koshel, 2020). 
+
+The intestinal epithelium serves as the critical interface between the gut microbiota and the host, functioning as both a physical and immunological barrier. This barrier consists of a specialized layer of cells (enterocytes, Goblet cells, and Paneth cells) reinforced by tight junctions and a protective mucin layer (Cao et al., 2022b; Iliev et al., 2025; Mann et al., 2024; Martinez et al., 2017). Microbial metabolites can reach systemic circulation primarily through absorption across the intestinal epithelium, utilizing different transport mechanisms and circulatory routes depending on their chemical properties. The process is a critical part of the “gut–host axis,” allowing molecules produced in the gut lumen to influence distant organs such as the liver, heart, and brain. These metabolites circulate through the portal vein to the liver and then to peripheral tissues, allowing the gut microbiome to function as the body’s largest endocrine organ. In _eubiosis_ , an state of healthy, balanced and diverse microbiome, the continuous flow of beneficial metabolites supports a robust intestinal epithelium barrier, reinforced by a protective mucin layer and tight junctions (Khalil et al., 2024; Valencia et al., 2025; Yadav and Chauhan, 2022). When this delicate balance is disrupted, a state known as _dysbiosis_ occurs, characterized by a loss of microbial diversity and an expansion of pathobionts (typically benign microbes that become pathogenic under certain conditions). Dysbiosis can compromise the gut barrier—often termed “leaky gut”—allowing the translocation of bacteria and proinflammatory factors like lipopolysaccharides (LPS) into host circulation (Fan and Pedersen, 2021; Khalil et al., 2024; Menezes and Shah, 2024; Witkowski et al., 2020; Zhang et al., 2025). This process triggers chronic systemic inflammation and is strongly linked to the pathogenesis of non-communicable diseases, including inflammatory bowel disease (IBD), obesity, T2D, and CVD. 
+
+The human gut microbiome system is highly personalized and established early in life. While the core functional capacity is relatively consistent across healthy adults, taxonomic composition 
+
+03 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+
+
+FIGURE 1 
+
+Tools to study the role of the gut microbiome in human health, split by the approach and type of information they provide. (a) Health / disease strain associations and microbial profiling; (b) Strain cultivation and culturomics; (c) Microbiome depletion and phenotype transfer; (d) Metabolomics and functional multi-omics; (e) Human clinical and epidemiological approaches; (f) Discovery of molecular mechanisms; (g) Computational and AI-data integration and modeling. 
+
+varies significantly between individuals and is shaped by genetics, mode of delivery at birth, infant feeding, and aging (Fan and Pedersen, 2021). Furthermore, environmental factors—most notably dietary habits (e.g., the high-fat, low-fiber Western diet vs. Mediterranean diet) and the use of xenobiotics such as antibiotics—can rapidly and profoundly alter the composition and functional output of this complex system (Lavelle and Sokol, 2020). 
+
+## Tools to study the role of gut microbiome in human health 
+
+The study of the human gut microbiome and its relationship to host health has expanded dramatically in the last two decades, evolving from traditional culture-based methods of aerobic single strains to advanced culture-independent, functional, and multiomic approaches aimed at establishing molecular causality. Contemporary research now adopts a multi-level strategy that progresses from broad taxonomic associations to the identification of specific molecular mechanisms explaining causal 
+
+effects on host physiology and disease (Chaudhari et al., 2021b; Elkrief et al., 2025; Woo et al., 2023). This framework integrates population-level data with controlled animal models and highresolution genomic, transcriptomic, proteomic, and chemical analyses to determine how microbial communities influence host health at a molecular level, all integrated through computational and Artificial Intelligence (AI) modeling. Together, these approaches define the current methodological landscape for studying the complex human gut microbiome–host system and provide a foundation for the rational development of microbiome-targeted therapeutics. Below, we survey the main approaches, organized by the type of output information they provide. Figure 1 summarizes these tools. 
+
+### Health/disease-strain associations and microbial profiling 
+
+An initial set of tools and analytical approaches focuses on identifying associations between individual microorganisms or microbial community profiles and health or disease states, without the ability to establish causal relationships. 
+
+04 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+##### 16S rRNA sequencing and metagenomics 
+
+16S rRNA gene sequencing is an amplicon technique that provides microbial taxonomic composition, typically at the genus level, at relatively low cost, making it the workhorse of large epidemiological and clinical cohort studies (Regueira-Iglesias et al., 2023). This is complemented with shotgun metagenomic sequencing, which captures the entire gene content of a sample (Quince et al., 2017). This allows for species- and strain-level resolution and the reconstruction of uncultured bacterial genomes, providing a blueprint of the community’s functional potential. These techniques have been systematically used in landmark population-scale studies such as the Human Microbiome Project (Proctor et al., 2019; Turnbaugh et al., 2007) and the MetaHIT consortium (Arumugam et al., 2011; Ehrlich, 2011), which established reference catalogues of gut microbial genes and their variation across healthy and diseased individuals, thus providing a foundational framework for comparative, functional, and mechanistic studies of host–microbiome interactions. 
+
+##### Biomarker discovery 
+
+Population-scale observational studies—both cross-sectional and longitudinal—have been essential for mapping the landscape of microbiome variation in health and disease. These studies combine stool microbiome profiling (typically through 16S or shotgun metagenomics, see above) with detailed phenotyping of the host: diet, lifestyle, medication use, anthropometrics, blood composition, and disease outcomes. This can be combined with metabolomics (see below) if associations with specific metabolites are sought. From here, both biomarkers and microbiota-phenotype associations have been identified by the application of statistical and machine learning approaches in so-called “microbiome-wide association studies” (MWAS), that have allowed to identify microbial strains and profiles associated with different disease states (Ha, 2014; Koeth et al., 2013; Qin et al., 2012; Turnbaugh et al., 2009; Wu et al., 2015). 
+
+the bioactive metabolites they produce and their host targets (Chen et al., 2019). 
+
+### Microbiome depletion and phenotype transfer 
+
+Associations between microbiome strains and disease are not necessarily a landmark of causality, as they may arise from reverse causation, where the disease _produces_ the observed microbiome profile rather than being a consequence of it. To move beyond association and establish causality, researchers use models with depleted or engineered microbiomes. However, these models do not reveal directly the molecular mechanism underlying the biological effect. 
+
+##### Germ-free (GF) and gnotobiotic mouse models 
+
+GF mice are raised under sterile conditions, while gnotobiotic mice are GF animals colonized with defined microbial strains, yielding a microbiome of known composition (Jans and Vereecke, 2025). Transferring samples of whole microbiota from donors with a given phenotype into GF mice tests causality at the microbiome level: reproduction of the phenotype in recipients indicates a causal role for the microbiome. Colonization with individual strains or defined consortia, typically through oral gavage, further refines this approach, enabling causal attribution at the strain level if the phenotype appears upon inoculation. 
+
+##### Antibiotic treatment 
+
+By administering antibiotics to animal models or human volunteers, it is possible to ablate part or almost the whole microbiome and compare phenotypes with the antibiotic-free models. This is a much cheaper approach although less specific, highly dependent on the analyzed strain, and more subject to error (Kennedy et al., 2018). 
+
+##### Fecal microbiota transplantation (FMT) 
+
+### Strain cultivation and culturomics 
+
+Isolation and cultivation of strains allow the full characterization of their functionality and metabolome, besides validating bioinformatic predictions (biomarkers and bacterial genomes) made during the profiling phase. For instance, while software can identify strain-level signatures in metagenomic datasets, these findings must be validated by obtaining a pure culture of the target bacterial isolate (Fan and Pedersen, 2021). However, culturing many rare strains in the human gut microbiome remains a formidable challenge, to the point that 70% of the species in the Unified Human Gastrointestinal Genome database have not been cultured to date (Almeida et al., 2021). In this regard, Culturomics—the high-throughput cultivation of microbes under hundreds of different conditions followed by MALDI-TOF identification—has dramatically expanded the repertoire of cultured gut species (Lagier et al., 2018). Once isolated, these strains can be used in “chemistry forward” approaches (see below), such as screening against reporter platforms to identify 
+
+Transferring fecal matter from a donor (e.g., an obese human twin) into a GF or antibiotic-treated mouse (see above) can establish if a specific phenotype—such as obesity, insulin resistance, or atherosclerosis susceptibility—is transferable and thus microbiome-mediated. 
+
+### Metabolomics and functional multi-omics 
+
+These tools provide information that goes beyond the microbiological profile (the identity and distribution of the microbiota components) to provide their functions and chemical products. This information is very useful for pinpointing the molecular mechanisms of microbiota action in different diseases and, therefore, provides definitive support for demonstrating causality. The advent of multi-omics technologies has transformed microbiome research by integrating genomics, transcriptomics, proteomics, and metabolomics, offering a comprehensive, systems-level understanding of it. 
+
+05 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+##### Metabolomics 
+
+This is the study of metabolites in biological tissues to identify the bioactive messengers (like SCFAs or secondary bile acids) that mediate host-microbe communication. These platforms are usually based on mass spectrometry (MS) or nuclear magnetic resonance (NMR). MS methods are commonly coupled with an earlier separation technique, such as gas chromatography or the variants of liquid chromatography—high-performance liquid chromatography and ultra-high performance liquid chromatography. Untargeted metabolomics provides a global snapshot of the “dark chemical matter” in the gut and is open to the identification of new metabolites, while targeted metabolomics allows for precise quantification of known compound classes and specific molecules (Daliri et al., 2017; Zhang et al., 2011). 
+
+##### Metatranscriptomics and metaproteomics 
+
+These “omics” layers track which genes are actively being transcribed (RNA) and which proteins are being produced, providing deeper insight into real-time microbial activity and function that metagenomics cannot reveal (Ojala et al., 2023). 
+
+### Human clinical and epidemiological approaches 
+
+Once causality is demonstrated in animal model systems, it should be tested in humans through this type of studies. Establishing causality in humans requires rigorous longitudinal and interventional study designs. 
+
+##### Longitudinal cohort studies 
+
+Here prospective analyses track individuals over time and measure the microbiome before disease onset. If the microbial profile precedes the appearance of the disease, direct causality can be inferred. 
+
+with microbial taxa or microbiome-derived metabolites are used as instrumental variables. If such variants are also associated with a clinical phenotype, a causal contribution of the corresponding microbial feature can be inferred. Although less definitive than randomized controlled trials, Mendelian randomization provides an alternative, affordable but valuable surrogate to achieve causal evidence. It is applicable when genetic determinants of microbiome variation are known. 
+
+### Discovery of molecular mechanisms 
+
+Besides the discovery of biomarkers and causality of microbial strains on disease, additional advanced techniques allow pinpointing the specific genes and molecules (molecular mechanism) that drive host health outcomes. 
+
+##### Bioactivity-guided fractionation 
+
+This traditional “chemistry forward” approach involves screening microbial extracts for specific biological effects (e.g., anti-inflammatory activity) and then isolating the responsible molecule through fractionation and repeated testing, followed by structure elucidation through NMR and/or MS. 
+
+##### Functional metagenomics 
+
+In this culture-free approach, the total bacterial DNA is fragmented and expressed heterologously as a metagenomic or fosmid DNA library. The resulting clones can be screened to produce clone-specific metabolites in a bioactivity panel. The positive clones are isolated and sequenced to identify the gen or set of genes responsible for the metabolite, and the metabolite structure determined (Cohen et al., 2017; 2015; Milshteyn et al., 2018). The gene or genes can then be used as input of targeted metagenomic analyses to find similar metabolites from other strains. 
+
+##### Genome mining 
+
+##### Randomized controlled trials (RCT) 
+
+These are the “gold standard” for determining if a microbiometargeted intervention (e.g., FTM) can induce a disease or phenotype in the receptor (Prosty et al., 2024). The treatment is randomized and the statistical analysis adjusts the results by confounding factors so that if a significant appearance of the phenotype in the treated samples vs. the controls is observed, this provides a definitive proof of causality. However, RCTs are expensive and complex, so they are used only as final proof for well-supported hypotheses of microbial causality. 
+
+##### Mendelian randomization 
+
+This approach leverages host genetic variation in large cohorts to infer causal relationships between the gut microbiome and host phenotypes, thereby mitigating confounding and reverse causation in the absence of treatment randomization (Sanna et al., 2019; Yang et al., 2018). Specifically, host genetic variants—typically singlenucleotide polymorphisms (SNPs)—that are robustly associated 
+
+Here, bioinformatic tools search and analyze biosynthetic gene clusters (BGCs) to predict and discover novel microbial metabolites, such as antibiotics or immunomodulators, directly from genomic sequences (Donia et al., 2014; Scherlach and Hertweck, 2021). These can later be confirmed experimentally. 
+
+##### Synthetic biology 
+
+Researchers can use CRISPR-Cas9 and other genetic tools to construct “clean deletions” of specific bacterial genes to confirm their role in producing a metabolite or eliciting a host response (Guo et al., 2019). 
+
+### Computational and AI-based data integration and modelling 
+
+Bioinformatics, Cheminformatics, and AI integrate metagenomics, metaproteomics, metabolomics, and host-omics to infer mechanistic microbiome–host interactions, including 
+
+06 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+TABLE 1 Main computational resources and tools for human gut microbiome research described in this work. 
+
+|Type of resource|Name|Url|
+|---|---|---|
+|Metabolomic database|Human metabolome database (HMDB)|https://hmdb.ca/|
+||Microbial metabolite database (MiMeDB)|https://mimedb.org/|
+|Metagenomic database|Unifed human gastrointestinal genome|https://www.ebi.ac.uk/metagenomics/genome-catalogues/<br>human-gut-v2-0-2|
+|Multi-omic database|Human microbiome project (HMP)|https://www.hmpdacc.org/overview|
+||Integrated human microbiome project (iHMP)|https://www.hmpdacc.org/ihmp/|
+|BGC database|Atlas of biosynthetic gene clusters in the human microbiome<br>(ABC-HuMi)|https://ccb-web.cs.uni-saarland.de/abc_humi/|
+|Neural network|MiMeNet|https://github.com/YDaiLab/MiMeNet|
+||MMETHANE|https://github.com/gerberlab/mmethane|
+||LOCATE|https://github.com/oshritshtossel/LOCATE|
+||Mmvec|https://github.com/biocore/mmvec|
+|Chemobiological predictions for microbial<br>metabolites|Supporting information (published and predicted metabolite-<br>target interactions)|https://pubs.acs.org/doi/10.1021/acs.jcim.4c00903|
+|SuperLearner|Gut permanence prediction model|https://github.com/bbu-imdea/gutmetabos|
+
+
+
+metabolite-mediated effects on host health and disease. These methods are rapidly advancing the study of microbiome–host interactions and are beginning to reshape drug discovery targeting the human gut microbiome-host system. 
+
+Recent bioinformatic tools integrate multi-omics data to connect microbial composition, gene expression, and metabolite profiles with host physiology, enabling biomarker discovery and personalized therapeutic strategies (Dakal et al., 2025; Sudhakar et al., 2021). Neural-network frameworks such as MiMeNet, MMETHANE, LOCATE, and mmvec learn high-dimensional associations between microbes and metabolites, improving prediction of metabolite abundances and host status, and revealing metabolite-mediated mechanisms of disease (Dawkins and Gerber, 2025; Morton et al., 2019; Reiman et al., 2021; Shtossel et al., 2024). Parallel advances in host–microbiome protein–protein interaction prediction use machine learning and deep learning, from domain–domain and network-based methods to structure-aware graph models and large protein language models, to infer large-scale human–bacterial interactomes and prioritize key regulatory proteins (Kiouri et al., 2025; Lian et al., 2019; Lim et al., 2022; Pan et al., 2024). 
+
+On the other hand, cheminformatic approaches have further expanded the translational potential of microbiome research. Systematic curation and analysis of experimentally reported metabolite–target interactions, combined with large-scale virtual screening, have expanded known interaction spaces by more than four-fold, addressing longstanding chemobiological gaps (Orgaz et al., 2024). AI-driven modeling of the physicochemical properties, structural features, and biodistribution of microbial metabolites (Gil-Pichardo et al., 2023), together with analyses of functional group usage and interaction patterns derived from microbial metabolite–protein complexes in the Protein Data 
+
+Bank (Astigarraga et al., 2025a), provide actionable design principles for small-molecule therapeutics targeting microbiomeassociated pathways. 
+
+Collectively, these computational advances are underpinned by data and analytical infrastructures generated through large-scale microbiome initiatives, including the Human Microbiome Project and the MetaHIT (Arumugam et al., 2011; Ehrlich, 2011; Proctor et al., 2019; Turnbaugh et al., 2007), as well as comprehensive reference metagenomes (Almeida et al., 2021), BGC repositories (Palaniappan et al., 2020), and curated metabolomic databases (Guijas et al., 2018; Wishart et al., 2023; 2022; Xue et al., 2020). Together, these databases and AI-driven methodologies are laying the foundation for mechanism-informed, microbiome-based drug discovery and precision therapeutic development. Table 1 collects some of the most outstanding computational tools and resources in this area. 
+
+## Modulating the human gut microbiome for therapeutic purposes 
+
+Therapeutic strategies targeting the gut microbiome–host system span a broad continuum, ranging from complex, ecosystem-wide interventions aimed at restoring homeostasis, to highly targeted molecular-level modulations, with intermediate approaches acting at the strain level. In the following sections, we outline the most relevant strategies, progressing from holistic interventions toward increasing specificity, and highlighting their applications, strengths and limitations, as well as their degree of clinical maturity and regulatory status. Figure 2 summarizes the main types of therapeutic interventions. 
+
+07 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+
+
+### Ecosystem-level interventions 
+
+Ecosystem-level interventions target the entire microbial community structure to restore diversity and function, instead of attempting to rebalance a particular microbial species or signaling pathway. They include FMT and dietary interventions. 
+
+##### FMT 
+
+FMT as a therapy involves the transfer of processed stool from a healthy donor to a receiving patient to restore a “healthy” microbialhost ecosystem with appropriate metabolite production and associated functionality, including pathogen defense. It is a pragmatic or “black box” approach that in principle does not require a detailed understanding of the strain or molecular basis of the disease, only assuming that the donor microbiome and its associated healthy phenotype is going to be replicated in the receptor gut upon transplantation. FMT has reached a significant degree of maturity in some cases, like Rebyota and Vowst, recently approved by the Food And Drug Administration (FDA) of the United States of 
+
+America (USA) for the prevention of recurrent _Clostridium difficile_ infection (rCDI), significantly outperforming standard vancomycin treatments (Kao et al., 2017; Kassam et al., 2013; Nood et al., 2013; Wang et al., 2024a). However, for other conditions, FMT remains in an emerging or experimental phase. For example, it is being explored in early-stage trials for Crohn’s disease, metabolic syndrome, obesity, and as a tool to overcome resistance to immune checkpoint inhibitors in cancer patients (Elkrief et al., 2025; Hou K. et al., 2022; Sun et al., 2025). FMT carries a safety advantage over traditional organ transplants as it lacks the risk of biological rejection by the body (Brusnic et al., 2024). Despite these benefits, FMT is associated with significant disadvantages and risks, primarily due to the transfer of an ill-defined and non-standardized microbial community. There is a documented risk of transmitting pathogenic organisms, including norovirus and drug-resistant _Escherichia coli_ , with rare cases of fatal sepsis leading to temporary suspensions of clinical trials by the FDA (FDA post, 2024). Moreover, engraftment of the sample is not guaranteed, and the disease phenotype can revert. Furthermore, studies suggest the potential for inadvertently transferring undesired donor 
+
+08 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+phenotypes, such as obesity or susceptibility to atherosclerosis (Gregory et al., 2015; Ridaura et al., 2013). Finally, logistical challenges also persist, as maintaining the viability of anaerobic bacteria requires a strict cold-chain (often −80 °C) for transportation. 
+
+All these factors make this approach difficult to easily comply with current government safety regulations when promoted as drug. In this case, they would fall under the FDA’s regulatory rubric of Live Biotherapeutic Products (LBPs), defined as “biological products that contain live organisms and are used for the prevention, treatment, or cure of a disease or condition in humans, and is not a vaccine”. An LBP requires for a therapeutic indication an Investigational New Drug (IND) application, involving rigorous taxonomic identification, proof of safety (including the exclusion of virulence factors), phased clinical trials to prove efficacy, and standardized manufacturing following Good Manufacturing Practices (GMP). The two drugs mentioned above, Rebyota and Vowst, are successful examples of this FDA approval path. 
+
+Outside the USA, comparable regulatory expectations apply but are implemented differently. In both Canada and Europe, clinical use or investigation of FMT beyond _C. difficile_ infection similarly requires authorization under investigational frameworks overseen by the Health Canada and the European Medicines Agency (EMA). However, regulatory details vary: the FDA and EMA generally permit approaches such as homogenization or pooling of donor stool to improve scalability and reduce inter-donor variability, whereas Health Canada currently restricts such practices. In addition, the European Union does not define a dedicated LBP regulatory category, instead regulating therapeutic microorganisms within broader medicinal product classifications. Notably, despite their approval by the FDA, neither Rebyota nor Vowst are currently approved across all other major international regulatory agencies. 
+
+##### Dietary interventions 
+
+Dietary interventions represent the most accessible strategy for modulating the gut microbiome to treat chronic diseases. They involve modifying nutritional intake through specific patterns like the Mediterranean diet or foods containing components like fiber and resistant starch. The primary advantages of this approach are its inherent safety, non-invasive nature, and cost-effectiveness, offering holistic benefits across multiple disease pathways: they regulate systemic inflammation, enhance gut barrier integrity, and improve metabolic parameters without the infection risks associated with invasive microbial transfers. The disadvantages lie in its low specificity, the highly individualized nature of host responses, and their requirement for long-term compliance. In addition, it has a more prophylactic nature, so for more serious disease conditions (colon cancer, IBD, microbial infections) it is only expected to be used as adjuvant for more specific therapies. 
+
+### Strain-level interventions 
+
+In this case, the result of the intervention is the promotion/ demotion of one or few microbial strains, instead of a wholesale remodeling of the host microbiome like in the ecosystem-level interventions. It is therefore an intervention of intermediate 
+
+specificity. In this area, we have probiotics, bacteriophages, and prebiotics. 
+
+##### Probiotics 
+
+Probiotics are defined as live, non-pathogenic microorganisms that, when directly administered in adequate amounts, confer a health benefit on the host (Hill et al., 2014). This therapeutic category is broadly divided into traditional probiotics—such as _Lactobacillus_ , _Bifidobacterium_ , and certain yeasts—which are easily cultivable and have a long history of use, and nextgeneration probiotics (NGPs), comprising rationally designed consortia of typically anaerobic strains of the adult human gut microbiota (O’Toole et al., 2017). NGPs are often derived from significantly beneficial human gut commensals like _Akkermansia muciniphila_ , _Faecalibacterium prausnitzii_ , and _Roseburia_ , which were identified through advanced genomic sequencing for their specific functional roles in maintaining metabolic and immune homeostasis (O’Toole et al., 2017). Unlike broad interventions like FMT, probiotics offer a more practical and targeted method for modulating the gut environment, acting through more specific mechanisms such as competing with pathogens for niches, enhancing the intestinal epithelial barrier, and producing beneficial metabolites like SCFAs, amino acids, and vitamins (Howarth and Wang, 2013). In this case, it is expected that the beneficial effect has been pinpointed to one or few specific microbial strains, even though the molecular mechanism of action may not be known. 
+
+The degree of maturity for probiotic interventions varies significantly by strain and clinical indication. Traditional probiotics are highly mature as dietary supplements and are widely used over the counter (OCT) for managing conditions such as antibiotic-associated diarrhea and acute gastroenteritis (Howarth and Wang, 2013; O’Toole et al., 2017; Sanders et al., 2019). However, the use of NGPs as primary clinical treatments for complex conditions like metabolic syndrome, cancer, and neurodegenerative diseases remain in an emerging and experimental phase, and large-scale, randomized controlled trials are still needed to establish definitive clinical efficacy across diverse human populations (Kristensen et al., 2016). 
+
+Significant disadvantages and risks hinder the widespread clinical adoption of probiotics. A major challenge is stable colonization; many probiotic strains struggle to survive the harsh acidity of the stomach and often fail to engraft permanently in the host’s intestine, leading to only transient effects (Kristensen et al., 2016; Wu et al., 2021). Furthermore, the efficacy of probiotics is highly individualized, as the host’s baseline microbiome composition determines whether a strain can successfully integrate. There are also notable safety concerns, particularly for immunocompromised patients or those with a “leaky gut” (see above), where probiotic bacteria can translocate into the bloodstream, potentially causing bacteremia, fungemia, or sepsis (Doron and Snydman, 2015). Additionally, quality control issues persist in the supplement market, with audits revealing that many OTC products contain dead organisms, different species than those listed on the label, or even antimicrobial resistance genes (Elkrief et al., 2025). 
+
+09 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+The regulatory status of probiotics is increasingly evolving toward stricter oversight, particularly when products are intended for disease treatment rather than general wellness. In the USA, most traditional probiotics are marketed as dietary supplements and are considered generally recognized as safe (GRAS) by the FDA, but they are not permitted to claim prevention or treatment of specific diseases. By contrast, NGPs intended for therapeutic use are typically regulated as LBPs and must follow drug-like development pathways. Regulatory approaches outside USA are multiple: in the European Union, additional classifications such as “foods for special medical purposes” may apply in certain countries; in Australia, the Therapeutic Goods Administration (TGA) regulates probiotics as foods or complementary medicines depending on the claims made; and in Canada, Health Canada generally classifies probiotics as Natural Health Products subject to pre-market authorization. Despite these regional differences, regulatory agencies are converging on a common expectation for NGPs, requiring rigorous strain characterization, clear provenance, and pharmaceutical-grade safety and efficacy data comparable to those demanded for conventional drugs. 
+
+rapidly develop resistance through mechanisms like surface receptor blockage or abortive infection (Furuyama and Sircili, 2021). Furthermore, individual phage-bacteria interactions can have unpredictable downstream effects on other community members, and some studies have linked the expansion of certain phages to aggravated intestinal inflammation and colitis (Gogokhia et al., 2019; Voorhees et al., 2020). 
+
+Regulatory agencies remain cautious regarding the use of bacteriophages to treat, cure, or prevent diseases of the gut, primarily due to concerns about ecological stability, the potential for horizontal gene transfer, and the durability of phage-induced perturbations within the complex gut microbiome. In the USA, the FDA classifies therapeutic bacteriophages under the LBP framework, requiring submission of an IND application. In contrast, as above described the EMA currently lacks a regulatory category equivalent to the LBP designation and instead evaluates bacteriophages under existing frameworks for biological medicinal products. Similarly, both Health Canada and TGA regulate bacteriophages as biological drugs. 
+
+##### Prebiotics 
+
+##### Bacteriophages 
+
+Bacteriophages, or phages, are naturally occurring viruses that specifically target and replicate within bacterial cells, offering a highly precise method for modulating the gut microbiome-host system (Karn et al., 2023). Unlike broad-spectrum antibiotics, phage therapy can utilize the viral lifecycle—particularly the lytic cycle, which results in the lysis of the bacterial cell—to selectively eliminate pathobionts or specific pathogen strains without disrupting beneficial commensal microbes (Lin et al., 2017). Therefore, they comprise a powerful potential tool to control the levels of specific strains in the human microbiome. Advances in synthetic biology now allow for the development of engineered phages that can deliver recombinant DNA payloads to particular gut organisms or neutralize specific virulence factors without inducing cell lysis, leaning in this last case the approach towards a molecular-level intervention (Hsu et al., 2020). Bacteriophages are integral to the regulation of the microbial population, and when directed as therapy, they could reshape gut metabolome as well. 
+
+The degree of maturity for phage-based microbiome modulation remains in the emerging and experimental phase (Mahmud et al., 2024; Voorhees et al., 2020). While preclinical evidence in mouse models—such as the use of phages to treat alcoholic liver disease or colorectal cancer—is robust, research into the mechanisms by which the gut microbiota prevents phage infection is currently categorized as being in an immature stage (Lin et al., 2017; Liu H. et al., 2025). Small-scale human safety trials have confirmed that specific phage cocktails are well-tolerated and can accumulate in the lower gut, but large-scale clinical validation of their efficacy across diverse human populations is still lacking (Mahmud et al., 2024). 
+
+The primary advantage of microbiota-directed bacteriophages is their potential exceptional specificity, which enables the targeting of individual bacterial strains associated with disease—such as _Klebsiella pneumoniae_ in IBD—while sparing the rest of the ecosystem (Federici et al., 2022). However, significant disadvantages exist, most notably the potential for bacteria to 
+
+Microbiota-directed prebiotics are defined as substrates that are selectively utilized by host microorganisms to confer a health benefit (Gibson et al., 2017; Gibson and Roberfroid, 1995; Sanders et al., 2019). Traditionally, these molecules consist of complex carbohydrates such as inulin, fructo-oligosaccharides, and resistant starch, which remain undigested in the upper gastrointestinal tract and reach the colon intact. There, they serve as key carbon sources for specific bacterial taxa, promoting their selective expansion (Gibson and Roberfroid, 1995; MonteagudoMera et al., 2016). Fermentation of these substrates by microbes, including _Lactobacillus_ and _Bifidobacterium_ , generates healthassociated metabolites such as SCFAs. Beyond SCFA production, the resulting microbial outgrowth can yield additional bioactive metabolites and suppress pathogen colonization through competitive exclusion. Although prebiotics are molecular entities, their biological effects manifest primarily at the strain and community level through modulation of microbial composition, motivating their inclusion in this section. 
+
+While prebiotics are well established for general health promotion and wellness, their use as primary therapeutic interventions for diseases such as IBD, cancer, or metabolic syndrome remains largely exploratory (Dewulf et al., 2013; Everard et al., 2011; Nicolucci et al., 2017; Sanders et al., 2019). Their major advantages include a strong safety profile, non-invasive administration, and cost-effectiveness compared with microbial transplants or conventional pharmacological agents. Moreover, prebiotics offer a practical means of reshaping microbial ecosystems at scale, potentially delivering pleiotropic benefits across multiple host pathways. However, these advantages are counterbalanced by important limitations, most notably limited specificity and pronounced inter-individual variability. Host responses to a given prebiotic are highly dependent on baseline microbiome composition, particularly the presence of taxa capable of metabolizing the substrate (De Preter et al., 2013; Salonen et al., 2014; Zeevi et al., 2015; Zmora et al., 2018). In some contexts, prebiotic supplementation may even produce paradoxical effects, 
+
+10 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+exacerbating inflammation in individuals lacking appropriate fermenting microbes (Armstrong et al., 2023). In addition, microbiome resilience often leads to rapid reversion toward baseline, dysbiotic states once supplementation is discontinued (Wang et al., 2024b). 
+
+Several strategies are being explored to improve the specificity and durability of prebiotic interventions. Co-administration of prebiotics with the probiotic strains that utilize them—an approach termed _synbiotics_ —has been proposed to enhance engraftment and functional targeting (Swanson et al., 2020), although clinical evidence for a consistent advantage remains mixed (Hou K. et al., 2022). An alternative and potentially more precise strategy is the development of synthetic prebiotics, including engineered glycans and polysaccharides designed to selectively engage defined microbial functions. Preclinical studies suggest that such compounds can attenuate intestinal inflammation and restore epithelial barrier integrity in models of colitis (Tolonen et al., 2022). 
+
+From a regulatory perspective, most prebiotics are currently marketed as dietary supplements or food additives and are therefore subject to relatively limited oversight. When prebiotics are developed explicitly for the treatment, prevention, or management of disease, however, they may fall under more stringent regulatory frameworks, including classification as “foods for special medical purposes” or, in some cases, the requirement to pursue formal clinical trial authorization, such as an IND application in the USA or equivalent Clinical Trial Application (CTA) pathways under the EMA, Health Canada, or the TGA. Looking ahead, the field is increasingly shifting toward precision microbiome modulation, leveraging metagenomic profiling and machine-learning approaches to predict individual responses and to support the development of standardized, clinical-grade prebiotic formulations (Zeevi et al., 2015). 
+
+proteins and signaling pathways. This therapeutic approach is currently in an emerging and experimental phase for clinical disease treatment, and while preclinical evidence in animal models is robust, human data is still primarily derived from early-stage pilot studies (Duan et al., 2024; Guggeis et al., 2025). A major milestone in this field was a pilot human trial demonstrating that a 3-month regimen of pasteurized _A. muciniphila_ safely improved insulin sensitivity and other metabolic markers in overweight individuals, providing proof of concept for postbiotic-based therapies in humans (Depommier et al., 2019). 
+
+The primary advantages of postbiotics include their well-defined chemical structure (particularly for metabolites and purified cellular components), stable dosing, and ease of storage and transport compared to live microbial therapies (Duan et al., 2024). They offer a superior safety profile by eliminating the risk of transmitting live pathogens and of horizontal transfer of antibiotic resistance genes. Furthermore, postbiotics do not require stable intestinal colonization to exert their effects, bypassing a major ecological hurdle faced by traditional probiotics. However, significant disadvantages include their restricted chemical space (by definition, they are of microbial origin), the restricted biological space (in most cases they tap from biological interactions already existing in nature), putative pharmacokinetic and pharmacodynamic issues, and the potential for “paradoxical effects” depending on the dosage and host context (Duan et al., 2024). 
+
+As described before for other interventions, the use of postbiotics can require a weak regulation if marketed as dietary supplements for general health, but if developed specifically to treat, prevent, or cure a human disease, it must follow the strict IND/CTA pathway, like a small-molecule drug. 
+
+##### Small-molecule drugs 
+
+### Molecular-level interventions 
+
+The third group of interventions include basically compounds of different origins and chemotypes that exert their effect at a molecular level. They can be both molecules from the microbiome itself (postbiotics) and synthetic molecules (smallmolecule drugs). In addition, while not compounds, in this class of intervention could be included emerging single-strain therapeutic probiotics such as ADS024 ( _Bacillus velezensis_ ), which produces proteases that cleave _C. difficile_ toxins for rCDI therapy (O’Donnell et al., 2022), _Saccharomyces_ strains engineered to produce recombinant proteins in the intestine (Kim et al., 2023), or synthetic bacteriophages designed to act through a specific molecular mechanism (see above). 
+
+##### Postbiotics 
+
+Postbiotics are broadly defined as bioactive compounds produced during a microbial process—including microbial metabolites like SCFAs, bacterial cell components, or inactivated (pasteurized) microbial cells—that confer a health benefit on the host (Malagón-Rojas et al., 2020; Salminen et al., 2021). Thus, they represent microbiome-derived molecules or molecular assemblies that act at the molecular level through direct interactions with host 
+
+Small-molecule interventions derived from synthetic medicinal chemistry aim to modulate the gut microbiome–host system by targeting specific microbial enzymatic activities or host receptors (indeed, potentially the whole human and microbial proteomes). Under this definition, antibiotics—whether narrow- or broadspectrum—are formally included; however, their primary mode of action is the elimination or growth suppression of pathogenic strains. However, microbiome research has expanded this paradigm toward the non-lethal and selective modulation of commensal and mutualistic microbial signaling pathways and host–microbe interactions, an approach that reduces selective pressure for resistance while broadening therapeutic applications and including host targets. Examples of these are inhibitors of bacterial metabolic pathways, such as β-glucuronidase (GUS) inhibitors to alleviate chemotherapy-induced toxicity by preventing the GUS to reactivate glucuronized anticancer compounds (Bhatt et al., 2020; Ervin et al., 2019; Wallace et al., 2010), or choline–TMA lyase inhibitors to limit production of the cardiovascular risk factor metabolite TMAO (Bodea et al., 2016; Bollenbach et al., 2020; Craciun et al., 2014; Craciun and Balskus, 2012; Roberts et al., 2018; Wang et al., 2015). In addition, this category encompasses molecular mimics of beneficial microbial metabolites targeting host receptors, including synthetic bile acid 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+11 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+derivatives (e.g., obeticholic acid) that agonize host receptors such as FXR and TGR5 for the treatment of metabolic and liver diseases (Chiang and Ferrell, 2019; Pellicciari et al., 2009; 2002), as well as synthetic indole-based agonists of PXR for the management of intestinal inflammation (Dvorak et al., 2020; Dvořák et al., 2024; 2020; Li et al., 2021). The degree of maturity for this approach is variable, such that the compounds targeting microbial enzymes remain in preclinical phases, while molecules modulating host receptors have reached Phases I-II and there are even cases like obeticholic acid, that has been approved for primary biliary cholangitis in the USA, although recently restricted in patients with advanced cirrhosis (FDA post, 2026). 
+
+The primary advantages of small molecules include their high specificity and precision, which allows for the modulation of individual microbial functions while preserving the overall diversity of the ecosystem. Unlike FMT or engineered strains, small molecules provide precise, dose-dependent, and reversible control, enabling modulation of even uncultured or genetically intractable microorganisms. They also allow for unique pharmacokinetic optimization, such as designing compounds with limited systemic absorption to minimize off-target effects in the host. Additional advantages come from its flexibility, since this approach permits to tap from an unrestricted chemical space, only limited by synthetic feasibility, as well as unrestricted biological space, open to the potential use of the whole human and microbial proteomes. The most significant disadvantage is the previous requirement for pinpointing a host or microbial target with causal association with a disease at a molecular level. 
+
+The current regulatory status for small molecules is a major strength too, as they follow a well-established drug development pathway. Unlike the LBPs, which require a specialized framework for living organisms which has been recently defined, smallmolecule inhibitors and metabolite mimics utilize the standard IND process. Because approximately 90% of current drugs are small molecules, the regulatory and manufacturing infrastructure is significantly more mature than for other microbiome-based modalities. 
+
+## Perspective 
+
+### Achievements to date 
+
+Targeting the human gut microbiome–host system constitutes a compelling and fundamentally new paradigm in drug discovery, with the potential to overcome several of the structural limitations currently confronting the pharmaceutical industry. By extending therapeutic exploration beyond humanderived biology, this approach unlocks access to previously unexplored chemobiological spaces, helping to address the increasing challenge of identifying patentable and clearly differentiated drug candidates and targets. In this context, our group has recently provided a systematic mapping of the existing chemobiological landscape in this field, together with a more than four-fold expansion achieved through validated predictions of novel metabolite–target interaction (Orgaz et al., 2024). By making this extensive set of predictions openly available, we 
+
+aim to catalyze experimental validation efforts and accelerate the discovery of new chemobiological spaces within the microbiome–host interface. 
+
+The gut microbiome offers a vast and largely untapped repertoire of small molecule chemotypes originating (totally or partially) from microbial metabolism. These microbial metabolites play central roles in host–microbiome communication and represent a rich source of novel scaffolds and pharmacophores for drug discovery. In this respect, they echo the historical success of therapeutics inspired by endogenous human metabolites—such as catecholamines, steroids, and folates—which have long served as templates for systemic drugs (Bofill et al., 2019). Harnessing the chemical diversity of microbial metabolites may likewise enable the development of innovative small-molecule therapeutics with novel mechanisms of action, distinct intellectual property profiles, and alternative physicochemical and structural constraints (Gil-Pichardo et al., 2023). Moreover, our recent statistical analysis of microbial metabolite–target interactions at atomic resolution indicates that these molecules stabilize their binding to proteins through functional groups and interaction patterns that differ from those typically exploited by orally administered systemic drugs, thereby revealing new design principles for drug discovery based on microbiome-derived compounds (Astigarraga et al., 2025b). 
+
+Beyond chemical diversity, this paradigm also opens the possibility of therapeutically targeting the gut metagenome, which is estimated to be approximately two orders of magnitude larger than the human genome (Grice and Segre, 2012). Whereas traditional antibiotic strategies primarily focused on eliminating pathogenic microorganisms, microbiome-targeted drug discovery instead emphasizes the modulation of the vastly larger and functionally diverse repertoire of commensal microbial strains and their genome products, often through non-lethal mechanisms. Accordingly, a growing number of small-molecule drug discovery efforts have centered on microbial metabolic enzymes, including bile salt hydrolases (Adhikari et al., 2021; 2020; Jones et al., 2026; Wang et al., 2023), glycoside hydrolases (Bhatt et al., 2020; E. Kowalewski and R. Redinbo, 2025; Ervin et al., 2019; Graboski et al., 2024; Pellock et al., 2018; Wallace et al., 2010), choline TMA-lyases (Bollenbach et al., 2020; Gabr and Świderek, 2020; Orman et al., 2019; Pathak et al., 2020; Roberts et al., 2018; Wang et al., 2015; Woo et al., 2024), ureases (Richards-Corke et al., 2025), and amino acid decarboxylases (Maini Rekdal et al., 2019; Williams et al., 2014). In parallel, several host proteins involved in host–microbiome signaling have been reprioritized as drug targets within this framework, including the nuclear receptors FXR (Ma et al., 2013; Pellicciari et al., 2002), PXR (Dvořák et al., 2020; Illés et al., 2020; Li et al., 2021; Sládeková et al., 2023b) and the AhR (Dvořák et al., 2021; Grycová et al., 2022; Sládeková et al., 2023a); as well as G-protein coupled receptors TGR5 (Chaudhari et al., 2021a; Pellicciari et al., 2009), GPR109A (Imbriglio et al., 2011) and GPR41/ 43 (Milligan et al., 2017). For recent reviews of the field, see (Ma et al., 2022; Woo et al., 2023). From a pharmaceutical development perspective, inhibitors of microbial enzymes remain predominantly in preclinical stages, whereas modulators of host receptors span a range of clinical phases: in most cases, they are in Phase I-II, although as mentioned before obeticholic acid, a synthetic bile 
+
+12 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+acid derivative, has been approved in the USA for the primary biliary cholangitis indication. Other examples of approved drugs targeting host targets in the gut are the anti-diabetic compounds acarbose, voglibose and miglitol, which inhibit intestinal α-glucosidases, although it has been recently demonstrated their inhibition of microbial isoforms of the enzyme too (Tan et al., 2018). 
+
+In addition to conventional small-molecule approaches, targeting the gut microbiome has given rise to a diverse set of novel drug modalities that are highly specific to this system, including FMT, probiotics, prebiotics, and postbiotics. Historically, these modalities have not been regulated as medicines _per se_ but rather marketed as OCT dietary supplements under the GRAS designation (probiotics, prebiotics, postbiotics) or administered as medical procedures in hospital settings under enforcement discretion (FMT). 
+
+A notable exception is represented by the FMT-derived products Rebyota and Vowst, which have recently obtained FDA approval as biological drugs for the prevention of rCDI. Their approval was enabled by the implementation of standardized manufacturing processes designed to ensure reproducible composition and functional activity, together with successful completion of Phase III clinical trials (FDA: Fecal Microbiota Products for B.E., 2024). These products exemplify the FDA’s category of LBPs. In contrast, the EMA and other agencies currently subsume such products under the broader category of biological medicinal products and have not yet granted marketing authorization to FMT-derived therapies. 
+
+Additional examples of standardized, donor-derived FMT products developed as LBPs include CP101 and RBX7455, for rCDI too; however, neither has achieved FDA approval to date: development of CP101 was discontinued following Phase III evaluation, while RBX7455 has not publicly progressed beyond early clinical development (Monday et al., 2024). 
+
+But LBPs need not be derived necessarily from donor stool. An alternative and increasingly prominent strategy involves NGPs composed of defined consortia of cultured microbial strains, offering greater compositional control, scalability, and mechanistic interpretability than donor-derived products. A leading example is VE303, a defined consortium of commensal _Clostridia_ strains indicated to prevent rCDI and currently in Phase III clinical development (Louie et al., 2023). Another non-donor LBP modality are bacteriophage cocktails like LBP-EC01, currently in Phase II for recurrent urinary tract infections by _E. coli_ (Kim et al., 2024). In this case, the phages contain a CRISPR-Cas3 payload that degrades the bacterial DNA upon infection. 
+
+By contrast, prebiotics and postbiotics remain less advanced as regulatory drug classes. A notable exception among prebioticlike agents is lactulose, a prescription drug approved for constipation and hepatic encephalopathy (HE) that predates the formal definition of “prebiotic,” yet functions mechanistically as one by selectively promoting the growth of saccharolytic, non-urease producing bacteria, which decreases the high ammonium levels causing HE (Bloom et al., 2021; Odenwald et al., 2023). Despite increasing clinical interest in both naturally derived and synthetic prebiotics, as well as in postbiotic preparations such as heat-inactivated bacterial products and microbial lysates, neither category has yet achieved broad regulatory approval as standalone 
+
+pharmaceutical drug classes, and most candidates remain in early-to mid-stage clinical development rather than Phase III. 
+
+### Challenges and the future ahead 
+
+Looking ahead, the maturation of the microbiome–host drug discovery field hinges on progress in two principal areas. First, there is a pressing need to deepen our understanding of the causal roles played by the microbiome in human disease, particularly at the molecular level (Chaudhari et al., 2021b). Advancing from association to causation to mechanism requires systematic progression along the pipeline of microbial profile-disease association → profile confirmation → causality in model systems → molecular characterization → validation in human cohorts → molecular mechanistic elucidation (Figure 1). Achieving this demands the coordinated application of multi-omics, epidemiological and interventional studies, functional metagenomics, gnotobiotic models, synthetic biology, and biochemical and cellular assays, increasingly integrated through computational approaches such as AI, Bioinformatics, and Cheminformatics. 
+
+Although often depicted as a linear process for conceptual clarity, in practice these steps are pursued iteratively and in parallel. For example, epidemiological studies combined with multi-omic profiling can narrow disease associations to a small set of candidate metabolites, which can then be linked to putative host targets based on prior knowledge and validated through focused mechanistic studies to establish causality (Mastrangelo et al., 2025). Conversely, functional metagenomic screens of disease-associated microbiomes can directly uncover previously unknown metabolite–host target interactions (Cohen et al., 2015), generating hypotheses that can be subsequently tested in gnotobiotic models and human cohorts. Moreover, the combination of multiomic datasets with AI, Cheminformatics, and Bioinformatics can also directly provide metabolite-target interactions statistically associated with disease for further experimental confirmation (Nuzzo et al., 2021). 
+
+A clear illustration of the need for molecular-level causal resolution is the role of the gut microbiome in neurodegeneration. Multiple, non-exclusive lines of evidence implicate the microbiome as an upstream contributor through at least two mechanistic axes: microbially derived metabolites, and heterologous amyloid cross-aggregation. Microbial metabolites have been shown to modulate microglial maturation, neuroinflammatory tone, and blood–brain barrier integrity, with altered metabolite profiles consistently reported in Parkinson’s and Alzheimer’s disease cohorts and supported by causality in gnotobiotic and metabolite supplementation models (Cryan et al., 2019; Dalile et al., 2019; Pascale et al., 2020; Sampson et al., 2016). In parallel, functional bacterial amyloids can promote heterologous nucleation of α-synuclein, amyloid-β, and tau despite limited sequence homology, thereby accelerating pathological protein aggregation (FernándezCalvet et al., 2024; Friedland and Chapman, 2017; Javed et al., 2020; Sampson, 2025). Disentangling the relative contributions and potential interplay of these mechanisms will be essential for the rational design of therapeutic strategies targeting the gut–brain axis. 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+13 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+Another area requiring further attention is the development of effective strategies for localized delivery of microbiome-targeted therapeutics. Localized delivery is essential because the upper gastrointestinal tract is a hostile environment where extreme acidity and digestive enzymes can inactivate LBPs, absorb small molecules, or denature biologics before they reach their target (Awad et al., 2022; McCoubrey et al., 2023). Furthermore, the resident microbiome itself can act as a delivery barrier by enzymatically inactivating drugs—as seen in the microbial reduction of digoxin—or by transforming compounds into toxic metabolites (Kamath et al., 2025a). Spatially precise delivery is also necessary for small-molecule inhibitors of microbial enzymes and gut-localized host receptors, where restriction to the intestinal lumen maximizes local drug exposure while minimizing offtarget interactions mediated by systemic circulation (Adhikari et al., 2021; Gil-Pichardo et al., 2023; Holmes et al., 2012). Finally, localized release helps overcome inter-individual physiological variability, such as shifts in luminal pH or accelerated transit times caused by disease states like IBD, which often cause conventional single-trigger delivery systems to fail (Kamath et al., 2025b). 
+
+In this area, we have recently developed an AI-based cheminformatic model to predict gut permanence from molecular structure that can be applied by medicinal and computational chemists when designing small molecule drugs with distribution restricted to the gut (Gil-Pichardo et al., 2023). From the Drug Delivery field, innovative solutions involve the socalled Microbiome-Active Drug Delivery Systems (MADDS), which leverage site-specific microbial stimuli to trigger therapeutic activation or release (Kamath et al., 2025a). Enzyme-responsive systems use fermentable polysaccharide coatings (like pectin or guar gum) or azo-linked prodrugs that remain intact in the proximal gut but are selectively degraded or cleaved by the dense anaerobic microbiota in the colon (Kamath et al., 2025a). To improve reliability, advanced multi-stimuli platforms such as Phloral and OPTICORE utilize parallel triggers, combining pHsensitive polymers with microbiota-degradable starch to ensure robust drug release even if individual physiological parameters fluctuate (Awad et al., 2022). Other advanced designs include redox-responsive hydrogels and reactive oxygen species (ROS)sensitive nanocarriers that target the high levels of oxidative stress found specifically at sites of colonic inflammation (Kamath et al., 2025a). 
+
+These specialized delivery technologies are critical for various microbiome-targeted therapeutic modalities. Probiotics, for example, require microencapsulation or “biofilm-mimetic” formulations to protect them from gastric acid and promote successful niche engraftment (Govender et al., 2013). Postbiotics in general and metabolites in particular like butyrate and propionate are often delivered via colonic-targeted tablets or as prebiotic conjugates (e.g., inulin-propionate ester) to overcome their naturally low oral bioavailability and short systemic half-lives (Awad et al., 2022). Similarly, oral FMT products increasingly rely on colon-specific coatings to provide scalable and less invasive alternatives to rectal administration (as used for RBX2660), while other formulations (e.g., Vowst) leverage acid-resistant bacterial spores to ensure distal gut delivery. Beyond microbiome- 
+
+directed therapies although related to it, localized delivery strategies are also being explored in oncology, where _in situ_ inactivation of systemic antibiotics within the large intestine aims to preserve commensal microbiota integrity and maintain responsiveness to immune checkpoint inhibitors (Elkrief et al., 2025). 
+
+## Conclusion 
+
+Targeting the human gut microbiome-host system has opened multiple exciting avenues for drug discovery that span new chemobiological spaces, drug modalities, biodistribution, and drug delivery methods. The success of these therapies depends on integrated microbiome research across multiple levels to better elucidate the underlying chemistry and biology of this fascinating system. This Perspective shows the high potential of this research field, that is demonstrated by several drugs already in the clinic or very close to it. 
+
+## Data availability statement 
+
+The original contributions presented in the study are included in the article, further inquiries can be directed to the corresponding author. 
+
+## Author contributions 
+
+GC: Writing – original draft, Writing – review and editing. 
+
+## Funding 
+
+The author(s) declared that financial support was received for this work and/or its publication. This work has been funded by grant PID 2021-127318OB-I00 funded by MCIN/AEI/10.13039/ 501100011033 and by “ERDF A way of making Europe”. 
+
+## Conflict of interest 
+
+The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest. 
+
+## Generative AI statement 
+
+The author(s) declared that generative AI was used in the creation of this manuscript. The figures were generated by ChatGPT following instructions of the author. 
+
+Any alternative text (alt text) provided alongside figures in this article has been generated by Frontiers with the support of artificial intelligence and reasonable efforts have been made to ensure accuracy, including review by the authors wherever possible. If you identify any issues, please contact us. 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+14 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+## Publisher’s note 
+
+All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated 
+
+organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher. 
+
+## References 
+
+Adhikari, A. A., Seegar, T. C. M., Ficarro, S. B., McCurry, M. D., Ramachandran, D., Yao, L., et al. (2020). Development of a covalent inhibitor of gut bacterial bile salt hydrolases. _Nat. Chem. Biol._ 16, 318–326. doi:10.1038/s41589-020-0467-3 
+
+Adhikari, A. A., Ramachandran, D., Chaudhari, S. N., Powell, C. E., Et, A., McCurry, M. D., et al. (2021). A gut-restricted lithocholic acid analog as an inhibitor of gut bacterial bile salt hydrolases. _ACS Chem. Biol._ 16, 1401–1412. doi:10.1021/acschembio.1c00192 
+
+Agus, A., Clément, K., and Sokol, H. (2021). Gut microbiota-derived metabolites as central regulators in metabolic disorders. _Gut_ 70, 1174–1182. doi:10.1136/gutjnl-2020323071 
+
+Almeida, A., Nayfach, S., Boland, M., Strozzi, F., Beracochea, M., Shi, Z. J., et al. (2021). A unified catalog of 204,938 reference genomes from the human gut microbiome. _Nat. Biotechnol._ 39, 105–114. doi:10.1038/s41587-020-0603-3 
+
+Anwer, E. K. E., Ajagbe, M., Sherif, M., Musaibah, A. S., Mahmoud, S., ElBanbi, A., et al. (2025). Gut microbiota secondary metabolites: key roles in GI tract cancers and infectious diseases. _Biomedicines_ 13, 100. doi:10.3390/biomedicines13010100 
+
+Armstrong, H. K., Bording-Jorgensen, M., Santer, D. M., Zhang, Z., Valcheva, R., Rieger, A. M., et al. (2023). Unfermented β-fructan fibers fuel inflammation in select inflammatory bowel disease patients. _Gastroenterology_ 164, 228–240. doi:10.1053/j. gastro.2022.09.034 
+
+Arumugam, M., Raes, J., Pelletier, E., Le Paslier, D., Yamada, T., Mende, D. R., et al. (2011). Enterotypes of the human gut microbiome. _Nature_ 473, 174–180. doi:10.1038/ nature09944 
+
+Astigarraga, M., Sánchez-Ruiz, A., and Colmenarejo, G. (2025a). Conformal predictionbased machine learning in Cheminformatics: current applications and new challenges. _Artif. Intell. Life Sci._ 7, 100127. doi:10.1016/j.ailsci.2025.100127 
+
+Astigarraga, M., Sánchez-Ruiz, A., Diop-Aw, A., Quintero, R., and Colmenarejo, G. (2025b). How do microbial metabolites interact with their protein targets? _J. Chem. Inf. Model._ 65, 201–213. doi:10.1021/acs.jcim.4c01875 
+
+Awad, A., Madla, C. M., McCoubrey, L. E., Ferraro, F., Gavins, F. K. H., Buanz, A., et al. (2022). Clinical translation of advanced colonic drug delivery technologies. _Adv. Drug Deliv. Rev._ 181, 114076. doi:10.1016/j.addr.2021.114076 
+
+Baquero, F., and Nombela, C. (2012). The microbiome as a human organ. _Clin. Microbiol. Infect._ 18, 2–4. doi:10.1111/j.1469-0691.2012.03916.x 
+
+Bhatt, A. P., Pellock, S. J., Biernat, K. A., Walton, W. G., Wallace, B. D., Creekmore, B. C., et al. (2020). Targeted inhibition of gut bacterial β-glucuronidase activity enhances anticancer drug efficacy. _Proc. Natl. Acad. Sci._ 117, 7374–7381. doi:10.1073/pnas. 1918095117 
+
+Blanco, M.-J., Gardinier, K. M., and Namchuk, M. N. (2022). Advancing new chemical modalities into clinical studies. _ACS Med. Chem. Lett._ 13, 1691–1698. doi:10.1021/ acsmedchemlett.2c00375 
+
+Bloom, P. P., Tapper, E. B., Young, V. B., and Lok, A. S. (2021). Microbiome therapeutics for hepatic encephalopathy. _J. Hepatol._ 75, 1452–1464. doi:10.1016/j. jhep.2021.08.004 
+
+Bodea, S., Funk, M. A., Balskus, E. P., and Drennan, C. L. (2016). Molecular basis of C–N bond cleavage by the glycyl radical enzyme choline trimethylamine-lyase. _Cell. Chem. Biol._ 23, 1206–1216. doi:10.1016/j.chembiol.2016.07.020 
+
+Bofill, A., Jalencas, X., Oprea, T. I., and Mestres, J. (2019). The human endogenous metabolome as a pharmacology baseline for drug discovery. _Drug Discov. Today_ 24, 1806–1820. doi:10.1016/j.drudis.2019.06.007 
+
+Bollenbach, M., Ortega, M., Orman, M., Drennan, C. L., and Balskus, E. P. (2020). Discovery of a cyclic choline analog that inhibits anaerobic choline metabolism by human gut bacteria. _ACS Med. Chem. Lett._ 11, 1980–1985. doi:10.1021/acsmedchemlett. 0c00005 
+
+Brody, H. (2020). The gut microbiome. _Nature_ 577, S5. doi:10.1038/d41586-02000194-2 
+
+Brusnic, O., Onisor, D., Boicean, A., Hasegan, A., Ichim, C., Guzun, A., et al. (2024). Fecal microbiota transplantation: insights into Colon carcinogenesis and immune regulation. _J. Clin. Med._ 13, 6578. doi:10.3390/jcm13216578 
+
+Cao, Y., Aquino-Martinez, R., Hutchison, E., Allayee, H., Lusis, A. J., and Rey, F. E. (2022a). Role of gut microbe-derived metabolites in cardiometabolic diseases: systems based approach. _Mol. Metab._ 64, 101557. doi:10.1016/j.molmet.2022.101557 
+
+Cao, Y., Oh, J., Xue, M., Huh, W. J., Wang, J., Gonzalez-Hernandez, J. A., et al. (2022b). Commensal microbiota from patients with inflammatory bowel disease produce genotoxic metabolites. _Science_ 378, eabm3233. doi:10.1126/science.abm3233 
+
+Chaudhari, S. N., Harris, D. A., Aliakbarian, H., Luo, J. N., Henke, M. T., Subramaniam, R., et al. (2021a). Bariatric surgery reveals a gut-restricted TGR5 agonist with antidiabetic effects. _Nat. Chem. Biol._ 17, 20–29. doi:10.1038/s41589-020-0604-z 
+
+Chaudhari, S. N., McCurry, M. D., and Devlin, A. S. (2021b). Chains of evidence from correlations to causal molecules in microbiome-linked diseases. _Nat. Chem. Biol._ 17, 1046–1056. doi:10.1038/s41589-021-00861-z 
+
+Chen, H., Nwe, P.-K., Yang, Y., Rosen, C. E., Bielecka, A. A., Kuchroo, M., et al. (2019). A forward chemical genetic screen reveals gut microbiota metabolites that modulate host physiology. _Cell._ 177, 1217–1231.e18. doi:10.1016/j.cell.2019.03.036 
+
+Chiang, J. Y. L., and Ferrell, J. M. (2019). Bile acids as metabolic regulators and nutrient sensors. _Annu. Rev. Nutr._ 39, 175–200. doi:10.1146/annurev-nutr-082018-124344 
+
+Cohen, L. J., Kang, H.-S., Chu, J., Huang, Y.-H., Gordon, E. A., Reddy, B. V. B., et al. (2015). Functional metagenomic discovery of bacterial effectors in the human microbiome and isolation of commendamide, a GPCR G2A/132 agonist. _Proc. Natl. Acad. Sci._ 112, E4825–E4834. doi:10.1073/pnas.1508737112 
+
+Cohen, L. J., Esterhazy, D., Kim, S.-H., Lemetre, C., Aguilar, R. R., Gordon, E. A., et al. (2017). Commensal bacteria make GPCR ligands that mimic human signalling molecules. _Nature_ 549, 48–53. doi:10.1038/nature23874 
+
+Collins, S. L., Stine, J. G., Bisanz, J. E., Okafor, C. D., and Patterson, A. D. (2023). Bile acids and the gut microbiota: metabolic interactions and impacts on disease. _Nat. Rev. Microbiol._ 21, 236–247. doi:10.1038/s41579-022-00805-x 
+
+Craciun, S., and Balskus, E. P. (2012). Microbial conversion of choline to trimethylamine requires a glycyl radical enzyme. _Proc. Natl. Acad. Sci._ 109, 21307–21312. doi:10.1073/ pnas.1215689109 
+
+Craciun, S., Marks, J. A., and Balskus, E. P. (2014). Characterization of choline trimethylamine-lyase expands the chemistry of glycyl radical enzymes. _ACS Chem. Biol._ 9, 1408–1413. doi:10.1021/cb500113p 
+
+Cryan, J. F., O’Riordan, K. J., Cowan, C. S. M., Sandhu, K. V., Bastiaanssen, T. F. S., Boehme, M., et al. (2019). The microbiota-gut-brain axis. _Physiol. Rev._ 99, 1877–2013. doi:10.1152/physrev.00018.2018 
+
+Cully, M. (2019). Microbiome therapeutics go small molecule. _Nat. Rev. Drug Discov._ 18, 569–572. doi:10.1038/d41573-019-00122-8 
+
+Dakal, T. C., Xu, C., and Kumar, A. (2025). Advanced computational tools, artificial intelligence and machine-learning approaches in gut microbiota and biomarker identification. _Front. Med. Technol._ 6, 1434799. doi:10.3389/fmedt.2024.1434799 
+
+Dalile, B., Van Oudenhove, L., Vervliet, B., and Verbeke, K. (2019). The role of shortchain fatty acids in microbiota–gut–brain communication. _Nat. Rev. Gastroenterol. Hepatol._ 16, 461–478. doi:10.1038/s41575-019-0157-3 
+
+Daliri, E.B.-M., Wei, S., Oh, D. H., and Lee, B. H. (2017). The human microbiome and metabolomics: current concepts and applications. _Crit. Rev. Food Sci. Nutr._ 57, 3565–3576. doi:10.1080/10408398.2016.1220913 
+
+Dawkins, J. J., and Gerber, G. K. (2025). MMETHANE: interpretable AI for predicting host status from microbial composition and metabolomics data. _Microbiome_ 14, 21. doi:10.1186/s40168-025-02270-z 
+
+De Preter, V., Joossens, M., Ballet, V., Shkedy, Z., Rutgeerts, P., Vermeire, S., et al. (2013). Metabolic profiling of the impact of Oligofructose-Enriched inulin in crohn’s disease patients: a double-blinded randomized controlled trial. _Clin. Transl. Gastroenterol._ 4, e30. doi:10.1038/ctg.2012.24 
+
+De Vadder, F., Kovatcheva-Datchary, P., Goncalves, D., Vinera, J., Zitoun, C., Duchampt, A., et al. (2014). Microbiota-generated metabolites promote metabolic benefits via gut-brain neural circuits. _Cell._ 156, 84–96. doi:10.1016/j.cell.2013.12.016 
+
+Depommier, C., Everard, A., Druart, C., Plovier, H., Van Hul, M., Vieira-Silva, S., et al. (2019). Supplementation with Akkermansia muciniphila in overweight and Obese human volunteers: a proof-of-concept exploratory study. _Nat. Med._ 25, 1096–1103. doi:10.1038/s41591-019-0495-2 
+
+Dewulf, E. M., Cani, P. D., Claus, S. P., Fuentes, S., Puylaert, P. G., Neyrinck, A. M., et al. (2013). Insight into the prebiotic concept: lessons from an exploratory, double blind intervention study with inulin-type fructans in Obese women. _Gut_ 62, 1112–1121. doi:10.1136/gutjnl-2012-303304 
+
+Dietert, R., and Dietert, J. (2012). The completed self: an immunological view of the human-microbiome superorganism and risk of chronic diseases. _Entropy_ 14, 2036–2065. doi:10.3390/e14112036 
+
+Donia, M. S., Cimermancic, P., Schulze, C. J., Wieland Brown, L. C., Martin, J., Mitreva, M., et al. (2014). A systematic analysis of biosynthetic gene clusters in the human 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+15 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+microbiome reveals a common family of antibiotics. _Cell._ 158, 1402–1414. doi:10.1016/j. cell.2014.08.032 
+
+Doron, S., and Snydman, D. R. (2015). Risk and safety of probiotics. _Clin. Infect. Dis._ 60, S129–S134. doi:10.1093/cid/civ085 
+
+Drug Discovery News, (2026). Blockbuster drugs face a massive patent cliff in 2026 Available online at: https://www.drugdiscoverynews.com/blockbuster-drugs-face-amassive-patent-cliff-in-2026-17019 (Accessed 25, May, 2026). 
+
+Duan, Y.-F., Dai, J.-H., Lu, Y.-Q., Qiao, H., and Liu, N. (2024). Disentangling the molecular mystery of tumour–microbiota interactions: microbial metabolites. _Clin. Transl. Med._ 14, e70093. doi:10.1002/ctm2.70093 
+
+Duffy, M. J., Synnott, N. C., O’Grady, S., and Crown, J. (2022). Targeting p53 for the treatment of cancer. _Semin. Cancer Biol., New Biological Immunological Approaches Cancer Therapy Basic Clinical Aspects_ 79, 58–67. doi:10.1016/j.semcancer.2020.07.005 
+
+Dvorak, Z., Klapholz, M., Burris, T. P., Willing, B. P., Gioiello, A., Pellicciari, R., et al. (2020). Weak microbial metabolites: a treasure trove for using biomimicry to discover and optimize drugs. _Mol. Pharmacol._ 98, 343–349. doi:10.1124/molpharm.120.000035 
+
+Dvořák, Z., Kopp, F., Costello, C. M., Kemp, J. S., Li, H., Vrzalová, A., et al. (2020). Targeting the pregnane X receptor using microbial metabolite mimicry. _EMBO Mol. Med._ 12, e11621. doi:10.15252/emmm.201911621 
+
+Dvořák, Z., Poulíková, K., and Mani, S. (2021). Indole scaffolds as a promising class of the aryl hydrocarbon receptor ligands. _Eur. J. Med. Chem._ 215, 113231. doi:10.1016/j. ejmech.2021.113231 
+
+Dvořák, Z., Vyhlídalová, B., Pečinková, P., Li, H., Anzenbacher, P., Špičáková, A., et al. (2024). _In vitro_ safety signals for potential clinical development of the anti-inflammatory pregnane X receptor agonist FKK6. _Bioorg. Chem._ 144, 107137. doi:10.1016/j.bioorg. 2024.107137 
+
+Eckburg, P. B., Bik, E. M., Bernstein, C. N., Purdom, E., Dethlefsen, L., Sargent, M., et al. (2005). Diversity of the human intestinal microbial flora. _Science_ 308, 1635–1638. doi:10. 1126/science.1110591 
+
+Ehrlich, S. D. (2011). “MetaHIT: the european union project on metagenomics of the human intestinal tract,” in _Metagenomics of the Human Body_ . Editor K. E. Nelson (New York, NY: Springer), 307–316. doi:10.1007/978-1-4419-7089-3_15 
+
+Elkrief, A., Pidgeon, R., Maleki Vareki, S., Messaoudene, M., Castagner, B., and Routy, B. (2025). The gut microbiome as a target in cancer immunotherapy: opportunities and challenges for drug development. _Nat. Rev. Drug Discov._ 24, 1–20. doi:10.1038/s41573025-01211-7 
+
+Ervin, S. M., Hanley, R. P., Lim, L., Walton, W. G., Pearce, K. H., Bhatt, A. P., et al. (2019). Targeting Regorafenib-Induced toxicity through inhibition of gut microbial β- Glucuronidases. _ACS Chem. Biol._ 14, 2737–2744. doi:10.1021/acschembio.9b00663 
+
+Everard, A., Lazarevic, V., Derrien, M., Girard, M., Muccioli, G. G., Neyrinck, A. M., et al. (2011). Responses of gut microbiota and glucose and lipid metabolism to prebiotics in genetic Obese and diet-induced leptin-resistant mice. _Diabetes_ 60, 2775–2786. doi:10. 2337/db11-0227 
+
+Fan, Y., and Pedersen, O. (2021). Gut microbiota in human metabolic health and disease. _Nat. Rev. Microbiol._ 19, 55–71. doi:10.1038/s41579-020-0433-9 
+
+FDA post (2024). _Fecal Microbiota for Transplantation: Safety Alert - Risk of Serious Adverse Events Likely due to Transmission of Pathogenic Organisms_ . FDA. Available online at: https://www.fda.gov/safety/medical-product-safety-information/fecalmicrobiota-transplantation-safety-alert-risk-serious-adverse-events-likely-duetransmission (Accessed May 25, 2026). 
+
+FDA post (2026). _Due to Risk of Serious Liver Injury, FDA Restricts Use of Ocaliva (Obeticholic Acid) in Primary Biliary Cholangitis (PBC) Patients with Advanced Cirrhosis_ . FDA. Available online at: https://www.fda.gov/drugs/drug-safety-andavailability/due-risk-serious-liver-injury-fda-restricts-use-ocaliva-obeticholic-acidprimary-biliary-cholangitis. (Accessed May 25, 2026). 
+
+FDA: Fecal Microbiota Products for B.E. (2024). _Fecal Microbiota Products_ . Available online at: https://www.fda.gov/vaccines-blood-biologics/fecal-microbiota-products (Accessed May 25, 2026). 
+
+Federici, S., Kredo-Russo, S., Valdés-Mas, R., Kviatcovsky, D., Weinstock, E., Matiuhin, Y., et al. (2022). Targeted suppression of human IBD-Associated gut microbiota commensals by phage consortia for treatment of intestinal inflammation. _Cell._ 185, 2879–2898.e24. doi:10.1016/j.cell.2022.07.003 
+
+Fernández-Calvet, A., Matilla-Cuenca, L., Izco, M., Navarro, S., Serrano, M., Ventura, S., et al. (2024). Gut microbiota produces biofilm-associated amyloids with potential for neurodegeneration. _Nat. Commun._ 15, 4150. doi:10.1038/s41467-024-48309-x 
+
+Ferretti, P., Johnson, K., Priya, S., and Blekhman, R. (2025). Genomics of host–microbiome interactions in humans. _Nat. Rev. Genet._ 27, 1–19. doi:10.1038/ s41576-025-00849-8 
+
+Fiorucci, S., and Distrutti, E. (2015). Bile acid-activated receptors, intestinal microbiota, and the treatment of metabolic disorders. _Trends Mol. Med._ 21, 702–714. doi:10.1016/j. molmed.2015.09.001 
+
+Fobofou, S. A., and Savidge, T. (2022). Microbial metabolites: cause or consequence in gastrointestinal disease? _Am. J. Physiol.-Gastrointest. Liver Physiol._ 322, G535–G552. doi:10.1152/ajpgi.00008.2022 
+
+Friedland, R. P., and Chapman, M. R. (2017). The role of microbial amyloid in neurodegeneration. _PLOS Pathog._ 13, e1006654. doi:10.1371/journal.ppat.1006654 
+
+Frost, G., Sleeth, M. L., Sahuri-Arisoylu, M., Lizarbe, B., Cerdan, S., Brody, L., et al. (2014). The short-chain fatty acid acetate reduces appetite _via_ a central homeostatic mechanism. _Nat. Commun._ 5, 3611. doi:10.1038/ncomms4611 
+
+Furuyama, N., and Sircili, M. P. (2021). Outer membrane vesicles (OMVs) produced by gram-negative bacteria: structure, functions, biogenesis, and vaccine application. _Biomed. Res. Int._ 2021, 1490732. doi:10.1155/2021/1490732 
+
+Gabr, M., and Świderek, K. (2020). Discovery of a histidine-based scaffold as an inhibitor of gut microbial choline trimethylamine-lyase. _ChemMedChem_ 15, 2273–2279. doi:10. 1002/cmdc.202000571 
+
+Gao, C., Major, A., Rendon, D., Lugo, M., Jackson, V., Shi, Z., et al. (2015). Histamine H2 receptor-mediated suppression of intestinal inflammation by probiotic Lactobacillus reuteri. _mBio_ 6, e01358. doi:10.1128/mbio.01358-15 
+
+Gibson, G. R., and Roberfroid, M. B. (1995). Dietary modulation of the human colonic microbiota: introducing the concept of prebiotics. _J. Nutr._ 125, 1401–1412. doi:10.1093/ jn/125.6.1401 
+
+Gibson, G. R., Hutkins, R., Sanders, M. E., Prescott, S. L., Reimer, R. A., Salminen, S. J., et al. (2017). Expert consensus document: the international scientific association for probiotics and prebiotics (ISAPP) consensus statement on the definition and scope of prebiotics. _Nat. Rev. Gastroenterol. Hepatol._ 14, 491–502. doi:10.1038/nrgastro.2017.75 
+
+Gil-Pichardo, A., Sánchez-Ruiz, A., and Colmenarejo, G. (2023). Analysis of metabolites in human gut: illuminating the design of gut-targeted drugs. _J. Cheminformatics_ 15, 96. doi:10.1186/s13321-023-00768-y 
+
+Gilbert, J. A., Blaser, M. J., Caporaso, J. G., Jansson, J. K., Lynch, S. V., and Knight, R. (2018). Current understanding of the human microbiome. _Nat. Med._ 24, 392–400. doi:10.1038/nm.4517 
+
+Gogokhia, L., Buhrke, K., Bell, R., Hoffman, B., Brown, D. G., Hanke-Gogokhia, C., et al. (2019). Expansion of bacteriophages is linked to aggravated intestinal inflammation and colitis. _Cell. Host Microbe_ 25, 285–299.e8. doi:10.1016/j.chom.2019.01.008 
+
+Govender, M., Choonara, Y. E., Kumar, P., Du Toit, L. C., Van Vuuren, S., and Pillay, V. (2013). A review of the advancements in probiotic delivery: conventional vs. nonconventional formulations for intestinal flora supplementation. _AAPS PharmSciTech_ 15, 29–43. doi:10.1208/s12249-013-0027-1 
+
+Graboski, A. L., Simpson, J. B., Pellock, S. J., Mehta, N., Creekmore, B. C., Ariyarathna, Y., et al. (2024). Advanced piperazine-containing inhibitors target microbial β- glucuronidases linked to gut toxicity. _RSC Chem. Biol._ 5, 853–865. doi:10.1039/ D4CB00058G 
+
+Gregory, J. C., Buffa, J. A., Org, E., Wang, Z., Levison, B. S., Zhu, W., et al. (2015). Transmission of atherosclerosis susceptibility with gut microbial transplantation. _J. Biol. Chem._ 290, 5647–5660. doi:10.1074/jbc.M114.618249 
+
+Grice, E. A., and Segre, J. A. (2012). The human microbiome: our second genome. _Annu. Rev. Genomics Hum. Genet._ 13, 151–170. doi:10.1146/annurev-genom-090711-163814 
+
+Grycová, A., Joo, H., Maier, V., Illés, P., Vyhlídalová, B., Poulíková, K., et al. (2022). Targeting the aryl hydrocarbon receptor with microbial metabolite mimics alleviates experimental colitis in mice. _J. Med. Chem._ 65, 6859–6868. doi:10.1021/acs.jmedchem. 2c00208 
+
+Guggeis, M. A., Harris, D. M., Welz, L., Rosenstiel, P., and Aden, K. (2025). Microbiotaderived metabolites in inflammatory bowel disease. _Semin. Immunopathol._ 47, 19. doi:10.1007/s00281-025-01046-9 
+
+Guijas, C., Montenegro-Burke, J. R., Domingo-Almenara, X., Palermo, A., Warth, B., Hermann, G., et al. (2018). METLIN: a technology platform for identifying knowns and unknowns. _Anal. Chem._ 90, 3156–3164. doi:10.1021/acs.analchem.7b04424 
+
+Guo, C.-J., Allen, B. M., Hiam, K. J., Dodd, D., Van Treuren, W., Higginbottom, S., et al. (2019). Depletion of microbiome-derived molecules in the host using clostridium genetics. _Science_ 366, eaav1282. doi:10.1126/science.aav1282 
+
+Guzior, D. V., and Quinn, R. A. (2021). Review: microbial transformations of human bile acids. _Microbiome_ 9, 140. doi:10.1186/s40168-021-01101-1 
+
+Ha, C. W., Lam, Y. Y., and Holmes, A. J. (2014). Mechanistic links between gut microbial community dynamics, microbial functions and metabolic health. _World J. Gastroenterol._ 20, 16498–16517. doi:10.3748/wjg.v20.i44.16498 
+
+Hemphill, C. S., and Sampat, B. N. (2012). Evergreening, patent challenges, and effective market life in pharmaceuticals. _J. Health Econ._ 31, 327–339. doi:10.1016/j.jhealeco.2012. 01.004 
+
+Hill, C., Guarner, F., Reid, G., Gibson, G. R., Merenstein, D. J., Pot, B., et al. (2014). The international scientific association for probiotics and prebiotics consensus statement on the scope and appropriate use of the term probiotic. _Nat. Rev. Gastroenterol. Hepatol._ 11, 506–514. doi:10.1038/nrgastro.2014.66 
+
+Holmes, E., Kinross, J., Gibson, G. R., Burcelin, R., Jia, W., Pettersson, S., et al. (2012). Therapeutic modulation of microbiota-host metabolic interactions. _Sci. Transl. Med._ 4, 137rv6. doi:10.1126/scitranslmed.3004244 
+
+Hopkins, A. L., and Groom, C. R. (2002). The druggable genome. _Nat. Rev. Drug Discov._ 1, 727–730. doi:10.1038/nrd892 
+
+16 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+Hou, H., Chen, D., Zhang, K., Zhang, W., Liu, T., Wang, S., et al. (2022). Gut microbiotaderived short-chain fatty acids and colorectal cancer: ready for clinical translation? _Cancer Lett._ 526, 225–235. doi:10.1016/j.canlet.2021.11.027 
+
+Hou, K., Wu, Z. X., Chen, X. Y., Wang, J. Q., Zhang, D., Xiao, C., et al. (2022). Microbiota in health and diseases. _Signal Transduct. Target. Ther._ 7, 1–28. doi:10.1038/ s41392-022-00974-4 
+
+Howarth, G. S., and Wang, H. (2013). Role of endogenous microbiota, probiotics and their biological products in human health. _Nutrients_ 5, 58–81. doi:10.3390/nu5010058 
+
+Hsu, B. B., Way, J. C., and Silver, P. A. (2020). Stable neutralization of a virulence factor in bacteria using temperate phage in the mammalian gut. _mSystems_ 5, e00013–20. doi:10.1128/msystems.00013-20 
+
+Iliev, I. D., Ananthakrishnan, A. N., and Guo, C.-J. (2025). Microbiota in inflammatory bowel disease: mechanisms of disease and therapeutic opportunities. _Nat. Rev. Microbiol._ 23, 509–524. doi:10.1038/s41579-025-01163-0 
+
+Illés, P., Krasulová, K., Vyhlídalová, B., Poulíková, K., Marcalíková, A., Pečinková, P., et al. (2020). Indole microbial intestinal metabolites expand the repertoire of ligands and agonists of the human pregnane X receptor. _Toxicol. Lett._ 334, 87–93. doi:10.1016/j. toxlet.2020.09.015 
+
+Imbriglio, J. E., DiRocco, D., Bodner, R., Raghavan, S., Chen, W., Marley, D., et al. (2011). The discovery of high affinity agonists of GPR109a with reduced serum shift and improved ADME properties. _Bioorg. Med. Chem. Lett._ 21, 2721–2724. doi:10.1016/j. bmcl.2010.11.116 
+
+Ito, S., and Yoshida, M. (2014). Protein-bound uremic toxins: new culprits of cardiovascular events in chronic kidney disease patients. _Toxins_ 6, 665–678. doi:10. 3390/toxins6020665 
+
+Jans, M., and Vereecke, L. (2025). A guide to germ-free and gnotobiotic mouse technology to study health and disease. _FEBS J._ 292, 1228–1251. doi:10.1111/febs.17124 
+
+Javed, I., Zhang, Z., Adamcik, J., Andrikopoulos, N., Li, Y., Otzen, D. E., et al. (2020). Accelerated amyloid beta pathogenesis by bacterial amyloid FapC. _Adv. Sci._ 7, 2001299. doi:10.1002/advs.202001299 
+
+Jones, E. V., Wang, Y., Wei, W., Reed, J. C., Chaudhari, S. N., Li, D. K., et al. (2026). Bile salt hydrolase activity as a rational target for MASLD therapy. _Gut Microbes_ 18, 2608437. doi:10.1080/19490976.2025.2608437 
+
+Kaiko, G. E., Ryu, S. H., Koues, O. I., Collins, P. L., Solnica-Krezel, L., Pearce, E. J., et al. (2016). The colonic crypt protects stem cells from microbiota-derived metabolites. _Cell._ 165, 1708–1720. doi:10.1016/j.cell.2016.05.018 
+
+Kamath, S., Ariaee, A., Abdelhafez, A., Asif, Z., Chan, N. S. L., Collins, K., et al. (2025a). Microbiome-active drug delivery systems (MADDS): leveraging microbial stimuli for controlled drug release. _Adv. Drug Deliv. Rev._ 227, 115720. doi:10.1016/j.addr.2025. 115720 
+
+Kamath, S., Bryant, R. V., Costello, S. P., Day, A. S., Forbes, B., Haifer, C., et al. (2025b). Translational strategies for oral delivery of faecal microbiota transplantation. _Gut_ 74, 2096–2117. doi:10.1136/gutjnl-2025-335077 
+
+Kao, D., Roach, B., Silva, M., Beck, P., Rioux, K., Kaplan, G. G., et al. (2017). Effect of oral Capsule– vs colonoscopy-delivered fecal microbiota transplantation on recurrent _Clostridium difficile_ infection: a randomized clinical trial. _JAMA_ 318, 1985–1993. doi:10.1001/jama.2017.17077 
+
+Karn, S. L., Gangwar, M., Kumar, R., Bhartiya, S. K., and Nath, G. (2023). Phage therapy: a revolutionary shift in the management of bacterial infections, pioneering new Horizons in clinical practice, and reimagining the arsenal against microbial pathogens. _Front. Med._ 10, 1209782. doi:10.3389/fmed.2023. 1209782 
+
+Kassam, Z., Lee, C. H., Yuan, Y., and Hunt, R. H. (2013). Fecal microbiota transplantation forClostridium difficileInfection: systematic review and metaanalysis. _Off. J. Am. Coll. Gastroenterol. ACG_ 108, 500–508. doi:10.1038/ajg.2013.59 Kelleher, K. J., Sheils, T. K., Mathias, S. L., Yang, J. J., Metzger, V. T., Siramshetty, V. B., et al. (2023). Pharos 2023: an integrated resource for the understudied human proteome. _Nucleic Acids Res._ 51, D1405–D1416. doi:10.1093/nar/gkac1033 
+
+Kelly, C. J., Zheng, L., Campbell, E. L., Saeedi, B., Scholz, C. C., Bayless, A. J., et al. (2015). Crosstalk between microbiota-derived short-chain fatty acids and intestinal epithelial HIF augments tissue barrier function. _Cell. Host Microbe_ 17, 662–671. doi:10.1016/j. chom.2015.03.005 
+
+Kennedy, E. A., King, K. Y., and Baldridge, M. T. (2018). Mouse microbiota models: comparing germ-free mice and antibiotics treatment as tools for modifying gut bacteria. _Front. Physiol._ 9, 1534. doi:10.3389/fphys.2018.01534 
+
+Khalil, M., Ciaula, A. D., Mahdi, L., Jaber, N., Palo, D. M. D., Graziani, A., et al. (2024). Unraveling the role of the human gut microbiome in health and diseases. _Microorganisms_ 12, 2333. doi:10.3390/microorganisms12112333 
+
+Kim, J., Atkinson, C., Miller, M. J., Kim, K. H., and Jin, Y.-S. (2023). Microbiome engineering using probiotic yeast: saccharomyces boulardii and the secreted human lysozyme lead to changes in the gut microbiome and metabolome of mice. _Microbiol. Spectr._ 11, e00780–23. doi:10.1128/spectrum.00780-23 
+
+Kim, P., Sanchez, A. M., Penke, T. J. R., Tuson, H. H., Kime, J. C., McKee, R. W., et al. (2024). Safety, pharmacokinetics, and pharmacodynamics of LBP-EC01, a CRISPRCas3-enhanced bacteriophage cocktail, in uncomplicated urinary tract infections due to 
+
+_Escherichia coli_ (ELIMINATE): the randomised, open-label, first part of a two-part phase 2 trial. _Lancet Infect. Dis._ 24, 1319–1332. doi:10.1016/S1473-3099(24)00424-9 Kiouri, D. P., Batsis, G. C., and Chasapis, C. T. (2025). Structure-based deep learning framework for modeling human–gut bacterial protein interactions. _Proteomes_ 13, 10. doi:10.3390/proteomes13010010 
+
+Koeth, R. A., Wang, Z., Levison, B. S., Buffa, J. A., Org, E., Sheehy, B. T., et al. (2013). Intestinal microbiota metabolism of L-carnitine, a nutrient in red meat, promotes atherosclerosis. _Nat. Med._ 19, 576–585. doi:10.1038/nm.3145 
+
+Koh, A., Molinaro, A., Ståhlman, M., Khan, M. T., Schmidt, C., Mannerås-Holm, L., et al. (2018). Microbially produced imidazole propionate impairs insulin signaling through mTORC1. _Cell._ 175, 947–961.e17. doi:10.1016/j.cell.2018.09.055 
+
+Kowalewski, E., and Redinbo, M. (2025). Emerging gut microbial glycoside hydrolase inhibitors. _RSC Chem. Biol._ 6, 1233–1251. doi:10.1039/D5CB00050E 
+
+Kristensen, N. B., Bryrup, T., Allin, K. H., Nielsen, T., Hansen, T. H., and Pedersen, O. (2016). Alterations in fecal microbiota composition by probiotic supplementation in healthy adults: a systematic review of randomized controlled trials. _Genome Med._ 8, 52. doi:10.1186/s13073-016-0300-5 
+
+Lagier, J.-C., Dubourg, G., Million, M., Cadoret, F., Bilen, M., Fenollar, F., et al. (2018). Culturing the human microbiota and culturomics. _Nat. Rev. Microbiol._ 16, 540–550. doi:10.1038/s41579-018-0041-0 
+
+Lavelle, A., and Sokol, H. (2020). Gut microbiota-derived metabolites as key actors in inflammatory bowel disease. _Nat. Rev. Gastroenterol. Hepatol._ 17, 223–237. doi:10.1038/ s41575-019-0258-z 
+
+Li, H., Illés, P., Karunaratne, C. V., Nordstrøm, L. U., Luo, X., Yang, A., et al. (2021). Deciphering structural bases of intestinal and hepatic selectivity in targeting pregnane X receptor with indole-based microbial mimics. _Bioorg. Chem._ 109, 104661. doi:10.1016/j. bioorg.2021.104661 
+
+Lian, X., Yang, S., Li, H., Fu, C., and Zhang, Z. (2019). Machine-learning-based predictor of human–bacteria protein–protein interactions by incorporating comprehensive hostnetwork properties. _J. Proteome Res._ 18, 2195–2205. doi:10.1021/acs.jproteome.9b00074 
+
+Lim, H., Cankara, F., Tsai, C.-J., Keskin, O., Nussinov, R., and Gursoy, A. (2022). Artificial intelligence approaches to human-microbiome protein–protein interactions. _Curr. Opin. Struct. Biol._ 73, 102328. doi:10.1016/j.sbi.2022.102328 
+
+Lin, D. M., Koskella, B., and Lin, H. C. (2017). Phage therapy: an alternative to antibiotics in the age of multi-drug resistance. _World J. Gastrointest. Pharmacol. Ther._ 8, 162–173. doi:10.4292/wjgpt.v8.i3.162 
+
+Liu, H., Xiong, X., Zhu, W., Wang, S., Huang, W., Zhu, G., et al. (2025). Gut microbial metabolites in cancer immunomodulation. _Mol. Cancer_ 25, 8. doi:10.1186/s12943-02502521-5 
+
+Liu, W., Wang, L., Ou, J., Peng, D., Zhang, Y., Chen, W., et al. (2025). Gut microbiota metabolites and chronic diseases: interactions, mechanisms, and therapeutic strategies. _Int. J. Mol. Sci._ 26, 3752. doi:10.3390/ijms26083752 
+
+Louie, T., Golan, Y., Khanna, S., Bobilev, D., Erpelding, N., Fratazzi, C., et al. (2023). VE303, a defined bacterial consortium, for prevention of recurrent Clostridioides difficile infection: a randomized clinical trial. _JAMA_ 329, 1356–1366. doi:10.1001/ jama.2023.4314 
+
+Lynch, S. V., and Oluf, P. (2016). The human intestinal microbiome in health and disease. _N. Engl. J. Med._ 375, 2369–2379. doi:10.1056/NEJMra1600266 
+
+Ma, Y., Huang, Y., Yan, L., Gao, M., and Liu, D. (2013). Synthetic FXR agonist GW4064 prevents diet-induced hepatic steatosis and insulin resistance. _Pharm. Res._ 30, 1447–1457. doi:10.1007/s11095-013-0986-7 
+
+Ma, Y., Liu, X., and Wang, J. (2022). Small molecules in the big picture of gut microbiome-host cross-talk. _eBioMedicine_ 81, 104085. doi:10.1016/j.ebiom.2022.104085 
+
+Mahmud, Md.R., Tamanna, S. K., Akter, S., Mazumder, L., Akter, S., Hasan, Md.R., et al. (2024). Role of bacteriophages in shaping gut microbial community. _Gut Microbes_ 16, 2390720. doi:10.1080/19490976.2024.2390720 
+
+Maini Rekdal, V., Bess, E. N., Bisanz, J. E., Turnbaugh, P. J., and Balskus, E. P. (2019). Discovery and inhibition of an interspecies gut bacterial pathway for levodopa metabolism. _Science_ 364, eaau6323. doi:10.1126/science.aau6323 
+
+Malagón-Rojas, J. N., Mantziari, A., Salminen, S., and Szajewska, H. (2020). Postbiotics for preventing and treating common infectious diseases in children: a systematic review. _Nutrients_ 12, 389. doi:10.3390/nu12020389 
+
+Mann, E. R., Lam, Y. K., and Uhlig, H. H. (2024). Short-chain fatty acids: linking diet, the microbiome and immunity. _Nat. Rev. Immunol._ 24, 577–595. doi:10.1038/s41577-02401014-8 
+
+Martinez, K. B., Leone, V., and Chang, E. B. (2017). Microbial metabolites in health and disease: navigating the unknown in search of function. _J. Biol. Chem._ 292, 8553–8559. doi:10.1074/jbc.R116.752899 
+
+Mastrangelo, A., Robles-Vera, I., Mañanes, D., Galán, M., Femenía-Muiña, M., Redondo-Urzainqui, A., et al. (2025). Imidazole propionate is a driver and therapeutic target in atherosclerosis. _Nature_ 645, 1–8. doi:10.1038/s41586-025-09263-w 
+
+McCoubrey, L. E., Favaron, A., Awad, A., Orlu, M., Gaisford, S., and Basit, A. W. (2023). Colonic drug delivery: formulating the next generation of colon-targeted therapeutics. _J. Control. Release_ 353, 1107–1126. doi:10.1016/j.jconrel.2022.12.029 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+17 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+Menezes, A. A., and Shah, Z. A. (2024). A review of the consequences of gut microbiota in neurodegenerative disorders and aging. _Brain Sci._ 14, 1224. doi:10.3390/ brainsci14121224 
+
+Miller, C. P., Bohnhoff, M., and Rifkind, D. (1956). The effect of an antibiotic on the susceptibility of the mouse’s intestinal tract to salmonella infection. _Trans. Am. Clin. Climatol. Assoc._ 68, 51–55. 
+
+Milligan, G., Shimpukade, B., Ulven, T., and Hudson, B. D. (2017). Complex pharmacology of free fatty acid receptors. _Chem. Rev._ 117, 67–110. doi:10.1021/acs. chemrev.6b00056 
+
+Milshteyn, A., Colosimo, D. A., and Brady, S. F. (2018). Accessing bioactive natural products from the human microbiome. _Cell. Host Microbe_ 23, 725–736. doi:10.1016/j. chom.2018.05.013 
+
+Mitchell, M. J., Billingsley, M. M., Haley, R. M., Wechsler, M. E., Peppas, N. A., and Langer, R. (2021). Engineering precision nanoparticles for drug delivery. _Nat. Rev. Drug Discov._ 20, 101–124. doi:10.1038/s41573-020-0090-8 
+
+Monday, L., Tillotson, G., and Chopra, T. (2024). Microbiota-based live biotherapeutic products for Clostridioides difficile Infection- the devil is in the details. _Infect. Drug Resist._ 17, 623–639. doi:10.2147/IDR.S419243 
+
+Monteagudo-Mera, A., Arthur, J. C., Jobin, C., Keku, T., Bruno-Barcena, J. M., and Azcarate-Peril, M. A. (2016). High purity galacto-oligosaccharides enhance specific bifidobacterium species and their metabolic activity in the mouse gut microbiome. _Benef. Microbes_ 7, 247–264. doi:10.3920/BM2015.0114 
+
+Morton, J. T., Aksenov, A. A., Nothias, L. F., Foulds, J. R., Quinn, R. A., Badri, M. H., et al. (2019). Learning representations of microbe–metabolite interactions. _Nat. Methods_ 16, 1306–1314. doi:10.1038/s41592-019-0616-3 
+
+Natividad, J. M., Agus, A., Planchais, J., Lamas, B., Jarry, A. C., Martin, R., et al. (2018). Impaired aryl hydrocarbon receptor ligand production by the gut microbiota is a key factor in metabolic syndrome. _Cell. Metab._ 28, 737–749.e4. doi:10.1016/j.cmet.2018. 07.001 
+
+Needham, B. D., Kaddurah-Daouk, R., and Mazmanian, S. K. (2020). Gut microbial molecules in behavioural and neurodegenerative conditions. _Nat. Rev. Neurosci._ 21, 717–731. doi:10.1038/s41583-020-00381-0 
+
+Nemet, I., Saha, P. P., Gupta, N., Zhu, W., Romano, K. A., Skye, S. M., et al. (2020). A cardiovascular disease-linked gut microbial metabolite acts via adrenergic receptors. _Cell._ 180, 862–877.e22. doi:10.1016/j.cell.2020.02.016 
+
+Nicolucci, A. C., Hume, M. P., Martínez, I., Mayengbam, S., Walter, J., and Reimer, R. A. (2017). Prebiotics reduce body fat and alter intestinal microbiota in children who are overweight or with obesity. _Gastroenterology_ 153, 711–722. doi:10.1053/j.gastro.2017. 05.055 
+
+Nood, E. van, Vrieze, A., Nieuwdorp, M., Fuentes, S., Zoetendal, E. G., Vos, W.M. de, et al. (2013). Duodenal infusion of donor feces for recurrent _Clostridium difficile_ . _N. Engl. J. Med._ 368, 407–415. doi:10.1056/NEJMoa1205037 
+
+Nuzzo, A., and Brown, J. R. (2020). The microbiome factor in drug discovery and development. _Chem. Res. Toxicol._ 33, 119–124. doi:10.1021/acs.chemrestox.9b00333 
+
+Nuzzo, A., Saha, S., Berg, E., Jayawickreme, C., Tocker, J., and Brown, J. R. (2021). Expanding the drug discovery space with predicted metabolite–target interactions. _Commun. Biol._ 4, 1–11. doi:10.1038/s42003-021-01822-x 
+
+Odenwald, M. A., Lin, H., Lehmann, C., Dylla, N. P., Cole, C. G., Mostad, J. D., et al. (2023). Bifidobacteria metabolize lactulose to optimize gut metabolites and prevent systemic infection in patients with liver disease. _Nat. Microbiol._ 8, 2033–2049. doi:10. 1038/s41564-023-01493-w 
+
+Ojala, T., Häkkinen, A.-E., Kankuri, E., and Kankainen, M. (2023). Current concepts, advances, and challenges in deciphering the human microbiota with metatranscriptomics. _Trends Genet._ 39, 686–702. doi:10.1016/j.tig.2023.05.004 
+
+Oprea, T. I., Bologa, C. G., Brunak, S., Campbell, A., Gan, G. N., Gaulton, A., et al. (2018). Unexplored therapeutic opportunities in the human genome. _Nat. Rev. Drug Discov._ 17, 317–332. doi:10.1038/nrd.2018.14 
+
+Orgaz, C., Sánchez-Ruiz, A., and Colmenarejo, G. (2024). Identifying and filling the chemobiological gaps of gut microbial metabolites. _J. Chem. Inf. Model._ 64, 6778–6798. doi:10.1021/acs.jcim.4c00903 
+
+Orman, M., Bodea, S., Funk, M. A., Campo, A. M., Bollenbach, M., Drennan, C. L., et al. (2019). Structure-guided identification of a small molecule that inhibits anaerobic choline metabolism by human gut bacteria. _J. Am. Chem. Soc._ 141, 33–37. doi:10. 1021/jacs.8b04883 
+
+O’Donnell, M. M., Hegarty, J. W., Healy, B., Schulz, S., Walsh, C. J., Hill, C., et al. (2022). Identification of ADS024, a newly characterized strain of Bacillus velezensis with direct clostridiodes difficile killing and toxin degradation bio-activities. _Sci. Rep._ 12, 9283. doi:10.1038/s41598-022-13248-4 
+
+O’Toole, P. W., Marchesi, J. R., and Hill, C. (2017). Next-generation probiotics: the spectrum from probiotics to live biotherapeutics. _Nat. Microbiol._ 2, 17057. doi:10.1038/ nmicrobiol.2017.57 
+
+Palaniappan, K., Chen, I.-M. A., Chu, K., Ratner, A., Seshadri, R., Kyrpides, N. C., et al. (2020). IMG-ABC v.5.0: an update to the IMG/atlas of biosynthetic gene clusters knowledgebase. _Nucleic Acids Res._ 48, D422–D430. doi:10.1093/nar/gkz932 
+
+Pan, J., Zhang, G., Yang, Y., Yang, W., Mao, N., You, Z., et al. (2024). MHIPM: accurate prediction of microbe-host interactions using multiview features from a heterogeneous microbial network. _J. Chem. Inf. Model._ 64, 7793–7805. doi:10.1021/acs.jcim.4c01296 
+
+Pascale, A., Marchesi, N., Govoni, S., and Barbieri, A. (2020). Targeting the microbiota in pharmacology of psychiatric disorders. _Pharmacol. Res._ 157, 104856. doi:10.1016/j. phrs.2020.104856 
+
+Pathak, P., Helsley, R. N., Brown, A. L., Buffa, J. A., Choucair, I., Nemet, I., et al. (2020). Small molecule inhibition of gut microbial choline trimethylamine lyase activity alters host cholesterol and bile acid metabolism. _Am. J. Physiol.-Heart Circ. Physiol._ 318, H1474–H1486. doi:10.1152/ajpheart.00584.2019 
+
+Pellicciari, R., Fiorucci, S., Camaioni, E., Clerici, C., Costantino, G., Maloney, P. R., et al. (2002). 6α-Ethyl-Chenodeoxycholic acid (6-ECDCA), a potent and selective FXR agonist endowed with anticholestatic activity. _J. Med. Chem._ 45, 3569–3572. doi:10. 1021/jm025529g 
+
+Pellicciari, R., Gioiello, A., Macchiarulo, A., Thomas, C., Rosatelli, E., Natalini, B., et al. (2009). Discovery of 6α-Ethyl-23( _S_ )-methylcholic acid ( _S_ -EMCA, INT-777) as a potent and selective agonist for the TGR5 receptor, a novel target for diabesity. _J. Med. Chem._ 52, 7958–7961. doi:10.1021/jm901390p 
+
+Pellock, S. J., Creekmore, B. C., Walton, W. G., Mehta, N., Biernat, K. A., Cesmat, A. P., et al. (2018). Gut microbial β-Glucuronidase inhibition via catalytic cycle interception. _ACS Cent. Sci._ 4, 868–879. doi:10.1021/acscentsci.8b00239 
+
+Perdigão, N., Heinrich, J., Stolte, C., Sabir, K. S., Buckley, M. J., Tabor, B., et al. (2015). Unexpected features of the dark proteome. _Proc. Natl. Acad. Sci._ 112, 15898–15903. doi:10.1073/pnas.1508380112 
+
+Pinzi, L., Bisi, N., and Rastelli, G. (2024). How drug repurposing can advance drug discovery: challenges and opportunities. _Front. Drug Discov._ 4, 1460100. doi:10.3389/ fddsv.2024.1460100 
+
+Proctor, L. M., Creasy, H. H., Fettweis, J. M., Lloyd-Price, J., Mahurkar, A.The Integrative HMP (iHMP) Research Network Consortium (2019). The integrative human microbiome project. _Nature_ 569, 641–648. doi:10.1038/ s41586-019-1238-8 
+
+Prosty, C., Katergi, K., Papenburg, J., Lawandi, A., Lee, T. C., Shi, H., et al. (2024). Causal role of the gut microbiome in certain human diseases: a narrative review. _eGastroenterology_ 2, e100086. doi:10.1136/egastro-2024-100086 
+
+Qin, J., Li, Y., Cai, Z., Li, S., Zhu, J., Zhang, F., et al. (2012). A metagenome-wide association study of gut microbiota in type 2 diabetes. _Nature_ 490, 55–60. doi:10.1038/ nature11450 
+
+Quince, C., Walker, A. W., Simpson, J. T., Loman, N. J., and Segata, N. (2017). Shotgun metagenomics, from sampling to analysis. _Nat. Biotechnol._ 35, 833–844. doi:10.1038/nbt. 3935 
+
+Regueira-Iglesias, A., Balsa-Castro, C., Blanco-Pintos, T., and Tomás, I. (2023). Critical review of 16S rRNA gene sequencing workflow in microbiome studies: from primer selection to advanced data analysis. _Mol. Oral Microbiol._ 38, 347–399. doi:10.1111/omi. 12434 
+
+Reiman, D., Layden, B. T., and Dai, Y. (2021). MiMeNet: exploring microbiomemetabolome relationships using neural networks. _PLOS Comput. Biol._ 17, e1009021. doi:10.1371/journal.pcbi.1009021 
+
+Richards-Corke, K. C., Jiang, Y., Yeliseyev, V., Zhang, Y., Franzosa, E. A., Wang, Z. A., et al. (2025). A small-molecule inhibitor of gut bacterial urease protects the host from liver injury. _ACS Chem. Biol._ 20, 48–55. doi:10.1021/acschembio.3c00556 
+
+Ridaura, V. K., Faith, J. J., Rey, F. E., Cheng, J., Duncan, A. E., Kau, A. L., et al. (2013). Gut microbiota from twins discordant for obesity modulate metabolism in mice. _Science_ 341, 1241214. doi:10.1126/science.1241214 
+
+Roberts, A. B., Gu, X., Buffa, J. A., Hurd, A. G., Wang, Z., Zhu, W., et al. (2018). Development of a gut microbe–targeted nonlethal therapeutic to inhibit thrombosis potential. _Nat. Med._ 24, 1407–1417. doi:10.1038/s41591-018-0128-1 
+
+Salminen, S., Collado, M. C., Endo, A., Hill, C., Lebeer, S., Quigley, E. M. M., et al. (2021). The international scientific association of probiotics and prebiotics (ISAPP) consensus statement on the definition and scope of postbiotics. _Nat. Rev. Gastroenterol. Hepatol._ 18, 649–667. doi:10.1038/s41575-021-00440-6 
+
+Salonen, A., Lahti, L., Salojärvi, J., Holtrop, G., Korpela, K., Duncan, S. H., et al. (2014). Impact of diet and individual variation on intestinal microbiota composition and fermentation products in Obese men. _ISME J._ 8, 2218–2230. doi:10.1038/ismej.2014.63 
+
+Sampson, T. (2025). Microbial amyloids in neurodegenerative amyloid diseases. _FEBS J._ 292, 1265–1281. doi:10.1111/febs.17023 
+
+Sampson, T. R., Debelius, J. W., Thron, T., Janssen, S., Shastri, G. G., Ilhan, Z. E., et al. (2016). Gut microbiota regulate motor deficits and neuroinflammation in a model of parkinson’s disease. _Cell._ 167, 1469–1480.e12. doi:10.1016/j.cell.2016.11.018 
+
+Sánchez-Ruiz, A., and Colmenarejo, G. (2022). Systematic analysis and prediction of the target space of bioactive food compounds: filling the chemobiological gaps. _J. Chem. Inf. Model._ 62, 3734–3751. doi:10.1021/acs.jcim.2c00888 
+
+Sanders, M. E., Merenstein, D. J., Reid, G., Gibson, G. R., and Rastall, R. A. (2019). Probiotics and prebiotics in intestinal health and disease: from biology to the clinic. _Nat. Rev. Gastroenterol. Hepatol._ 16, 605–616. doi:10.1038/s41575-019-0173-3 
+
+18 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+Sanna, S., van Zuydam, N. R., Mahajan, A., Kurilshikov, A., Vich Vila, A., Võsa, U., et al. (2019). Causal relationships among the gut microbiome, short-chain fatty acids and metabolic diseases. _Nat. Genet._ 51, 600–605. doi:10.1038/s41588-019-0350-x 
+
+Santos, R., Ursu, O., Gaulton, A., Bento, A. P., Donadi, R. S., Bologa, C. G., et al. (2017). A comprehensive map of molecular drug targets. _Nat. Rev. Drug Discov._ 16, 19–34. doi:10.1038/nrd.2016.230 
+
+Scherlach, K., and Hertweck, C. (2021). Mining and unearthing hidden biosynthetic potential. _Nat. Commun._ 12, 3864. doi:10.1038/s41467-021-24133-5 
+
+Scott, S. A., Fu, J., and Chang, P. V. (2020). Microbial tryptophan metabolites regulate gut barrier function via the aryl hydrocarbon receptor. _Proc. Natl. Acad. Sci._ 117, 19376–19387. doi:10.1073/pnas.2000047117 
+
+Sender, R., Fuchs, S., and Milo, R. (2016). Are we really vastly outnumbered? Revisiting the ratio of bacterial to host cells in humans. _Cell._ 164, 337–340. doi:10.1016/j.cell.2016. 01.013 
+
+Sharma, K. R., Colvis, C. M., Rodgers, G. P., and Sheeley, D. M. (2024). Illuminating the druggable genome: pathways to progress. _Drug Discov. Today_ 29, 103805. doi:10.1016/j. drudis.2023.103805 
+
+Shtossel, O., Koren, O., Shai, I., Rinott, E., and Louzoun, Y. (2024). Gut microbiomemetabolome interactions predict host condition. _Microbiome_ 12, 24. doi:10.1186/ s40168-023-01737-1 
+
+Sládeková, L., Mani, S., and Dvořák, Z. (2023a). Ligands and agonists of the aryl hydrocarbon receptor AhR: facts and myths. _Biochem. Pharmacol._ 213, 115626. doi:10. 1016/j.bcp.2023.115626 
+
+Sládeková, L., Zgarbová, E., Vrzal, R., Vanda, D., Soural, M., Jakubcová, K., et al. (2023b). Switching On/Off aryl hydrocarbon receptor and pregnane X receptor activities by chemically modified tryptamines. _Toxicol. Lett._ 387, 63–75. doi:10.1016/j.toxlet.2023. 09.012 
+
+Sudhakar, P., Machiels, K., Verstockt, B., Korcsmaros, T., and Vermeire, S. (2021). Computational biology and machine learning approaches to understand mechanistic microbiome-host interactions. _Front. Microbiol._ 12, 618856. doi:10.3389/fmicb.2021. 618856 
+
+Sun, D., Gao, W., Hu, H., and Zhou, S. (2022). Why 90% of clinical drug development fails and how to improve it? _Acta Pharm. Sin. B_ 12, 3049–3062. doi:10.1016/j.apsb.2022. 02.002 
+
+Sun, J., Song, S., Liu, J., Chen, F., Li, X., and Wu, G. (2025). Gut microbiota as a new target for anticancer therapy: from mechanism to means of regulation. _Npj Biofilms Microbiomes_ 11, 1–20. doi:10.1038/s41522-025-00678-x 
+
+Swanson, K. S., Gibson, G. R., Hutkins, R., Reimer, R. A., Reid, G., Verbeke, K., et al. (2020). The international scientific association for probiotics and prebiotics (ISAPP) consensus statement on the definition and scope of synbiotics. _Nat. Rev. Gastroenterol. Hepatol._ 17, 687–701. doi:10.1038/s41575-020-0344-2 
+
+Tan, K., Tesar, C., Wilton, R., Jedrzejczak, R. P., and Joachimiak, A. (2018). Interaction of antidiabetic α-glucosidase inhibitors and gut bacteria α-glucosidase. _Protein Sci._ 27, 1498–1508. doi:10.1002/pro.3444 
+
+Tanoli, Z., Fernández-Torras, A., Özcan, U. O., Kushnir, A., Nader, K. M., Gadiya, Y., et al. (2025). Computational drug repurposing: approaches, evaluation of _in silico_ resources and case studies. _Nat. Rev. Drug Discov._ 24, 521–542. doi:10.1038/s41573025-01164-x 
+
+Thomas, C., Pellicciari, R., Pruzanski, M., Auwerx, J., and Schoonjans, K. (2008). Targeting bile-acid signalling for metabolic diseases. _Nat. Rev. Drug Discov._ 7, 678–693. doi:10.1038/nrd2619 
+
+Tolonen, A. C., Beauchemin, N., Bayne, C., Li, L., Tan, J., Lee, J., et al. (2022). Synthetic glycans control gut microbiome structure and mitigate colitis in mice. _Nat. Commun._ 13, 1244. doi:10.1038/s41467-022-28856-x 
+
+Tsvetikova, S. A., and Koshel, E. I. (2020). Microbiota and cancer: host cellular mechanisms activated by gut microbial metabolites. _Int. J. Med. Microbiol._ 310, 151425. doi:10.1016/j.ijmm.2020.151425 
+
+Turnbaugh, P. J., Ley, R. E., Hamady, M., Fraser-Liggett, C. M., Knight, R., and Gordon, J. I. (2007). The human microbiome project. _Nature_ 449, 804–810. doi:10.1038/ nature06244 
+
+Turnbaugh, P. J., Hamady, M., Yatsunenko, T., Cantarel, B. L., Duncan, A., Ley, R. E., et al. (2009). A core gut microbiome in Obese and lean twins. _Nature_ 457, 480–484. doi:10.1038/nature07540 
+
+Uzakova, A. B., Yergaliyeva, E. M., Yerlanuly, A., and Mukatayeva, Z. S. (2026). A systematic review of advanced drug delivery systems: engineering strategies, barrier penetration, and clinical progress (2016–april 2025). _Pharmaceutics_ 18, 11. doi:10.3390/ pharmaceutics18010011 
+
+Valencia, S., Zuluaga, M., Pérez, M. C. F., Montoya-Quintero, K. F., Candamil-Cortés, M. S., and Robledo, S. (2025). Human gut microbiome: a connecting organ between nutrition, metabolism, and health. _Int. J. Mol. Sci._ 26, 4112. doi:10.3390/ijms26094112 
+
+Valeur, E., Guéret, S. M., Adihou, H., Gopalakrishnan, R., Lemurell, M., Waldmann, H., et al. (2017). New modalities for challenging targets in drug discovery. _Angew. Chem. Int. Ed._ 56, 10294–10323. doi:10.1002/anie.201611914 
+
+Vanweert, F., Schrauwen, P., and Phielix, E. (2022). Role of branched-chain amino acid metabolism in the pathogenesis of obesity and type 2 diabetes-related metabolic 
+
+disturbances BCAA metabolism in type 2 diabetes. _Nutr. Diabetes_ 12, 35. doi:10. 1038/s41387-022-00213-3 
+
+Venkatesh, M., Mukherjee, S., Wang, H., Li, H., Sun, K., Benechet, A. P., et al. (2014). Symbiotic bacterial metabolites regulate gastrointestinal barrier function via the xenobiotic sensor PXR and toll-like receptor 4. _Immunity_ 41, 296–310. doi:10.1016/j. immuni.2014.06.014 
+
+Voorhees, P. J., Cruz-Teran, C., Edelstein, J., and Lai, S. K. (2020). Challenges and opportunities for phage-based _in situ_ microbiome engineering in the gut. _J. Control. Release_ 326, 106–119. doi:10.1016/j.jconrel.2020.06.016 
+
+Wallace, B. D., Wang, H., Lane, K. T., Scott, J. E., Orans, J., Koo, J. S., et al. (2010). Alleviating cancer drug toxicity by inhibiting a bacterial enzyme. _Science_ 330, 831–835. doi:10.1126/science.1191175 
+
+Wang, Z., Klipfell, E., Bennett, B. J., Koeth, R., Levison, B. S., DuGar, B., et al. (2011). Gut flora metabolism of phosphatidylcholine promotes cardiovascular disease. _Nature_ 472, 57–63. doi:10.1038/nature09922 
+
+Wang, Z., Roberts, A. B., Buffa, J. A., Levison, B. S., Zhu, W., Org, E., et al. (2015). Nonlethal inhibition of gut microbial trimethylamine production for the treatment of atherosclerosis. _Cell._ 163, 1585–1595. doi:10.1016/j.cell.2015.11.055 
+
+Wang, Y., Jones, L., Lee, Y., Chaudhari, S., Reed, J. C., Zukerberg, L., et al. (2023). “Inhibition of gut bacterial bile salt hydrolases (bshs) attenuates early non-alcoholic steatohepatitis (nash) and nash with fibrosis,” in _Presented at the the Liver Meeting 2023, AASLD_ . 
+
+Wang, Y, Cross, T.-W. L., Lindemann, S. R., Tang, M., and Campbell, W. W. (2024a). Healthy dietary pattern cycling affects gut microbiota and cardiovascular disease risk factors: results from a randomized controlled feeding trial with young, healthy adults. _Nutrients_ 16, 3619. doi:10.3390/nu16213619 
+
+Wang, Y., Hunt, A., Danziger, L., and Drwiega, E. N. (2024b). A comparison of currently available and investigational fecal microbiota transplant products for recurrent Clostridioides difficile infection. _Antibiotics_ 13, 436. doi:10.3390/ antibiotics13050436 
+
+Waring, M. J., Arrowsmith, J., Leach, A. R., Leeson, P. D., Mandrell, S., Owen, R. M., et al. (2015). An analysis of the attrition of drug candidates from four major pharmaceutical companies. _Nat. Rev. Drug Discov._ 14, 475–486. doi:10.1038/ nrd4609 
+
+Wikoff, W. R., Anfora, A. T., Liu, J., Schultz, P. G., Lesley, S. A., Peters, E. C., et al. (2009). Metabolomics analysis reveals large effects of gut microflora on Mammalian blood metabolites. _Proc. Natl. Acad. Sci._ 106, 3698–3703. doi:10.1073/pnas.0812874106 
+
+Williams, B. B., Van Benschoten, A. H., Cimermancic, P., Donia, M. S., Zimmermann, M., Taketani, M., et al. (2014). Discovery and characterization of gut microbiota decarboxylases that can produce the neurotransmitter tryptamine. _Cell. Host Microbe_ 16, 495–503. doi:10.1016/j.chom.2014.09.001 
+
+Wishart, D. S., Guo, A., Oler, E., Wang, F., Anjum, A., Peters, H., et al. (2022). HMDB 5.0: the human metabolome database for 2022. _Nucleic Acids Res._ 50, D622–D631. doi:10.1093/nar/gkab1062 
+
+Wishart, D. S., Oler, E., Peters, H., Guo, A., Girod, S., Han, S., et al. (2023). MiMeDB: the human microbial metabolome database. _Nucleic Acids Res._ 51, D611–D620. doi:10.1093/ nar/gkac868 
+
+Witkowski, M., Weeks, T. L., and Hazen, S. L. (2020). Gut microbiota and cardiovascular disease. _Circ. Res._ 127, 553–570. doi:10.1161/CIRCRESAHA.120.316242 
+
+Woo, A. Y. M., Aguilar Ramos, M. A., Narayan, R., Richards-Corke, K. C., Wang, M. L., Sandoval-Espinola, W. J., et al. (2023). Targeting the human gut microbiome with smallmolecule inhibitors. _Nat. Rev. Chem._ 7, 319–339. doi:10.1038/s41570-023-00471-4 
+
+Woo, A. Y. M., Sandoval–Espinola, W. J., Bollenbach, M., Wong, A., Sakanaka–Yokoyama, M., Zhang, Q., et al. (2024). _Phenotypic high-throughput Screening Identifies Modulators of Gut Microbial Choline Metabolism_ . doi:10.1101/ 2024.11.08.621386 
+
+Wu, H., Tremaroli, V., and Bäckhed, F. (2015). Linking microbiota to human diseases: a systems biology perspective. _Trends Endocrinol. Metab._ 26, 758–770. doi:10.1016/j.tem. 2015.09.011 
+
+Wu, J., Wang, K., Wang, X., Pang, Y., and Jiang, C. (2021). The role of the gut microbiome and its metabolites in metabolic diseases. _Protein Cell._ 12, 360–373. doi:10. 1007/s13238-020-00814-7 
+
+Xie, X., Yu, T., Li, X., Zhang, N., Foster, L. J., Peng, C., et al. (2023). Recent advances in targeting the “undruggable” proteins: from drug discovery to clinical trials. _Signal Transduct. Target. Ther._ 8, 335. doi:10.1038/s41392-023-01589-z 
+
+Xue, J., Guijas, C., Benton, H. P., Warth, B., and Siuzdak, G. (2020). METLIN MS2 molecular standards database: a broad chemical and biological resource. _Nat. Methods_ 17, 953–954. doi:10.1038/s41592-020-0942-5 
+
+Yadav, M., and Chauhan, N. S. (2022). Microbiome therapeutics: exploring the present scenario and challenges. _Gastroenterol. Rep._ 10, goab046. doi:10.1093/ gastro/goab046 
+
+Yang, Q., Lin, S. L., Kwok, M. K., Leung, G. M., and Schooling, C. M. (2018). The roles of 27 genera of human gut microbiota in ischemic heart disease, type 2 diabetes mellitus, and their risk factors: a Mendelian randomization study. _Am. J. Epidemiol._ 187, 1916–1922. doi:10.1093/aje/kwy096 
+
+19 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery 
+
+10.3389/fddsv.2026.1898583 
+
+Colmenarejo 
+
+Yu, L.C.-H., Wang, J. T., Wei, S. C., and Ni, Y. H. (2012). Host-microbial interactions and regulation of intestinal epithelial barrier function: from physiology to pathology. _World J. Gastrointest. Pathophysiol._ 3, 27–43. doi:10.4291/wjgp.v3.i1.27 
+
+Zaneveld, J., Turnbaugh, P. J., Lozupone, C., Ley, R. E., Hamady, M., Gordon, J. I., et al. (2008). Host-bacterial coevolution and the search for new drug targets. _Curr. Opin. Chem. Biol._ 12, 109–114. doi:10.1016/j.cbpa.2008.01.015 
+
+Zeevi, D., Korem, T., Zmora, N., Israeli, D., Rothschild, D., Weinberger, A., et al. (2015). Personalized nutrition by prediction of glycemic responses. _Cell._ 163, 1079–1094. doi:10. 1016/j.cell.2015.11.001 
+
+Zhang, L. S., and Davies, S. S. (2016). Microbial metabolism of dietary components to bioactive metabolites: opportunities for new therapeutic interventions. _Genome Med._ 8, 46. doi:10.1186/s13073-016-0296-x 
+
+Zhang, A., Sun, H., Wang, P., Han, Y., and Wang, X. (2011). Modern analytical techniques in metabolomics analysis. _Analyst_ 137, 293–300. doi:10.1039/C1AN15605E 
+
+Zhang, Z., Zhang, H., Chen, T., Shi, L., Wang, D., and Tang, D. (2022). Regulatory role of short-chain fatty acids in inflammatory bowel disease. _Cell. Commun. Signal._ 20, 64. doi:10.1186/s12964-022-00869-5 
+
+Zhang, S., Li, J., Li, L., and Yuan, X. (2025). Gut microbiota on cardiovascular diseases-a mini review on current evidence. _Front. Microbiol._ 16, 1690411. doi:10.3389/fmicb.2025. 1690411 
+
+Zhu, Y., Dwidar, M., Nemet, I., Buffa, J. A., Sangwan, N., Li, X. S., et al. (2023). Two distinct gut microbial pathways contribute to meta-organismal production of phenylacetylglutamine with links to cardiovascular disease. _Cell. Host Microbe_ 31, 18–32.e9. doi:10.1016/j.chom.2022.11.015 
+
+Zmora, N., Zilberman-Schapira, G., Suez, J., Mor, U., Dori-Bachash, M., Bashiardes, S., et al. (2018). Personalized gut mucosal colonization resistance to empiric probiotics is associated with unique host and microbiome features. _Cell._ 174, 1388–1405.e21. doi:10. 1016/j.cell.2018.08.041 
+
+20 
+
+frontiersin.org 
+
+Frontiers in Drug Discovery

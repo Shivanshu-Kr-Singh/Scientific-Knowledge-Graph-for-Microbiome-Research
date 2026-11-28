@@ -1,0 +1,457 @@
+DOI: 10.26599/FSHW.2026.9251268 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+
+
+# Metabolite-Driven Immunosuppression in High-Risk NSCLC — with Anti-Tumor Immunity Shaped by Probiotic Strategy, Donor Origin, and Conserved Microbial Mediators 
+
+Cuijiao Feng<sup>1,2,3</sup> , Guangqi Gao<sup>1,2,3</sup> , Qiuwen He<sup>1,2,3</sup> , Lai-Yu Kwok<sup>1,2,3</sup> , Zhihong Sun<sup>1,2,3,∗</sup> 
+
+_1 Inner Mongolia Key Laboratory of Dairy Biotechnology and Engineering, Inner Mongolia Agricultural University, Hohhot, China_ 
+
+_2 Key Laboratory of Dairy Products Processing, Ministry of Agriculture and Rural Affairs, Inner Mongolia Agricultural University, Hohhot, China_ 
+
+_3 Key Laboratory of Dairy Biotechnology and Engineering, Ministry of Education, Inner Mongolia Agricultural University, Hohhot, China_ 
+
+**ABSTRACT:** Elevated serum cytokeratin 19 fragment (CYFRA 21-1) in non-small cell lung cancer (NSCLC) links to immunosuppression, but whether live gut bacteria or their metabolites mediate this effect remains unclear. Using stratified fecal microbiota transplantation in a Lewis lung carcinoma model, we demonstrate that cell-free supernatants, not bacterial pellets, from high CYFRA 21-1 NSCLC donors impair anti-tumor immunity by depleting systemic T cells. Intervention with _Bifidobacterium animalis_ subsp. _lactis_ V9 restored tumor control via two distinct pathways: direct supplementation expanded CD8⁺ T cells and promoted Th1 immunity, while preconditioned microbiota transplantation acted through Th17/regulatory T cell modulation. Donor origin further shaped outcomes: mouse-derived microbiota enabled stable engraftment and robust cytotoxic responses, whereas human-derived transplants induced greater taxonomic shifts but carried opportunistic pathogens and favored Th17 polarization. Integrated metagenomic and untargeted metabolomic profiling revealed that carboxylic acid derivatives, particularly creatine, L-serine, and L-carnitinamide, were consistently associated with therapeutic response across all interventions and donor types. These metabolites represent conserved mediators of microbiota-immune crosstalk. Our findings establish microbial metabolites as central effectors of immunosuppression in high-risk NSCLC and highlight delivery strategy and donor compatibility as critical determinants of microbiome-based therapeutic efficacy. 
+
+**Keywords:** _Bifidobacterium_ ; Cancer Immunotherapy; Fecal Bacterial Transplantation; Gut Microbiota; Metabolomics; T Cell Immunity; Tumor Microenvironment 
+
+## **1. Introduction** 
+
+The gut microbiota has emerged as a pivotal regulator of anti-tumor immunity, with growing evidence implicating its role in shaping the tumor immune microenvironment (TIME) [1, 2]. While numerous studies have correlated microbial taxonomic profiles with responses to cancer immunotherapy, thereby identifying candidate “beneficial” or “detrimental” taxa, the functional contributions of microbiota-derived metabolites remain comparatively underexplored [3]. Through continuous metabolic activity, the gut microbiota <u>generates a diverse array of bioactive molecules, such as short-chain fatty acids, tryptophan catabolites, and</u> 
+
+***Corresponding author** sunzhihong78@163.com (Z. S.) 
+
+Received 10 February 2026 Received in revised from 17 March 2026 Accepted 21 April 2026 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+secondary bile acids [4]. These metabolites can translocate into systemic circulation via the portal vein and directly modulate immune cell function within the TIME [5]. Mechanistically, they influence immunity through metabolic reprogramming and epigenetic regulation [6, 7]. For instance, short-chain fatty acids enhance CD8⁺ T cell expansion and effector cytokine production via G protein-coupled receptor signaling, thereby augmenting anti-tumor responses [8]. Exercise-induced microbial formate enhances immune checkpoint inhibitor efficacy by boosting CD8<sup>+</sup> T cell function via nuclear factor erythroid 2-related factor-2 [9]. In contrast, microbial endotoxins such as lipopolysaccharide can drive the accumulation of myeloid-derived suppressor cells, fostering an immunosuppressive milieu that blunts immunotherapy efficacy [10]. The microbial metabolite 4-hydroxybenzeneacetic acid promoted the infiltration of immunosuppressive polymorphonuclear myeloid-derived suppressor cells in the tumor microenvironment through activating the JAK2/STAT3 pathway and upregulating CXCL3 transcription, consequently driving colorectal cancer progression [11]. In non-small cell lung cancer (NSCLC), elevated serum cytokeratin 19 fragment (CYFRA 21-1) levels correlate with high tumor burden and systemic immunosuppression [12, 13]; however, it remains unknown whether this phenotype is primarily mediated by live microbes or their soluble metabolic products. Resolving this distinction is essential to define the mechanistic axis of microbiota-driven immunomodulation and to guide the development of metabolite-targeted interventions. 
+
+Probiotics represent a promising strategy to harness microbial-immune crosstalk for therapeutic benefit. Among them, _Bifidobacterium_ species have garnered particular interest due to their well-documented immunoregulatory properties [14-16]. Notably, _Bifidobacterium_ supplementation has been shown to restore responsiveness to anti-PD-1 therapy in murine melanoma models and has progressed to early-phase clinical trials [16]. Commensal _Bifidobacterium_ -derived extracellular vesicles modulate the therapeutic effect of anti-PD-1 therapy in NSCLC by upregulating PD-L1 expression [17]. Yet, most existing studies have examined probiotics in isolation, without accounting for their interactions with the resident microbiota [18]. Moreover, the mode of probiotic delivery may critically influence its biological impact. Direct supplementation enables immediate colonization and sustained metabolite secretion in the gut lumen, whereas using probiotics as preconditioning agents, entailing steps such as donor gavage, fecal collection, cryopreservation, and transplantation, introduces ecological bottlenecks that may alter bacterial viability, community context, and functional output [19]. These methodological differences are hypothesized to yield divergent microbial assemblages and metabolite landscapes, thereby steering anti-tumor immunity through distinct immunological pathways. Thus, a systematic comparison of delivery strategies is warranted to inform rational design of probiotic-combination trials in oncology. 
+
+Fecal microbiota transplantation (FMT) offers a powerful means to reconfigure the gut ecosystem, with proven efficacy in recurrent _Clostridioides difficile_ infection and growing exploration in cancer immunotherapy [20]. A major translational challenge, however, lies in the species-specific nature of host-microbe interactions: microbial consortia identified as optimal in murine models often fail to colonize or function predictably in human recipients [21]. These discrepancies stem from fundamental differences in 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+host genetics, diet, immune physiology, and gut anatomy between mice and humans [22]. Consequently, the extent to which findings from mouse-to-mouse FMT studies generalize to human-derived transplants remains uncertain. A direct, parallel comparison of mouse- versus human-derived responder microbiota, assessing their engraftment dynamics, immunomodulatory capacity, and metabolic outputs in a controlled murine host, represents a critical but underexplored approach to evaluate preclinical fidelity and refine donor selection criteria. 
+
+Building on this framework, the present study was designed to test three interrelated hypotheses: (1) that microbial metabolites, rather than live bacteria, are the primary mediators of immunosuppression in NSCLC patients with high CYFRA 21-1 levels; (2) that direct supplementation with _Bifidobacterium animalis_ subsp. _lactis_ V9 ( _B. lactis_ V9; a probiotic species with known anti-inflammatory effect [23, 24] and _B. lactis_ V9-preconditioned microbiota transplantation differentially reprogram the TIME through distinct immune and metabolic mechanisms; and (3) that the donor species, mouse versus human, imposes a fundamental constraint on the ecological stability, immunological impact, and metabolic reprogramming capacity of transplanted microbiota. 
+
+Using stratified FMT from NSCLC patients and Lewis lung carcinoma (LLC) tumor-bearing mice, combined with multi-omics profiling and functional immune assays, this work delineates the causal roles of microbial form (live vs. metabolite), delivery strategy (direct vs. preconditioned), and donor origin (syngeneic vs. xenogeneic) in shaping anti-tumor immunity. In doing so, it identifies a core set of conserved metabolites linked to therapeutic response, offering a foundation for the development of precision microbiome-based interventions with enhanced clinical translatability. 
+
+## **2. Materials and methods** 
+
+## _2.1 Ethics statement_ 
+
+We strictly adhered to the ethical standards of the Declaration of Helsinki in conducting all procedures involving human participants. The investigator-initiated clinical study was formally reviewed and approved by the Ethics Committee of the People’s Hospital of Inner Mongolia Autonomous Region (Approval No.: 2021007). All mouse procedures were conducted in strict accordance with the Guidelines for Ethical Review of Laboratory Animal Welfare and were approved by the Inner Mongolia Agricultural University Laboratory Animal Welfare and Ethics Committee (Approval No. NND20223076). 
+
+## _2.2 Collection and processing of donor fecal samples_ 
+
+Fresh fecal samples were collected from human and mouse donors for use in subsequent FMT experiments: (i) three immunotherapy-naïve NSCLC patients with elevated serum CYFRA 21-1 levels; (ii) three NSCLC patients who achieved a partial response following treatment with _B. lactis_ V9 (2 g/day) in combination with immunochemotherapy (21-day cycle, four cycles total); and (iii) LLC‐bearing mice treated for 12 days with _B. lactis_ V9 along with anti-PD-1, pemetrexed, and cisplatin. We defined the feces collected in (ii) and (iii) as the human- and mouse-derived responder microbiota. The baseline 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+characteristics of human donors were shown in Table S1. The human donors included in the study were all patients with advanced NSCLC, all of whom were diagnosed by pathology and had a disease stage of III-IVB. They had not received immunotherapy, radiotherapy or chemotherapy. Gender, age, BMI, dietary habits and the history of antibiotic use were standardized and matched to minimize the influence of individual confounding factors on the analysis of results. The serum CYFRA 21-1 levels of three NSCLC patients with elevated serum CYFRA 21-1 levels were all above 5.0 ng/mL (clinical detection threshold). 
+
+Written informed consent was obtained from all human participants prior to sample collection. Fresh stool samples were transported to the laboratory within 1 h under anaerobic conditions to preserve microbial viability. A standardized protocol was employed to process collected samples: fresh feces were homogenized in sterile phosphate-buffered saline (PBS, pH 7.4) at a 1:5 (w/v) ratio by vortexing. Particulate matter was removed by filtration through sterile 200-μm filter bags. The resulting filtrate was transferred into 50-mL nuclease-free centrifuge tubes and centrifuged at 50 × _g_ for 5 min at 4 °C. The supernatant was supplemented with 10% (v/v) glycerol as a cryoprotectant and snap-frozen in liquid nitrogen. To minimize degradation of microbial and metabolite components, the total time from sample collection to freezing was strictly limited to 4 h. 
+
+For murine donors, fresh fecal pellets were collected on the day of euthanasia and immediately homogenized in sterile PBS at a 1:1 (w/v) ratio using a low-speed tissue homogenizer. The homogenate was filtered through a sterile 100-μm mesh to remove undigested debris, mixed with 10% (v/v) glycerol, and stored in liquid nitrogen until use. 
+
+Prior to FMT, recipient mice received a broad-spectrum antibiotic cocktail via oral gavage once daily for five consecutive days to deplete the endogenous gut microbiota and create a permissive niche for donor engraftment. The cocktail consisted of vancomycin hydrochloride (100 mg/kg), neomycin sulfate (200 mg/kg), metronidazole (200 mg/kg), and ampicillin sodium (200 mg/kg) [25] (all from Solarbio Science & Technology Co., Ltd., Beijing, China). On the day of transplantation, frozen fecal samples were thawed and centrifuged at 10,000 rpm for 20 min at 4 °C. The supernatant was filtered through a sterile 0.22-μm membrane to generate fecal supernatant (for fecal supernatant transfer, FST). The bacterial pellet was resuspended in PBS, and the concentration was adjusted to 1×10<sup>9</sup> -1×10<sup>10</sup> CFU/mL to prepare the bacterial fraction (for fecal bacterial transplantation, FBT). Each recipient mouse received 0.2 mL of the respective preparation via oral gavage daily for five consecutive days. A two-day colonization period followed transplantation to allow stable engraftment of the donor microbiota. 
+
+_2.3 Bifidobacterium animalis subsp. lactis V9 (B. lactis V9)_ 
+
+_B. lactis_ V9 (Kex02), originally isolated in 2005 from the gut of a healthy Mongolian child, was provided by the Key Laboratory of Dairy Biotechnology and Engineering at Inner Mongolia Agricultural University and is deposited in the China General Microbiological Culture Collection Center (CGMCC No. 5470). 
+
+_2.4 Mouse model construction_ 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+Six-week-old female C57BL/6J mice were sourced from Beijing Huafukang Bioscience Co. (Beijing, China) and housed under specific pathogen-free conditions at the Key Laboratory of Dairy Biotechnology and Engineering, Inner Mongolia Agricultural University. Mice were maintained at 22 ± 2 °C with 50 ± 10% humidity on a 12-h light/dark cycle and provided autoclaved food and water _ad libitum_ . 
+
+Following a one-week acclimatization period, mice underwent antibiotic pretreatment and FMT as described above. The dorsal right flank of each mouse was shaved and disinfected with 70% ethanol, and 0.1 mL of LLC cell suspension (5 × 10⁵ cells/mouse; Wuhan Procell Life Science & Technology Co., Ltd., Wuhan, China) was injected subcutaneously. Seven days after tumor cell inoculation, once palpable tumors had formed, mice received intraperitoneal injections of anti-PD-1 (Bio X Cell, Lebanon, NH, USA) at 10 mg/kg every three days for a total of four doses. A single dose each of pemetrexed (100 mg/kg; Shanghai Yuanye Bio-Technology Co., Ltd., Shanghai, China) and cisplatin (6 mg/kg; TargetMol, Boston, MA, USA) was administered concomitantly. For direct _B. lactis_ V9 supplementation, lyophilized bacterial powder was resuspended in sterile saline to a final concentration of 1 × 10⁹ CFU/0.2 mL and administered daily by oral gavage for 12 consecutive days. To generate _B. lactis_ V9-preconditioned microbiota, donor mice or NSCLC patients received daily _B. lactis_ V9 for 12 days or four treatment cycles (21 days per cycle), respectively. Fresh fecal samples were collected immediately after the final gavage subsequent transplantation. 
+
+At the end of the intervention period, fecal samples were collected for metagenomic and metabolomic analyses. Mice were then euthanized, and tumors were excised, weighed, and processed for further analysis. Spleens were harvested for flow cytometry. 
+
+_2.5 Flow cytometry of splenocytes_ 
+
+Fresh spleens were harvested from mice and immediately placed in pre-chilled PBS. Tissues were mechanically dissociated using the plunger of a sterile syringe and passed through a 70-μm cell strainer to generate single-cell suspensions. Lymphocytes were isolated by density gradient centrifugation using mouse spleen lymphocyte separation medium (Solarbio Science & Technology Co., Ltd., Beijing, China). The isolated cells were resuspended in Gibco RPMI 1640 medium supplemented with 10% fetal bovine serum and 2 μL of Leukocyte Activation Cocktail containing BD GolgiPlug™ (BD Biosciences, Franklin Lakes, NJ, USA), then incubated for 5 h at 37 °C in a 5% CO₂ humidified atmosphere. 
+
+Following incubation, cells were centrifuged, and the supernatant was discarded. The pellet was resuspended in 100 μL of cell staining buffer. Dead cells were labeled using Fixable Viability Stain 700 (BD Biosciences, Franklin Lakes, NJ, USA), and nonspecific Fc receptor binding was blocked by incubation with purified rat anti-mouse CD16/CD32 (clone 2.4G2; BD Biosciences, Franklin Lakes, New Jersey, USA). 
+
+Surface staining was performed by adding fluorochrome-conjugated antibodies (all from BD Biosciences unless otherwise noted) and incubating the cells at 4 °C in the dark for 30 min. The antibody panel included: FITC-conjugated rat anti-mouse CD11b (clone M1/70), BV510-conjugated rat anti-mouse Ly-6G (clone 1A8), PE-conjugated rat anti-mouse F4/80 (clone T45-2342), APC-Cy7-conjugated hamster anti-mouse CD3ε (clone 145-2C11), BB700-conjugated mouse anti-mouse NK1.1 (clone PK136), 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+BV421-conjugated rat anti-mouse I-A/I-E (clone M5/114.15.2), PE-Cy7-conjugated hamster anti-mouse CD11c (clone HL3), BV421-conjugated rat anti-mouse CD4 (clone GK1.5), BV510-conjugated rat anti-mouse CD8a (clone 53-6.7), and BB700-conjugated rat anti-mouse CD25 (clone PC61). 
+
+After surface staining, cells were washed twice with and resuspended in 100 μL of cell staining buffer, before being fixed and permeabilized using the Transcription Factor Buffer Set according to the manufacturer’s protocol (BD Biosciences, Franklin Lakes, New Jersey, USA). Intracellular cytokine and transcription factor staining was performed by adding the following antibodies and incubating at 4 °C in the dark for 45 min: FITC-conjugated rat anti-mouse IFN-γ (clone XMG1.2), PE-Cy7-conjugated rat anti-mouse IL-4 (clone 11B11), PE-conjugated rat anti-mouse IL-17A (clone TC11-18H10), and APC-conjugated rat anti-mouse FOXP3 (clone FJK-16s; Thermo Fisher Scientific, Waltham, MA, USA). 
+
+Flow cytometry data were acquired on a MoFlo Astrios™ EQ cell sorter (Beckman Coulter, Brea, CA, USA), and analysis was performed using FlowJo software (v10.8; BD Biosciences). _2.6 Fecal metagenomics analysis_ 
+
+Total genomic DNA was extracted from mouse fecal samples using the QIAamp DNA Stool Mini Kit (Qiagen, Hilden, Germany) in accordance with the manufacturer’s protocol. DNA purity was assessed by measuring the A260/A280 ratio (target range: 1.8-2.0) using a NanoDrop 2000 spectrophotometer (Thermo Fisher Scientific, Waltham, MA, USA). DNA integrity was confirmed by visual inspection following electrophoresis on a 1% agarose gel, and DNA concentration was quantified with a Qubit 4.0 fluorometer (Thermo Fisher Scientific, Waltham, MA, USA). One microgram of high-quality DNA per sample was used to construct sequencing libraries with the NEBNext Ultra™ DNA Library Prep Kit for Illumina (New England Biolabs, Ipswich, MA, USA), targeting an insert size of approximately 350 bp. Paired-end sequencing (PE150) was performed on an Illumina NovaSeq 6000 platform, with a minimum sequencing depth of 3 Gb per sample. 
+
+Raw sequencing data were processed using a standardized bioinformatics pipeline. Initial quality assessment was conducted with FastQC (v0.11.9). Low-quality reads (Phred quality score, Q < 20) and adapter sequences were removed using Trimmomatic [26], yielding high-quality clean reads for downstream analysis. To exclude host-derived sequences, clean reads were aligned to the mouse reference genome (GRCm39) using Bowtie2 (v2.4.5); only unmapped reads were retained as putative microbial sequences. 
+
+Taxonomic profiling was performed using MetaPhlAn 4.0, which leverages clade-specific marker genes to assign microbial taxa from phylum to species level and estimate their relative abundances [27]. Alpha diversity was evaluated using the Shannon index, while beta diversity was assessed via principal coordinate analysis (PCoA) based on Bray-Curtis diatance. Statistical significance of intergroup differences in microbial community structure was determined using permutational multivariate analysis of variance (PERMANOVA; _adonis_ test). Differentially enriched taxa between experimental groups were identified through linear discriminant analysis (LDA) effect size with an LDA score > 4. Additionally, a microbial 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+co-occurrence network was constructed in Cytoscape (v3.9.1), retaining only significant correlations (Spearman’s |rho| > 0.8 and _P_ < 0.05). 
+
+## _2.7 Fecal untargeted metabolomics analysis_ 
+
+Untargeted metabolomic profiling of mouse fecal samples was performed using ultra-high-performance liquid chromatography coupled with mass spectrometry. An appropriate amount of each fecal sample was weighed and extracted with 600 µL of methanol spiked with 4 ppm 2-amino-3-(2-chlorophenyl) propionic acid as an internal standard (Aladdin, Shanghai, China). Samples were vortexed for 30 s, homogenized using a tissue homogenizer at 50 Hz for 120 s, and sonicated at room temperature for 10 min. Following centrifugation at 12,000 rpm for 10 min at 4 °C, the supernatant was filtered through a 0.22-µm membrane, and the resulting filtrate was collected for analysis. 
+
+Chromatographic separation was performed on a Thermo Vanquish UHPLC system equipped with an ACQUITY UPLC® HSS T3 column (2.1 × 100 mm, 1.8 µm; Waters, Milford, MA, USA). The column temperature was maintained at 40 °C, with a flow rate of 0.3 mL/min and an injection volume of 2 µL. Gradient elution was employed with two mobile phase systems: in positive ionization mode, solvent A consisted of water with 0.1% formic acid and solvent B of acetonitrile with 0.1% formic acid; in negative ionization mode, solvent A was water containing 5 mM ammonium formate and solvent B was acetonitrile [28]. 
+
+Mass spectrometry detection was performed on a Thermo Orbitrap Exploris 120 mass spectrometer (Thermo Fisher Scientific, Waltham, MA, USA) equipped with an electrospray ionization source. Data were acquired in both positive and negative ion modes with a resolving power of 60,000 over a scan range of _m/z_ 100-1000. Tandem mass spectra were generated using higher-energy collisional dissociation for structural characterization. 
+
+Raw data files were converted to mzXML format using ProteoWizard [29]. Peak detection, retention time alignment, and intensity calibration were performed using the XCMS package in R [30]. Metabolite identification was achieved by matching accurate mass and MS/MS fragmentation patterns against the Human Metabolome Database (HMDB) [31] and the Kyoto Encyclopedia of Genes and Genomes (KEGG) database [32]. Functional annotation and pathway enrichment were conducted using MetaboAnalyst 6.0 (https://www.metaboanalyst.ca). Microbiota-metabolite interaction networks were constructed and visualized using Cytoscape (v3.9.1). 
+
+## _2.8 Statistical analysis_ 
+
+Statistical analyses were performed using IBM SPSS Statistics (v21.0; IBM Technology Co., Armonk, NY, USA). All data are presented as mean ± standard error of the mean. Normality was assessed using the Shapiro-Wilk test, and homogeneity of variances was evaluated with Levene’s test. Appropriate parametric (one-way ANOVA with LSD post-hoc test) or non-parametric (Kruskal-Wallis test with Dunn’s post-hoc analysis) tests were selected based on these assessments, with specific sample sizes ( _n_ ) and statistical methods detailed in each figure legend. Data visualization was achieved using R (v4.0.2) and Origin 2017 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+(OriginLab Corporation, Northampton, MA, USA), and final figure assembly and refinement were performed in Adobe Illustrator 2020 (Adobe Inc., San Jose, CA, USA). Statistical significance was defined as _P_ < 0.05. 
+
+## _2.9 Data declaration_ 
+
+The raw metagenomic sequencing data of mouse-derived fecal sample were generated in our previous research, which is currently under review for publication. That work focuses on addressing the structural characteristics of the mouse gut microbiota post-transplantation, where linear discriminant analysis (LDA) was employed to screen and identify the dominant microbial taxa among different groups. For the current research, we reused the aforementioned mouse-derived metagenomic raw data, but conducted a novel extended analysis: we compared these data with the newly generated human-derived fecal metagenomic data to clarify the similarities and differences in microbial functional gene composition, metabolic pathway distribution, and interspecific homology between mouse and human fecal microbiota. 
+
+It should be emphasized that the analysis content, research focus, and scientific conclusions of this study are completely different from those of the aforementioned under-review work. The mouse-derived metagenomic data herein only serve as a reference for cross-species comparison, and no original figures, tables, or descriptive content from the under-review manuscript are duplicated. The raw data of mouse fecal metagenomics on day 31 have been deposited in CNGB Sequence Archive of China National GeneBank DataBase (CNGBdb; https://db.cngb.org/cnsa/) with the accession number CNP0007653 for public access upon publication of the under-review work. 
+
+We also declare that raw flow cytometry data generated from the same sample queue were used here. Previous studies have mainly focused on evaluating the percentage variables of T cell subsets (Th1, Th2, Th17, Treg cells) during NSCLC Immunochemotherapy. In this study, we derived Th1/Th2 and Th17/Treg ratios, focusing on immune balance and evaluating the overall polarization status of the immune system in recipient mice after fecal microbiota transplantation. 
+
+## **3. Results** 
+
+_<mark>3.1 Soluble metabolites from high CYFRA 21-1 NSCLC donors drive T cell depletion and attenuate anti-tumor immunity</mark>_ 
+
+<mark>Elevated serum CYFRA 21-1 levels and tumor-associated gut microbiota dysbiosis are hallmarks of advanced NSCLC and are closely linked to impaired anti-tumor immunity and profound resistance to therapy [3, 33]. However, it remains unclear whether live gut bacteria or their soluble metabolites are the principal mediators of immune dysfunction in this high-risk subgroup. To dissect their individual contributions, fecal bacterial pellets (for FBT) and cell-free supernatants (for FST) were prepared from three immunotherapy-naïve NSCLC patients with elevated CYFRA 21-1 levels and administered to antibiotic-pretreated recipient mice prior to subcutaneous engraftment of LLC cells. The effects of FBT and FST on tumor progression and systemic immunity were evaluated during subsequent immunochemotherapy</mark> 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+<mark>consisting of pemetrexed, cisplatin, and anti-PD-1. Mice receiving PBS alone served as vehicle controls (Figure 1A).</mark> 
+
+
+
+**Figure 1. Soluble metabolites from high CYFRA 21-1 NSCLC donors suppress anti-tumor immunity by depleting T cells.** (A) Experimental timeline: Specific-pathogen-free (SPF) mice received a 5-day oral antibiotic cocktail, followed by oral gavage of phosphate-buffered saline (PBS), fecal bacteria transplantation (FBT) or fecal supernatant transfer (FST) prepared from NSCLC donors with elevated CYFRA 21-1 levels. Seven days later, mice were subcutaneously engrafted with Lewis lung carcinoma (LLC) cells. Starting on day 12, they received immunochemotherapy (a single dose of cisplatin [CDDP] and pemetrexed [PEM] plus four doses of anti-PD-1). <mark>Fresh fecal samples were collected at three time points: baseline (day 0), on the day of LLC engraftment (day 12), and after chemoimmunotherapy completion (day 31) for metagenomic sequencing.</mark> Mice were euthanized on day 31, and spleen and tumor tissues were harvested for subsequent analyses. (B) Final tumor weight ( _n_ = 10 per group). (C) Spleen weight ( _n_ = 10 per group). (D) Gating strategy for splenic CD3<sup>+</sup> T cell populations. (E) Frequencies of total T cells ( _n_ = 8 per group). (F) Receiver operating characteristic curves for CD3<sup>+</sup> T cells. diagonal line indicates no discrimination; AUC = area under the curve. Error bars represent SEM. Data distribution and variance homogeneity were assessed using the Shapiro-Wilk and Levene’s tests, respectively. Significant significance was determined by Kruskal-Wallis test with Dunn’s post-hoc analysis (B) or one-way ANOVA with LSD post-hoc test (C, E). * _P_ < 0.05, ** _P_ < 0.01. 
+
+<mark>FST-administered mice developed significantly larger tumors than FBT recipients (</mark> _<mark>P</mark>_ <mark>< 0.01; Figure 1B), indicating that soluble microbial components compromise treatment efficacy. Moreover, spleen weight was significantly higher in the FST group compared to both FBT and PBS controls (</mark> _<mark>P</mark>_ <mark>< 0.05; Figure 1C), suggestive of systemic immune dysregulation or compensatory splenomegaly. Flow cytometric analysis of splenic immune populations revealed that the FST group exhibited a marked reduction in total CD3⁺ T cell proportions relative to FBT group (Figure 1D, E;</mark> _<mark>P</mark>_ <mark>< 0.05). We further performed receiver operating characteristic analysis and found that CD3⁺ T cells yielded an area under the curve (AUC) of 0.83 (Figure 1F), suggesting it may be effectively characterized the immune status of recipient mice after fecal microbiota transplantation.</mark> 
+
+<mark>These results demonstrate that, in the context of high CYFRA 21-1 NSCLC, gut-derived soluble metabolites, not intact bacteria, are the dominant drivers of immune suppression during chemoimmunotherapy, primarily through systemic depletion of T lymphocytes.</mark> 
+
+_3.2 Gut bacteria and their metabolites differentially modulate microbial community structure in recipient mice_ 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+Given the stronger tumor-promoting effect of gut microbial metabolite <mark>s, we next characterized how FBT and FST differentially reshape the gut microbiota of recipient mice. Fresh fecal samples were collected from PBS, FBT, and FST groups at three time points: baseline (day 0), on the day of LLC engraftment (day 12), and after chemoimmunotherapy completion (day 31) for metagenomic sequencing.</mark> 
+
+<mark>At baseline (day 0), α-diversity (Shannon index) was comparable across groups (</mark> _<mark>P</mark>_ <mark>> 0.05; Figure 2A), confirming equivalent starting microbiota. Antibiotic pretreatment markedly reduced microbial diversity at day 12 and day 31 in all groups (</mark> _<mark>P</mark>_ <mark>< 0.05 vs. Day 0, Table S2), indicating that the endogenous microbiota has been effectively depleted. Nevertheless, both FBT and FST partially restored α-diversity, with Shannon indices significantly higher than in PBS controls (</mark> _<mark>P</mark>_ <mark>< 0.001). Notably, by day 31, the FBT group exhibited a significantly higher Shannon index than the FST group (</mark> _<mark>P</mark>_ <mark>< 0.05; Figure 2A), indicating that live bacterial transfer supports more robust and sustained recovery of microbial diversity than metabolite exposure alone.</mark> 
+
+<mark>At the phylum level, all groups were dominated by Firmicutes and Bacteroidetes, followed by Proteobacteria, Desulfobacterota, and Verrucomicrobiota (Figure 2B). The Firmicutes-to-Bacteroidetes (F/B) ratio, a commonly used, albeit imperfect, indicator of gut ecosystem stability, showed a progressive decline from FBT to FST to PBS at day 31 (</mark> _<mark>P</mark>_ <mark>< 0.05; Figure 2C). This gradient suggests that donor-derived components from high CYFRA 21-1 NSCLC patients induce a differential dysbiosis effect, with whole bacteria exerting a more disruptive effect than metabolites.</mark> 
+
+<mark>At day 31, 232 bacterial species were differentially abundant in the FBT group (102 increased, 130 decreased) and 209 in the FST group (93 increased, 116 decreased) relative to PBS (Figure 2D). Of these, 196 species overlapped between FBT and FST (Figure 2E, Table S3). The FBT-unique alterations included depletion of</mark> _<mark>Prevotella copri</mark>_ <mark>,</mark> _<mark>Bacteroides uniformis</mark>_ <mark>,</mark> _<mark>Paraprevotella clara</mark>_ <mark>,</mark> _<mark>Phascolarctobacterium faecium</mark>_ <mark>,</mark> alongside enrichment of _<mark>Eubacterium</mark>_ <mark>_J</mark> _<mark>plexicaudatum</mark>_ <mark>and</mark> _<mark>Duncaniella muris</mark>_ <mark>, b</mark> oth more abundant in FBT than FST ( _P_ < 0.01; Figure 2F). <mark>These taxa may contribute to the resilience of the FBT-associated microbiota and help mitigate dysbiosis despite an elevated F/B ratio.</mark> 
+
+In contrast, FST induced 13 unique species-levels changes relative to PBS (Figure 2G), notably the depletion of recognized beneficial species such as _Muribaculum intestinale_ , _Lactobacillus taiwanensis_ , and _Limosilactobacillus reuteri_ . 
+
+Collectively, these results indicate that while FBT drives more extensive structural remodeling of the gut microbiota, it is the functional output, particularly the metabolite profile, of the donor microbiota that predominantly mediates immunosuppression. Thus, microbial metabolites, rather than community composition _per se_ , serve as the primary effector mechanism impairing anti-tumor immunity through disruption of host immune surveillance. 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+
+
+
+
+**Figure 2. Live bacteria and metabolites from high CYFRA 21-1 NSCLC donors differentially reshape gut microbiota structure.** (A) Shannon index of fecal microbiota ( _n_ = 10 per group). Boxplots show median (center line), interquartile range (box), and 1.5× interquartile range (whiskers), with individual data points overlaid as dots. (B) Relative abundance of the top five bacterial phyla across all groups ( _n_ = 10 per group). (C) Firmicutes-to-Bacteroidetes (F/B) ratio as a dysbiosis index. Error bars represent SEM. (D) Volcano plots showing differentially abundant species ( _P_ < 0.05) in FBT vs. PBS (left) and FST vs. PBS (right). Each dot represents one species (red: enriched; green: depleted). (E) Venn network plot of overlapping and unique differentially abundant species between FBT and FST (vs. PBS). (F-G) Heatmaps of (F) FBT-specific and (G) FST-specific differential species. Upper panels: log₂(fold change); lower panels: statistical significance (-log₁₀[ _P_ -value]). Data distribution and variance homogeneity were assessed using the Shapiro-Wilk and Levene’s tests, respectively. Significant differences were evaluated using the Kruskal-Wallis test with Dunn’s post-hoc analysis (A, C) or one-way ANOVA with LSD post-hoc analysis (D, F-G). * _P_ < 0.05, ** _P_ < 0.01, § _P_ < 0.001. 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+_3.3 Direct B. lactis V9 supplementation and preconditioned microbiota transplantation elicit distinct anti-tumor immune responses_ 
+
+Provided that fecal supernatant from high CYFRA 21-1 NSCLC patients impairs anti-tumor immunity through systemic T cell depletion, and our previous study found that _B. lactis_ V9 could block metabolite-induced tumorigenic effects and transfer of _B. lactis_ V9-remodeled microbiota and metabolites recapitulated antitumor effect (unpublished data), we compared the effects of two intervention strategies on the immune status in recipient mice: (1) direct daily oral supplementation with live _B. lactis_ V9 (FBT+V9 and FST+V9 groups) and (2) transplantation of fecal microbiota from donors previously preconditioned with _B. lactis_ V9 (FBT-R and FST-R groups; Figure S1). 
+
+They differentially shaped host immunity. Based on our prior observation that FST compromises chemoimmunotherapy by depleting T cells, we focused on splenic T cell subsets using flow cytometry (Figure 3A). Direct _B. lactis_ V9 supplementation more effectively restored systemic T cell populations: the proportions of CD3⁺ T cells were significantly higher in the FBT+V9 and FST+V9 groups than in their preconditioned counterparts (FBT-R and FST-R; _P_ < 0.05; Figure 3B). Consistent with the intrinsic T cell-depleting effect of FST, the FST+V9 group also exhibited a lower CD3⁺ T cell frequency than the FBT+V9 group ( _P_ < 0.05; Figure 3B). 
+
+
+
+
+
+**Figure 3. Direct** **_B. lactis_ V9 supplementation and preconditioned microbiota transplantation enhance anti-tumor immunity via distinct immune pathways.** (A) Gating strategy for splenic T cell subsets ( _n_ = 8 per group). (B) Frequency of CD3<sup>+</sup> T cells. (C-E) Ratios of (C) CD4<sup>+</sup> /CD8<sup>+</sup> , (D) Th1/Th2, and (E) Th17/Treg. Error bars represent SEM. Data distribution and variance homogeneity were assessed using the Shapiro-Wilk and Levene’s tests, respectively. Significant differences were evaluated using the Kruskal-Wallis test with Dunn’s post-hoc analysis (C-E) and one-way ANOVA with LSD post-hoc analysis (B). * _P_ < 0.05, ** _P_ < 0.01, *** _P_ < 0.001. 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+We further examined T cell polarization patterns. A reduced CD4⁺/CD8⁺ ratio typically reflects expansion of CD8⁺ cytotoxic T lymphocytes (CTLs), which are critical for tumor cell killing. The FBT+V9 group displayed a significantly lower CD4⁺/CD8⁺ ratio than both the FST-R and FST+V9 groups (Figure 3C; _P_ < 0.05), indicating that combining intact donor bacteria with direct _B. lactis_ V9 supplementation fosters a CTL-enriched immune milieu. 
+
+Next, we assessed T helper (Th) cell balance. Th1 cells produce IFN-γ and TNF-α to drive anti-tumor cellular immunity, whereas Th2 cells secrete IL-4 and IL-10, which can promote immunosuppression when overactivated. The Th1/Th2 ratio was significantly elevated in both direct supplementation groups (FBT+V9 and FST+V9) compared to FBT-R, and FST-R groups (Figure 3D; _P_ < 0.05), demonstrating that live _B. lactis_ V9 administration robustly skews immunity toward a Th1-polarized, anti-tumor state. In contrast, the FBT-R group exhibited a significantly lower Th1/Th2 ratio than even the FST-R group ( _P_ < 0.01), suggesting that _B. lactis_ V9-preconditioned microbiota may suppress tumors through Th2-biased or Th1-independent mechanisms. 
+
+Finally, we evaluated the Th17/regulatory T cell (Treg) axis, as a reduced ratio is often linked to poor tumor prognosis. Strikingly, the FBT-R group showed a significantly higher Th17/Treg ratio than all other intervention groups ( _P_ < 0.05; Figure 3E), implying that microbiota preconditioning may enhance anti-tumor immunity via Th17 pathway activation or Treg modulation. 
+
+Collectively, these findings reveal that while both strategies inhibit tumor growth, they engage distinct immunological programs: direct _B. lactis_ V9 supplementation drives a Th1/CTL-dominated response with broad T cell restoration, whereas _B. lactis_ V9-preconditioned microbiota transplantation appears to act through Th17-oriented or CD4⁺ T cell-modulatory pathways, without fully reversing FST-induced T cell loss. 
+
+_<mark>3.4 Direct B. lactis V9 supplementation and preconditioned microbiota transplantation d</mark> rive distinct_ _<mark>gut microbiota e</mark> cosystems_ 
+
+Although both direct _B. lactis_ V9 supplementation and preconditioned microbiota transplantation modulate anti-tumor immunity, the gut microbiota serves as a central mediator of these divergent immunological outcomes. To dissect how each strategy shapes microbial ecology, fresh fecal samples were collected from six experimental groups (Figure S1), at baseline (day 0), on the day of LLC cell inoculation (day 12), and after chemoimmunotherapy completion (day 31), and subjected to shotgun metagenomic sequencing. 
+
+At day 0, α-diversity (Shannon index) differed no significantly among experimental groups ( _P_ > 0.05; Figures S2A, B), confirming comparable initial microbiota composition. By day 12 and day 31, however, mice receiving direct _B. lactis_ V9 supplementation (FBT+V9 and FST+V9) exhibited significantly higher Shannon indices than those in the PBS group ( _P_ < 0.001), while no significant difference was observed among the FBT-R, FST-R and PBS groups ( _P_ > 0.05; Figure S2A), indicating that live probiotic administration potently enhances microbial α-diversity. Consistent with this, principal coordinate analysis 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+based on Bray-Curtis distance revealed distinct clustering of microbial communities by intervention type at both day 12 and day 31 compared to their respective PBS groups (Figures S2C-F), demonstrating that each strategy drives the assembly of a unique gut ecosystem. 
+
+Differential abundance analysis identified species-level shifts associated with each treatment (Figures 4A-D). At day 12, compared to their respective PBS, the FBT-R, FST-R, FBT+V9, and FST+V9 groups harbored 131 (63 enriched, 68 depleted), 132 (63 enriched, 69 depleted), 113 (58 enriched, 55 depleted), and 114 (49 enriched, 65 depleted) significant differentially abundant species, respectively. By day 31, these numbers shifted to 59 (43 enriched, 16 depleted), 63 (46 enriched, 17 depleted), 237 (106 enriched, 131 depleted), and 207 (96 enriched, 111 depleted), respectively, revealing a marked expansion of microbial perturbations in the direct supplementation groups over time. 
+
+Focusing on bacterial species uniquely altered in only one experimental group ( _P_ < 0.05), we observed a striking divergence between intervention strategies that intensified over time. At day 12, the FBT-R, FST-R, FBT+V9, and FST+V9 groups harbored eight, five, 16, and 19 unique differential species, respectively (Figure 4C). By day 31, this disparity widened dramatically: FBT-R and FST-R exhibited only two and two unique species, whereas FBT+V9 and FST+V9 contained 25 and eight, respectively (Figure 4D). 
+
+Among these group-specific taxa, direct _B. lactis_ V9 supplementation (FBT+V9 and FST+V9) was associated, relative to PBS controls, with the depletion of tumor-enriched species, including _Bacteroides caecimuris_ and _Helicobacter_C japonicus_ , and the enrichment of _Anaerostipes caccae_ , _Akkermansia muciniphila_ , and _Barnesiella intestinihominis_ . In contrast, preconditioned microbiota transplantation (FBT-R and FST-R) induced minimal unique microbial shifts, particularly at day 31, underscoring the more dynamic and extensive ecological remodeling driven by direct probiotic supplementation over time. Notably, we did not detect colonization of _B. lactis_ V9 in the recipient gut, suggesting that the effects of direct supplementation may be mediated by transient metabolic activity during the administration period and/or by modulation of the resident microbiota. 
+
+To assess ecological interactions, we constructed microbial co-occurrence networks using strong correlations (|rho| > 0.60; Figure 4E), excluding links also present in the PBS group. At day 12, the FBT+V9 and FST+V9 groups exhibited 2071 and 128 significant correlations, respectively, compared to only 25 and 20 in the FBT-R and FST-R groups. By day 31, while FBT+V9 and FST+V9 groups showed reduced network complexity, the direct supplementation groups retained substantially denser and more interconnected networks (103 and 93 vs. 24 and 34 correlations, respectively). The majority of these associations were positive, suggesting enhanced cooperative interactions among taxa. 
+
+Collectively, these results demonstrate that direct _B. lactis_ V9 supplementation induces broader, more dynamic, and ecologically cohesive microbial remodeling than preconditioned microbiota transplantation. This enhanced inter-microbial connectivity and diversity may underlie its superior capacity to restore immune homeostasis and support anti-tumor responses. 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+
+
+**Figure 4. Direct** **_B_ .** **_lactis_ V9 supplementation induces more extensive and stable microbial remodeling than preconditioned transplantation.** (A) Volcano plots of differentially abundant species (vs. PBS) at day 12 and day 31 for FBT-R, FST-R, FBT+V9, and FST+V9. Red (up): increased (FC > 2, _P_ < 0.05); blue (down): decreased (FC < 0.5, _P_ < 0.05). (B) Venn diagram of unique and shared differential species across intervention groups (vs. PBS). (C-D) Heatmaps of group-specific differential species at (C) day 12 and (D) day 31, with species count shown at the top. Upper: log₂(fold change); lower: -log₁₀( _P_ -value). (E) Microbial co-occurrence networks (|rho| > 0.60), excluding correlations also present in PBS. Node size and color reflect connectivity degree; beige solid lines = positive correlations; gray dashed lines = negative correlations ( _n_ = 10 per group). Significant differences were evaluated using Student’s _t_ test. * _P_ < 0.05, ** _P_ < 0.01, *** _P_ < 0.001. 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+_<mark>3.5 Direct</mark> B. lactis V9_ _<mark>supplementation and preconditioned microbiota transplantation d</mark> ifferentially reprogram the gut metabolome_ 
+
+To determine how the two _B. lactis_ V9 intervention strategies influence host-associated metabolism, fresh fecal samples were collected at the experimental endpoint (day 31) for untargeted metabolomic profiling. Partial least squares discriminant analysis revealed clear separation of metabolic profiles between intervention approaches: mice receiving direct _B. lactis_ V9 supplementation (FBT+V9 and FST+V9) formed distinct clusters separate from those receiving preconditioned microbiota transplantation (FBT-R and FST-R), indicating fundamentally different metabolic outcomes (Figure 5A). Comparative analysis identified 235 and 261 significantly differential metabolites in the FBT+V9 versus FBT-R and FST+V9 versus FST-R comparisons, respectively. Chemical classification using MetaboAnalyst 6.0 showed that carboxylic acids and their derivatives were the most abundant metabolite class in both comparisons (Figures 5B, C). Within this category, amino acids, peptides, and analogues accounted for 42.2% and 47.8% of the differential metabolites, while alcohols and polyols represented the second largest group (40.0% and 30.4%, respectively; Figures 5D, E). Subclass-level analysis further revealed markedly divergent enrichment patterns between the two intervention modalities (Figures 5F, G), suggesting pathway-specific metabolic reprogramming. 
+
+
+
+**Figure 5. Direct and preconditioned** **_B_ .** **_lactis_ V9 interventions reprogram the gut metabolome through distinct pathways.** (A) Partial least squares discriminant analysis of fecal metabolomics ( _n_ = 10 per group). (B-C) Numbers of significant differentially abundant metabolites comparing (B) FBT-R versus FBT+V9 and (C) FST-R versus FST+V9. Differentially abundant metabolites were classified into seven major chemical categories. Carboxylic acids and their derivatives were the most prevalent class in both comparisons. (D-E) Proportions of subclasses of differential carboxylic acid derivatives of the two compared pairs. (F-G) Heatmaps of differentially abundant metabolites in (F) amino acids, peptides, and analogues and (G) alcohols and polyols. Color intensity reflects relative metabolite abundance (purple = low, yellow = high). (H-I) Microbe-metabolite correlation networks for (H) amino acids/peptides and (I) alcohols/polyols. Node color: bacterial species (green), hub taxa (yellow), metabolites (purple/orange), hub metabolites (red/pink). Node size reflects number of connections; edges represent connections. 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+To explore functional links between microbial taxa and metabolic shifts, we constructed microbe-metabolite correlation networks based on Spearman’s rank correlations. Among amino acids, peptides, and analogues, the bacterial species most frequently correlated with metabolite variation included _Dysosmobacter_ sp000403435, _Lawsonibacter_ sp000492175, _Lachnospiraceae_ UBA9502 sp004554205, and _Lachnospiraceae_ UMGS1370 sp009774615. Within this subclass, 4-acetamido-2-aminobutanoic acid, _N_ ²-succinyl-L-arginine, creatine, and L-serine exhibited the broadest associations with microbial taxa (Figure 5H). In the alcohols and polyols category, 2,3-dinor-8-iso prostaglandin F1α and L-carnitinamide showed the most extensive microbial connectivity. Notably, _Lawsonibacter_ sp000492175 display strong correlations across both amino acid- and alcohol-related metabolites (Figure 5I), thereby implicating this taxon as a potential integrator of cross-pathway metabolic regulation. Among them, creatine, L-serine, and L-carnitine are key small molecule metabolites that regulate tumor metabolic reprogramming. Their function and abundance determine the malignant phenotype and systemic immune status of tumors. 
+
+Together, these findings demonstrate that both direct _B. lactis_ V9 supplementation and preconditioned microbiota transplantation reshape the gut metabolome in distinct yet functionally relevant ways. These metabolite-driven shifts likely contribute to the observed differences in anti-tumor immunity by establishing unique metabolic microenvironments that either support or constrain immune cell function. 
+
+_3.6 Mouse- and human-derived responder_ _<mark>microbiota</mark> drive distinct_ _<mark>anti-tumor immune and gut microbiota</mark> phenotypes_ 
+
+Having established that _B. lactis_ V9, enhanced microbiota, whether delivered via direct supplementation or preconditioned transplantation, boosts anti-tumor immunity using human NSCLC donors, we next sought to evaluate how donor species origin influences these effects. To bridge the gap between preclinical models and clinical relevance, we compared responder-derived donor materials generated in a dedicated preliminary study: fecal samples were collected from _B. lactis_ V9-treated, immunochemotherapy-responding LLC tumor-bearing mice (mouse-derived; “-M”) and from _B. lactis_ V9-treated, immunochemotherapy-responding NSCLC patients (human-derived; “-R”). Fecal bacterial pellets (FBT-M, FBT-R) and cell-free supernatants (FST-M, FST-R) prepared from these donor samples were administered to antibiotic-pretreated recipient mice prior to subcutaneous LLC engraftment (Figure S3A). 
+
+In the previous dedicated preliminary study, it showed that both mouse- and human-derived responder microbiota significantly reduced tumor volume and weight relative to PBS controls, confirming anti-tumor efficacy regardless of donor origin. Therefore, we analyzed their effects of different interventions on the host immunity and found that the underlying immune mechanisms diverged markedly. Recipients of mouse-derived microbiota (FBT-M and FST-M) exhibited significantly higher proportions of splenic CD3⁺ T cells than those receiving human-derived material (FBT-R and FST-R; _P_ < 0.01; Figure 6A). Moreover, the FST-M group displayed a significantly lower CD4⁺/CD8⁺ ratio than FST-R ( _P_ < 0.01; Figure 6B), indicative of a more robust CTL response. 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+
+
+
+
+**Figure 6. Mouse- and human-derived responder microbiota drive divergent immune and microbial phenotypes.** (A) CD3⁺ T cell frequency ( _n_ = 8 per group). (B-D) Ratios of (B) CD4⁺/CD8⁺, (C) Th1/Th2, and (D) Th17/Treg ( _n_ = 8 per group). (E) Relative abundance of top 10 genera. (F-I) Relative abundance of four significant differentially abundant bacterial genera, including _Bacteroides_ , _Enterocloster_ , _Parabacteroides_ , and _Alistipes_ . (J-M) Linear discriminant analysis effect size (LDA score > 4.0, _P_ < 0.05) of taxa enriched between FBT-M and FBT-R groups at (J) day 12 and (L) day 31, between FST-M and FST-R groups at (K) day 12 and (M) day 31 ( _n_ = 10 per group). Error bars represent SEM. Data distribution and variance homogeneity were assessed using the Shapiro-Wilk and Levene’s tests, respectively. Significant differences were evaluated using the Kruskal-Wallis test with Dunn’s post-hoc analysis. * _P_ < 0.05, ** _P_ < 0.01, *** _P_ < 0.001. 
+
+Although no overall difference in Th1/Th2 balance was observed between donor types, the FBT-R group showed a Th2-skewed profile relative to FST-R (Figure 6C), suggesting context-dependent modulation within human-derived cohorts. In contrast, human-derived transplants consistently induced a significantly higher Th17/Treg ratio than mouse-derived ones ( _P_ < 0.01; Figure 6D), pointing to a 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+preferential engagement of Th17-mediated immunity. Th17 cells have dual roles in tumor immunity, being both pro-tumorigenic and anti-tumorigenic. In our study, we found that tumor suppression was accompanied by an increase in the Th17/Treg ratio, indicating that Th17 cells are more inclined to support the anti-tumor immune phenotype. However, whether this reflects expansion of anti-tumorigenic Th17 cells or primarily Treg suppression requires further functional characterization. Collectively, these findings indicate that while both donor types suppress tumor growth, they do so through immunologically distinct pathways: mouse-derived microbiota favor systemic T cell expansion and CTL activation, whereas human-derived microbiota skew responses toward Th17/Treg modulation. 
+
+To assess how donor origin shapes gut microbial ecology, fecal samples were collected from all groups at baseline (day 0), pre-treatment (day 12), and post-therapy (day 31) for metagenomic sequencing. No differences in α-diversity were detected at day 0 (Figures S3B), confirming equivalent starting conditions. By day 12 and day 31, compared to the no differences in α-diversity between human-derived groups and PBS controls, mouse-derived groups exhibited significantly higher Shannon indices than PBS controls ( _P_ < 0.001; Figure S3B), reflecting more resilient microbial recovery. Similar to the human-derived groups, principal coordinate analysis revealed clear clustering by mouse-derived species at both time points (Figure S3C). 
+
+At the genus level, four of the top 10 taxa showed differential abundance at day 31: _Bacteroides_ , _Enterocloster_ , and _Parabacteroides_ were significantly enriched in human-derived recipients, whereas _Alistipes_ predominated in mouse-derived groups (Figures 6F-I). Linear discriminant analysis effect size further revealed that human-derived transplants introduced a broader spectrum of differentially enriched species (Figures 6J-M). At day 12 (Figure 6J, K), FBT-R and FST-R harbored 19 and 19 enriched species, respectively, including immunomodulatory taxa such as _Hungatella effluvii_ and _Akkermansia muciniphila_ , compared to only four and three species in FBT-M and FST-M groups (including the beneficial _Parabacteroides goldsteinii_ ). By day 31 (Figure 6L, M), FBT-R alone retained 22 enriched species, including the anti-tumor-associated _Bacteroides thetaiotaomicron_ and _Akkermansia muciniphila_ . Notably, human-derived microbiota also carried potential opportunistic pathogens such as _Escherichia flexneri_ and _Klebsiella__ A _oxytoca_ . 
+
+Microbial co-occurrence network analysis demonstrated that mouse-derived communities formed denser, more highly interconnected networks than human-derived ones (Figures 4E, S3D), suggesting superior colonization stability and ecological synergy in syngeneic transplants. In contrast, human-derived microbiota induced more extensive compositional turnover, likely due to host-microbe incompatibilities and adaptation barriers. 
+
+These results highlight a critical limitation of conventional murine models: while human responder microbiota can modulate immunity and suppress tumors, they do so through non-overlapping pathways and with reduced ecological integration compared to mouse-derived donors. This underscores the urgent need 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+for advanced humanized mouse models that better recapitulate the human gut environment to improve the translational fidelity of microbiome-based therapeutic development. 
+
+_3.7 Mouse- and human-derived responder_ _<mark>microbiota r</mark> eprogram the_ _<mark>gut metabolome t</mark> hrough donor-specific pathways_ 
+
+Given that mouse- and human-derived responder microbiota drive distinct anti-tumor immune responses and establish divergent microbial ecosystems, we investigated whether these differences are mirrored in systemic metabolic reprogramming. Untargeted metabolomic profiling of fecal samples from recipient mice revealed that donor origin is a dominant factor shaping the gut metabolome. Partial least squares discriminant analysis showed clear separation between mouse- and human-derived recipient groups, confirming that microbiota source fundamentally dictates metabolic output (Figure 7A). 
+
+Comparative analysis identified 351 differentially abundant metabolites between FBT-R and FBT-M groups (165 increased, 186 decreased; Figure 7B) and 405 between FST-R and FST-M groups (186 increased, 219 decreased; Figure 7C). Functional classification using MetaboAnalyst 6.0 revealed that carboxylic acids and derivatives was the most prevalent chemical class in both comparisons (Figures 7D, E). Within this category, amino acids, peptides, and analogues accounted for 59.7% (FBT-R vs. FBT-M) and 54.7% (FST-R vs. FST-M) of differential metabolites, while alcohols and polyols formed the second largest group (22.4% and 26.6%, respectively; Figure 7F). Subclass-level analysis further highlighted divergent metabolic signatures: human-derived groups exhibited enrichment across a broader array of amino acid-related compounds (Figure 7G), whereas mouse-derived groups showed more pronounced shifts in alcohols and polyols (Figure 7H). 
+
+To identify hub microbial drivers of these metabolic differences, we constructed microbe-metabolite correlation networks. In the amino acid, peptide, and analogue network, central bacterial taxa included _Clostridioides difficile_ , _Blautia coccoides_ , _Parasutterella excrementihominis_ , _Hungatella effluvii_ , and _Eubacterium_ _J _plexicaudatum_ , which strongly correlated with metabolites such as creatine, L-serine, L-aspartic acid, linatine, and saccharopine (Figure 7I). The alcohol and polyol network was centered on seven molecules: 13(S)-HOTrE, 25-hydroxy-24-epi-brassinolide, L-carnitinamide, L-arabinonate, L-arabinono-1,4-lactone, (10S)-juvenile hormone III acid diol, and hyocholate (Figure 7J). Notably, _Blautia coccoides_ and _Hungatella effluvii_ emerged as hub species in both networks, suggesting their role as cross-pathway metabolic regulators. 
+
+Critically, three metabolites, creatine, L-serine, and L-carnitinamide, were consistently altered across all comparisons, regardless of donor species or administration mode (bacterial vs. supernatant). Their recurrence across experimental contexts implicates them as conserved mediators of microbiota-immune crosstalk, potentially functioning as universal metabolic signals in anti-tumor immunity. 
+
+In summary, mouse- and human-derived responder microbiota rewire host metabolism through distinct, donor-specific pathways, which likely contribute to their divergent immunological effects. The identification of conserved core metabolites offers promising targets for microbiome-informed immunotherapies that may 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+operate independently of species-specific microbial composition, thereby enhancing translational applicability across preclinical and clinical settings. 
+
+
+
+
+
+**Figure 7. Donor origin dictates metabolomic reprogramming in recipient mice.** (A) Partial least squares discrimination analysis of fecal metabolomes ( _n_ = 10 per group). (B-C) Volcano plots of significant differentially abundant metabolites in (B) FBT-M vs. FBT-R and (C) FST-M vs. FST-R. (D-E) Numbers of significant differentially abundant metabolites between (D) FBT-M and FBT-R and (E) FST-M and FST-R. Differentially abundant metabolites were classified into seven major chemical categories. Carboxylic acids and their derivatives were the most prevalent class in both comparisons. (F) Proportions of subclasses of differential carboxylic acid derivatives of the two compared pairs. (G-H) Heatmaps of differentially abundant metabolites in (G) amino acids, peptides and analogues and (H) alcohols and polyols. Color intensity reflects relative metabolite abundance (purple = low, yellow = high). (I-J) Microbe-metabolite correlation networks for (I) amino acids/peptides and (J) alcohols/polyols. Node color: bacterial species (green), hub taxa (yellow), metabolites (purple/orange), hub metabolites (red/pink). Node size reflects number of connections; edges represent connections. 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+## **4. Discussion** 
+
+This study was designed to address three interrelated gaps in microbiome-oncology research: (1) whether microbial metabolites or live bacteria drive immunosuppression in high-risk NSCLC; (2) how the mode of probiotic delivery, direct supplementation versus preconditioned microbiota transplantation, affects anti-tumor immunity; and (3) whether donor species origin, mouse versus human, fundamentally shapes the ecological and functional outcomes of fecal microbiota transplantation. By integrating stratified FMT, multi-omics profiling, and immune phenotyping in a syngeneic LLC model, our findings provide mechanistic clarity and conceptual advances with direct implications for clinical translation. 
+
+We first demonstrate that in NSCLC patients with elevated serum CYFRA 21-1, a biomarker that defines a clinically relevant, high-risk subgroup characterized by immunosuppression and poor response to immunochemotherapy [12, 13], gut microbial metabolites, not intact bacteria, are the primary mediators of impaired anti-tumor immunity. Fecal supernatant transfer from these donors recapitulated systemic T cell depletion and accelerated tumor progression during chemoimmunotherapy, whereas FBT did not. This finding directly links microbiota-derived metabolic dysfunction to a defined patient population with unmet clinical need. Notably, the FBT group exhibited an elevated F/B ratio, a metric frequently associated with metabolic disease and oncogenesis [34], yet did not promote tumor growth. This paradox underscores a critical principle: functional metabolite output, rather than conventional compositional indices, more accurately reflects the immunoregulatory capacity of the gut microbiota. These results align with emerging evidence that microbial metabolic products, not taxonomic presence alone, dictate systemic immune states and shape the TIME [35-37]. 
+
+Second, we reveal that even a single probiotic strain, _B. lactis_ V9, can steer the host immune system toward divergent anti-tumor trajectories depending on delivery strategy. Direct supplementation most effectively restored the peripheral T cell compartment, promoted expansion of CD8⁺ cytotoxic T lymphocytes, polarized immunity toward a Th1-dominant phenotype, and was accompanied by enhanced gut microbial α-diversity and stronger species co-occurrence networks, hallmarks of a resilient, anti-tumor-supportive ecosystem. In addition, no colonization of _B. lactis_ V9 was detected in the gut of recipient mice receiving direct _B. lactis_ V9 supplementation, indicating that it may induce sustained immune reprogramming by inducing cumulative ecological and metabolic changes in the resident microbiota through daily repeated gavage. In contrast, _B. lactis_ V9-preconditioned microbiota transplantation suppressed tumors with comparable efficacy but operated primarily through Th17-associated pathways and modulation of the Th17/Treg balance, without fully reversing T cell loss. These results extend prior work showing _Bifidobacterium_ enhances checkpoint blockade efficacy [16, 38, 39] and support the model proposed by Spencer et al. (2021) [40], wherein probiotic effects are mediated through functional interactions with the resident gut community. Critically, this distinction carries direct clinical relevance: for CYFRA 21-1-high NSCLC patients, direct _B. lactis_ V9 supplementation may represent a more effective combinatorial strategy 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+to restore anti-tumor immunity, while preconditioned microbiota transplantation could offer a viable alternative for individuals intolerant to live probiotics. 
+
+Third, FMT holds considerable promise for treating microbiota-related diseases [41, 42], yet its application in oncology remains largely exploratory. A major obstacle to clinical translation stems from fundamental physiological, immunological, and microbial differences between preclinical mouse models and human patients [43-45]. Addressing this gap, we present a systematic comparison of responder-derived microbiota from syngeneic mice versus NSCLC patients and demonstrate that donor origin profoundly shapes colonization dynamics, immune polarization, and metabolic reprogramming. Owing to host-microbe compatibility, mouse-derived microbiota colonized more rapidly and stably in recipient mice, formed synergistic inter-species networks, and elicited a stronger CTL response. In contrast, human-derived microbiota, shaped by divergent host genetics, diet, and lifestyle, induced more extensive restructuring of community architecture, carried potential opportunistic pathogens such as _Escherichia flexneri_ and _Klebsiella__ A _oxytoca_ , and preferentially skewed immunity toward a Th17/Treg balance. The differential immune outcomes between mouse- and human-derived microbiota raise the question of whether these differences reflect intrinsic functional disparities between the microbial consortia or represent a xenogeneic response of the murine host to human-origin microbes. Several lines of evidence suggest that microbial functional differences likely contribute substantially to the observed immune polarization. First, the distinct taxonomic and metabolomic profiles between the two donor types, particularly the enrichment of Th17-associated taxa (e.g., _Bacteroides_ , _Parabacteroides_ ) in human-derived microbiota, align with their Th17-skewed immune outcome. Second, the conserved metabolites identified across both donor types (creatine, L-serine, L-carnitinamide) were consistently associated with anti-tumor responses, suggesting that metabolite function may transcend donor origin. Nevertheless, we cannot exclude the possibility that host recognition of xenogeneic microbial antigens contributes to the Th17/Treg bias observed in human-derived microbial recipients. Dissecting the relative contributions of microbial function versus host xenoreactivity will require future studies employing germ-free mice colonized with defined human- or mouse-derived microbiota under matched metabolic conditions, as well as assessment of host antibody responses to donor microbes. These findings establish donor species as a decisive determinant of FMT efficacy and provide a mechanistic explanation for the frequent disconnect between murine studies and human trials. Based on the practical application scenarios of FMT in clinical NSCLC patients, this result suggests that strict screening and elimination of opportunistic pathogens in donor feces should be carried out before implementing human microbiota transplantation in clinical practice. At the same time, attention should be paid to the regulation of Th17/Treg balance to avoid excessive Th17 polarization causing inflammatory reactions that affect treatment efficacy. The colonization advantage of mouse-derived microbiota provides phenotype reference for clinical screening of core microbiota with high colonization and CTL induction activity. Consequently, future efforts should prioritize the development of humanized mouse models that better recapitulate human 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+gut physiology and immunity to improve the predictive validity of microbiota-based interventions in immuno-oncology. 
+
+A central discovery across all intervention strategies and donor sources was the consistent identification of three metabolites, creatine, L-serine, and L-carnitinamide, as conserved core mediators of microbiota-driven anti-tumor immunity. These molecules emerged as hub nodes in microbe-metabolite correlation networks and are biologically plausible regulators of immunometabolism. Creatine enhances T cell anti-tumor activity by improving mitochondrial function [46-48]; in melanoma patients, intratumoral creatine levels correlate positively with immunotherapy response [49]. L-serine, a central player in one‑carbon metabolism, governs T cell proliferation and differentiation [50-52]; its deficiency induces CD8⁺ T cell exhaustion [53], whereas supplementation can reinvigorate cytotoxic function [54]. L-carnitinamide is closely linked to fatty acid oxidation, a critical energy pathway for memory T cells and Treg cells [55], and its analog has been shown to suppress M2-like polarization of tumor-associated macrophages in colorectal cancer models [56]. In our study, L-carnitinamide drives the CTL/Th1 dominant immune response in the direct _B. lactis_ V9 supplementation group, while creatine and L-serine jointly mediate key metabolites regulating Th17/Treg balance in _B. lactis_ V9-preconditioned and human-derived microbiota transplantation groups. This multi metabolite synergistic immune regulatory pattern constitutes a conserved mechanism for microbiota-immunity interactions in high-risk NSCLC. Their recurrence across diverse experimental contexts highlights their potential as universal, species-agnostic targets for microbiome-informed immunomodulation. While these correlative findings do not establish causality, the consistent association of creatine, L-serine, and L-carnitinamide across diverse experimental contexts positions them as high-priority candidates for future mechanistic investigation. 
+
+Strengths of this work include its hypothesis-driven, multi-layered experimental design that isolates the effects of microbial form (live vs. metabolite), intervention strategy (direct vs. preconditioned), and donor origin (mouse vs. human). The integration of metagenomic sequencing, untargeted metabolomics (analyzed via MetaboAnalyst 6.0), and comprehensive flow cytometry enabled causal tracing from microbial inputs to metabolic intermediates to immune outputs. 
+
+Nevertheless, several limitations warrant consideration. First, the human donor cohort was limited to three NSCLC patients per group, which may constrain the generalizability of microbial and metabolomic associations. Second, the specific chemical identities and mechanisms of the immunosuppressive metabolites present in fecal supernatants remain uncharacterized. Third, although FBT and FST were comparable in terms of component sources, the contribution of dose effects to phenotype differences cannot be completely ruled out. Future research can further analyze the respective contributions of live bacteria and metabolites more accurately through quantitative normalization of metabolites or dose-response curve studies. Fourth, all human-derived FMT experiments were conducted in immunocompetent C57BL/6 mice, which lack human immune receptors, mucosal interfaces, and dietary context, potentially underestimating 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+functional fidelity. Finally, metabolite concentrations in systemic circulation or the tumor microenvironment, more direct mediators of immune modulation, were not measured. 
+
+Together, these findings redefine the mechanistic hierarchy of microbiota-immunity interactions in high-risk NSCLC: microbial metabolites, not live bacteria, are the dominant effectors of immunosuppression, and their modulation by probiotic intervention is critically dependent on delivery strategy and donor compatibility. By identifying conserved metabolite mediators and exposing the translational constraints of cross-species FMT, this work provides a functional framework for designing safer, more effective microbiome-based therapies. Future efforts should focus on metabolite-targeted adjuvants, personalized delivery regimens, and human-relevant preclinical models to realize the full potential of microbiota modulation in immuno-oncology. 
+
+## **Acknowledgments** 
+
+We are profoundly thankful to the National Natural Science Foundation of China (Grant No. 32325040 and U25A20733), the National Key Research and Development Program of China (Grant No. 2024YFA1307002), the Inner Mongolia Agricultural University First-Class Discipline Scientific Research Special Program (YLXKZX-NND-006), and the Earmarked Fund for China Agriculture Research System (CARS36). 
+
+## **Competing interests** 
+
+The authors declare no competing interests. 
+
+## **Data availability statement** 
+
+Raw metagenomic sequencing data have been deposited in the CNGB Sequence Archive of the China National GeneBank DataBase (CNGBdb; https://db.cngb.org/cnsa/) under accession numbers CNP0008945. These data will be publicly accessible upon publication. 
+
+### **References** 
+
+- <mark>[1] L. Zitvogel, Y. Ma, D. Raoult, et al., The microbiome in cancer immunotherapy: Diagnostic tools and therapeutic strategies, Science 359 (2018) 1366-1370. https://doi.org/10.1126/science.aar6918.</mark> 
+
+- <mark>[2] B. Routy, E. Le Chatelier, L. Derosa, et al., Gut microbiome influences efficacy of PD-1-based immunotherapy against epithelial tumors, Science 359 (2018) 91-97. https://doi.org/10.1126/science.aan3706.</mark> 
+
+- <mark>[3] V. Gopalakrishnan, C.N. Spencer, L. Nezi, et al., Gut microbiome modulates response to anti-PD-1 immunotherapy in melanoma patients, Science 359 (2018) 97-103. https://doi.org/10.1126/science.aan4236.</mark> 
+
+- <mark>[4] K.A. Krautkramer, J. Fan and F. Bäckhed, Gut microbial metabolites as multi-kingdom intermediates, Nature reviews. Microbiology 19 (2021) 77-94. https://doi.org/10.1038/s41579-020-0438-4.</mark> 
+
+- <mark>[5] T.S.B. Schmidt, J. Raes and P. Bork, The Human Gut Microbiome: From Association to Modulation, Cell 172 (2018) 1198-1215. https://doi.org/10.1016/j.cell.2018.02.044.</mark> 
+
+- <mark>[6] W.G. Kaelin, Jr. and S.L. McKnight, Influence of metabolism on epigenetics and disease, Cell 153 (2013) 56-69. https://doi.org/10.1016/j.cell.2013.03.004.</mark> 
+
+- <mark>[7] A.N. Hegazy and F. Powrie, MICROBIOME. Microbiota RORgulates intestinal suppressor T cells, Science 349 (2015) 929-930. https://doi.org/10.1126/science.aad0865.</mark> 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+- <mark>[8] M. Luu, S. Pautz, V. Kohl, et al., The short-chain fatty acid pentanoate suppresses autoimmunity by modulating the metabolic-epigenetic crosstalk in lymphocytes, Nat Commun 10 (2019) 760. https://doi.org/10.1038/s41467-019-08711-2.</mark> 
+
+- <mark>[9] C.M. Phelps, N.B. Willis, T. Duan, et al., Exercise-induced microbiota metabolite enhances CD8 T cell antitumor immunity promoting immunotherapy efficacy, Cell 188 (2025) 5680-5700.e5628. https://doi.org/10.1016/j.cell.2025.06.018.</mark> 
+
+- <mark>[10] S. Viaud, F. Saccheri, G. Mignot, et al., The intestinal microbiota modulates the anticancer immune effects of cyclophosphamide, Science 342 (2013) 971-976. https://doi.org/10.1126/science.1240537.</mark> 
+
+- <mark>[11] Q. Liao, X. Zhou, L. Wu, et al., Gut microbial metabolite 4-hydroxybenzeneacetic acid drives colorectal cancer progression via accumulation of immunosuppressive PMN-MDSCs, J Clin Invest 135 (2025). https://doi.org/10.1172/jci181243.</mark> 
+
+- <mark>[12] M.G. Dal Bello, R.A. Filiberti, A. Alama, et al., The role of CEA, CYFRA21-1 and NSE in monitoring tumor response to Nivolumab in advanced non-small cell lung cancer (NSCLC) patients, Journal of translational medicine 17 (2019) 74. https://doi.org/10.1186/s12967-019-1828-0.</mark> 
+
+- <mark>[13] T. Zhao, G. Mao and M. Chen, The Role of Change Rates of CYFRA21-1 and CEA in Predicting Chemotherapy Efficacy for Non-Small-Cell Lung Cancer, Computational and mathematical methods in medicine 2021 (2021) 1951364. https://doi.org/10.1155/2021/1951364.</mark> 
+
+- <mark>[14] A. Sivan, L. Corrales, N. Hubert, et al., Commensal Bifidobacterium promotes antitumor immunity and facilitates anti-PD-L1 efficacy, Science 350 (2015) 1084-1089. https://doi.org/10.1126/science.aac4255.</mark> 
+
+- <mark>[15] T. Tanoue, S. Morita, D.R. Plichta, et al., A defined commensal consortium elicits CD8 T cells and anti-cancer immunity, Nature 565 (2019) 600-605. https://doi.org/10.1038/s41586-019-0878-z.</mark> 
+
+- <mark>[16] C. Han, J. Song, J. Hu, et al., Smectite promotes probiotic biofilm formation in the gut for cancer immunotherapy, Cell Rep 34 (2021) 108706. https://doi.org/10.1016/j.celrep.2021.108706.</mark> 
+
+- <mark>[17] R. Preet, M.A. Islam, J. Shim, et al., Gut commensal Bifidobacterium-derived extracellular vesicles modulate the therapeutic effects of anti-PD-1 in lung cancer, Nat Commun 16 (2025) 3500. https://doi.org/10.1038/s41467-025-58553-4.</mark> 
+
+- <mark>[18] N. Zmora, G. Zilberman-Schapira, J. Suez, et al., Personalized Gut Mucosal Colonization Resistance to Empiric Probiotics Is Associated with Unique Host and Microbiome Features, Cell 174 (2018) 1388-1405.e1321. https://doi.org/10.1016/j.cell.2018.08.041.</mark> 
+
+- <mark>[19] J. Suez, N. Zmora, G. Zilberman-Schapira, et al., Post-Antibiotic Gut Mucosal Microbiome Reconstitution Is Impaired by Probiotics and Improved by Autologous FMT, Cell 174 (2018) 1406-1423.e1416. https://doi.org/10.1016/j.cell.2018.08.047.</mark> 
+
+- <mark>[20] E. van Nood, A. Vrieze, M. Nieuwdorp, et al., Duodenal infusion of donor feces for recurrent Clostridium difficile, The New England journal of medicine 368 (2013) 407-415. https://doi.org/10.1056/NEJMoa1205037.</mark> 
+
+- <mark>[21] J. Walter, M.X. Maldonado-Gómez and I. Martínez, To engraft or not to engraft: an ecological framework for gut microbiome modulation with live microbes, Current opinion in biotechnology 49 (2018) 129-139. https://doi.org/10.1016/j.copbio.2017.08.008.</mark> 
+
+- <mark>[22] T.L. Nguyen, S. Vieira-Silva, A. Liston, et al., How informative is the mouse for human gut microbiota research?, Disease models & mechanisms 8 (2015) 1-16. https://doi.org/10.1242/dmm.017400.</mark> 
+
+- <mark>[23] Y. Yan, C. Liu, S. Zhao, et al., Probiotic Bifidobacterium lactis V9 attenuates hepatic steatosis and inflammation in rats with non-alcoholic fatty liver disease, AMB Express 10 (2020) 101. https://doi.org/10.1186/s13568-020-01038-y.</mark> 
+
+- <mark>[24] X. Duan, R. Wu, J. Li, et al., Studies on the alleviating effect of Bifidobacterium lactis V9 on dextran sodium sulfate-induced colitis in mice, Front Med (Lausanne) 12 (2025) 1496023. https://doi.org/10.3389/fmed.2025.1496023.</mark> 
+
+- <mark>[25] S.L. Zhang, B. Han, Y.Q. Mao, et al., Lacticaseibacillus paracasei sh2020 induced antitumor immunity and synergized with anti-programmed cell death 1 to reduce tumor burden in mice, Gut Microbes 14 (2022) 2046246. https://doi.org/10.1080/19490976.2022.2046246.</mark> 
+
+- <mark>[26] A.M. Bolger, M. Lohse and B. Usadel, Trimmomatic: a flexible trimmer for Illumina sequence data, Bioinformatics 30 (2014) 2114-2120. https://doi.org/10.1093/bioinformatics/btu170.</mark> 
+
+- <mark>[27] A. Blanco-Míguez, F. Beghini, F. Cumbo, et al., Extending and improving metagenomic taxonomic profiling with uncharacterized species using MetaPhlAn 4, Nat Biotechnol 41 (2023) 1633-1644. https://doi.org/10.1038/s41587-023-01688-w.</mark> 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+- <mark>[28] E. Zelena, W.B. Dunn, D. Broadhurst, et al., Development of a robust and repeatable UPLC-MS method for the long-term metabolomic study of human serum, Anal Chem 81 (2009) 1357-1364. https://doi.org/10.1021/ac8019366.</mark> 
+
+- <mark>[29] J.A. Rasmussen, K.R. Villumsen, M. Ernst, et al., A multi-omics approach unravels metagenomic and metabolic alterations of</mark> 
+
+   - <mark>a probiotic and synbiotic additive in rainbow trout (Oncorhynchus mykiss), Microbiome 10 (2022) 21. https://doi.org/10.1186/s40168-021-01221-8.</mark> 
+
+- <mark>[30] M. Navarro-Reig, J. Jaumot, A. García-Reiriz, et al., Evaluation of changes induced in rice metabolome by Cd and Cu exposure using LC-MS with XCMS and MCR-ALS data analysis strategies, Anal Bioanal Chem 407 (2015) 8835-8847. https://doi.org/10.1007/s00216-015-9042-2.</mark> 
+
+- <mark>[31] D.S. Wishart, D. Tzur, C. Knox, et al., HMDB: the Human Metabolome Database, Nucleic Acids Res 35 (2007) D521-526. https://doi.org/10.1093/nar/gkl923.</mark> 
+
+- <mark>[32] M. Kanehisa and S. Goto, KEGG: kyoto encyclopedia of genes and genomes, Nucleic Acids Res 28 (2000) 27-30. https://doi.org/10.1093/nar/28.1.27.</mark> 
+
+- <mark>[33] Z. Zhang, F. Yuan, R. Chen, et al., Dynamics of Serum Tumor Markers Can Serve as a Prognostic Biomarker for Chinese Advanced Non-small Cell Lung Cancer Patients Treated With Immune Checkpoint Inhibitors, Front Immunol 11 (2020) 1173. https://doi.org/10.3389/fimmu.2020.01173.</mark> 
+
+- <mark>[34] F. Magne, M. Gotteland, L. Gauthier, et al., The Firmicutes/Bacteroidetes Ratio: A Relevant Marker of Gut Dysbiosis in Obese Patients?, Nutrients 12 (2020). https://doi.org/10.3390/nu12051474.</mark> 
+
+- <mark>[35] K.C. Lam, R.E. Araya, A. Huang, et al., Microbiota triggers STING-type I IFN-dependent monocyte reprogramming of the tumor microenvironment, Cell 184 (2021) 5338-5356.e5321. https://doi.org/10.1016/j.cell.2021.09.019.</mark> 
+
+- <mark>[36] H. Duan, B. Xu, P. Luo, et al., Microbial metabolites and their influence on the tumor microenvironment, Front Immunol 16 (2025) 1675677. https://doi.org/10.3389/fimmu.2025.1675677.</mark> 
+
+- <mark>[37] K. Hezaveh, R.S. Shinde, A. Klötgen, et al., Tryptophan-derived microbial metabolites activate the aryl hydrocarbon receptor in tumor-associated macrophages to suppress anti-tumor immunity, Immunity 55 (2022) 324-340.e328. https://doi.org/10.1016/j.immuni.2022.01.006.</mark> 
+
+- <mark>[38] Q. Song, X. Zhang, W. Liu, et al., Bifidobacterium pseudolongum-generated acetate suppresses non-alcoholic fatty liver disease-associated hepatocellular carcinoma, Journal of hepatology 79 (2023) 1352-1365. https://doi.org/10.1016/j.jhep.2023.07.005.</mark> 
+
+- <mark>[39] Y. Taira, I. Taira, T. Nisikawa, et al., [Development of an Anticancer Therapy Using Recombinant Bifidobacterium as a New Drug Delivery System (DDS)], Yakugaku zasshi : Journal of the Pharmaceutical Society of Japan 138 (2018) 923-930. https://doi.org/10.1248/yakushi.17-00220-4.</mark> 
+
+- <mark>[40] C.N. Spencer, J.L. McQuade, V. Gopalakrishnan, et al., Dietary fiber and probiotics influence the gut microbiome and melanoma immunotherapy response, Science 374 (2021) 1632-1640. https://doi.org/10.1126/science.aaz7015.</mark> 
+
+<mark>[41] L. Shang, J. Tu, Z. Dai, et al., Microbiota Transplantation in an Antibiotic-Induced Bacterial Depletion Mouse Model: Reproducible Establishment, Analysis, and Application, Microorganisms 10 (2022). https://doi.org/10.3390/microorganisms10050902.</mark> 
+
+- <mark>[42] T.J. Borody and A. Khoruts, Fecal microbiota transplantation and emerging applications, Nature reviews. Gastroenterology & hepatology 9 (2011) 88-96. https://doi.org/10.1038/nrgastro.2011.244.</mark> 
+
+- <mark>[43] D.K. Brubaker and D.A. Lauffenburger, Translating preclinical models to humans, Science 367 (2020) 742-743. https://doi.org/10.1126/science.aay8086.</mark> 
+
+- <mark>[44] A.M. Vargason and A.C. Anselmo, Clinical translation of microbe-based therapies: Current clinical landscape and preclinical outlook, Bioengineering & translational medicine 3 (2018) 124-137. https://doi.org/10.1002/btm2.10093.</mark> 
+
+- <mark>[45] A. Dyson and M. Singer, Animal models of sepsis: why does preclinical efficacy fail to translate to the clinical setting?, Critical care medicine 37 (2009) S30-37. https://doi.org/10.1097/CCM.0b013e3181922bd3.</mark> 
+
+- <mark>[46] B. Li and L. Yang, Creatine in T Cell Antitumor Immunity and Cancer Immunotherapy, Nutrients 13 (2021). https://doi.org/10.3390/nu13051633.</mark> 
+
+- <mark>[47] Z. Peng and S. Saito, Creatine supplementation enhances anti-tumor immunity by promoting adenosine triphosphate production in macrophages, Front Immunol 14 (2023) 1176956. https://doi.org/10.3389/fimmu.2023.1176956.</mark> 
+
+_C.J. Feng et al. / Food Science and Human Wellness 17 (2028)_ 
+
+- <mark>[48] S. Di Biase, X. Ma, X. Wang, et al., Creatine uptake regulates CD8 T cell antitumor immunity, The Journal of experimental medicine 216 (2019) 2869-2882. https://doi.org/10.1084/jem.20182044.</mark> 
+
+- <mark>[49] G.S. Naik, S.S. Waikar, A.E.W. Johnson, et al., Complex inter-relationship of body mass index, gender and serum creatinine on survival: exploring the obesity paradox in melanoma patients treated with checkpoint inhibition, J Immunother Cancer 7 (2019) 89. https://doi.org/10.1186/s40425-019-0512-5.</mark> 
+
+- <mark>[50] E.H. Ma, G. Bantug, T. Griss, et al., Serine Is an Essential Metabolite for Effector T Cell Expansion, Cell Metab 25 (2017) 345-357. https://doi.org/10.1016/j.cmet.2016.12.011.</mark> 
+
+- <mark>[51] M. Yang and K.H. Vousden, Serine and one-carbon metabolism in cancer, Nature reviews. Cancer 16 (2016) 650-662. https://doi.org/10.1038/nrc.2016.81.</mark> 
+
+- <mark>[52] Q. Wu, X. Chen, J. Li, et al., Serine and Metabolism Regulation: A Novel Mechanism in Antitumor Immunity and Senescence, Aging and disease 11 (2020) 1640-1653. https://doi.org/10.14336/ad.2020.0314.</mark> 
+
+- <mark>[53] Y. Sun, Y. Zhou, Q. Peng, et al., SERINC2-mediated serine metabolism promotes cervical cancer progression and drives T cell exhaustion, Int J Biol Sci 21 (2025) 1361-1377. https://doi.org/10.7150/ijbs.105572.</mark> 
+
+- <mark>[54] M.N. Maralani, A. Movahedian and H. Javanmard Sh, Antioxidant and cytoprotective effects of L-Serine on human endothelial cells, Research in pharmaceutical sciences 7 (2012) 209-215. doi:</mark> 
+
+- <mark>[55] J. Hormiga, C. González-Alcón, A. Sevilla, et al., Quantitative analysis of the dynamic signaling pathway involved in the cAMP mediated induction of l-carnitine biosynthesis in E. coli cultures, Molecular bioSystems 6 (2010) 699-710. https://doi.org/10.1039/b913063b.</mark> 
+
+- <mark>[56] I. Donisi, A. Balestrieri, V. Del Vecchio, et al., l-Carnitine and Acetyl-l-Carnitine Induce Metabolism Alteration and Mitophagy-Related Cell Death in Colorectal Cancer Cells, Nutrients 17 (2025). https://doi.org/10.3390/nu17061010.</mark>

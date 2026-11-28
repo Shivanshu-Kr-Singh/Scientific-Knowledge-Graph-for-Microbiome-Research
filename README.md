@@ -390,13 +390,13 @@ docker-compose -f docker-compose.neo4j-dual.yml up -d
 
 ```bash
 # Collect papers (Layer 1)
-python main.py
+RUN_LAYER=1 python main.py
 
 # Process with NLP (Layer 2)
-python -m nlp.pipeline
+RUN_LAYER=2 python main.py
 
 # Build knowledge graph (Layer 3)
-python -m graph.enhanced_kg_pipeline
+RUN_LAYER=3 python main.py
 
 # Start query API (Query Layer)
 python -m api.query_api
@@ -524,7 +524,7 @@ The sample papers in `demo/sample_papers.json` are synthetic. They are not real 
 **Live Neo4j queries** mode needs a Neo4j database that contains your graph. Neo4j AuraDB Free works.
 
 1. **Create the database.** Create a free instance at [Neo4j Aura](https://neo4j.com/cloud/aura-free/). Save the connection URI (`neo4j+s://<id>.databases.neo4j.io`) and the generated password.
-2. **Load the graph into Aura.** Set the `NEO4J_ENHANCED_*` variables in `.env` to the Aura URI and credentials, then run `python -m graph.enhanced_kg_pipeline`. Aura Free has only the default `neo4j` database, so set `NEO4J_ENHANCED_DATABASE=neo4j`.
+2. **Load the graph into Aura.** Set the `NEO4J_ENHANCED_*` variables in `.env` to the Aura URI and credentials, then run `RUN_LAYER=3 python main.py`. Aura Free has only the default `neo4j` database, so set `NEO4J_ENHANCED_DATABASE=neo4j`.
 3. **Try it locally.**
    ```bash
    mkdir -p .streamlit && cp demo/secrets.toml.example .streamlit/secrets.toml   # then edit the values
@@ -632,7 +632,7 @@ ENHANCED_PIPELINE_ENABLED=true
 **Step 2: Run the enhanced pipeline**
 ```bash
 # Process existing papers with the new pipeline
-python -m graph.enhanced_kg_pipeline
+RUN_LAYER=3 python main.py
 ```
 
 **Step 3: Verify the migration**

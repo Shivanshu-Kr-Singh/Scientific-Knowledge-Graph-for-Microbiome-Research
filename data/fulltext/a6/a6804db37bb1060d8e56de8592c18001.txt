@@ -1,0 +1,7 @@
+Article
+Ecological stratification of the human gut microbiome resolves metabolic heterogeneity via precision substrate optimization
+https://doi.org/10.21203/rs.3.rs-10698720/v4
+This work is licensed under a CC BY 4.0 License
+posted
+You are reading this latest preprint version
+The authors declare potential competing interests as follows: D.S. is employed by Bacchus-Bio innovation under a cross-appointment agreement and holds an academic position at Kobe University. A.K. is the Chief Executive Officer (CEO) of Bacchus-Bio innovation and serves as a Guest Professor at Kobe University. All authors are inventors on pending patent applications concerning the S-KUHIMM platform (Application Nos. PCT/JP2024/040978, PCT/JP2024/040979, and PCT/JP2024/040980), which have been licensed to Bacchus-Bio innovation Co., Ltd. Furthermore, D.S. and Y.M. are inventors on a pending patent application filed by Kobe University concerning the specific metabolic stratification and precision substrate optimization strategies reported in this manuscript.

@@ -1,0 +1,1552 @@
+```
+Name of Journal: World Journal of Gastrointestinal Oncology
+Manuscript NO: 124885
+```
+
+
+
+```
+Manuscript Type: ORIGINAL ARTICLE
+```
+
+# **_`Retrospective Cohort Study`_** 
+
+```
+Dynamic gut microbiota and serum metabolite changes post-gastrectomy
+affect nutrient absorption in gastric cancer patients
+```
+
+```
+Li MX et al. Post-gastrectomy gut-nutrition interconnection study
+```
+
+```
+Min-Xia Li, Hui-Chun Chen, Lei-Lei Yu, Pei-Sheng Jin
+```
+
+```
+Min-Xia Li, Department of Clinical Laboratory, Danyang People’s
+Hospital, Danyang 212300, Jiangsu Province, China
+```
+
+```
+Hui-Chun Chen, Department of General Surgery, The Third Affiliated
+Hospital of Wenzhou Medical University, Rui’an 325200, Zhejiang
+Province, China
+```
+
+```
+Lei-Lei Yu, Pei-Sheng Jin, Department of Gastroenterology, Ruian
+People’s Hospital, Rui’an 325200, Zhejiang Province, China
+```
+
+```
+Author contributions: Li MX, Chen HC, and Yu LL performed the
+research; Jin PS designed the research study; and all authors
+contributed to the writing and revision of the manuscript, and
+approved the final version.
+```
+
+```
+Corresponding author: Pei-Sheng Jin, Chief Physician, Department of
+Gastroenterology, Ruian People’s Hospital, No. 108 Wansong Road,
+Rui’an 325200, Zhejiang Province, China. jps0001@163.com
+```
+
+```
+ 1 / 38
+```
+
+```
+Received: July 10, 2026
+Revised: August 4, 2026
+```
+
+
+
+```
+ 2 / 38
+```
+
+# **`Abstract`** 
+
+# `BACKGROUND` 
+
+```
+Nutritional problems postoperatively are the most prevalent
+complication following gastric surgery for gastric cancer, which
+seriously impact on the health and longevity of the patients. Several
+studies demonstrated that the gut microbiota and their metabolites
+exert essential regulations on nutrient metabolism of hosts;
+nonetheless, the dynamics and the relationships between gut
+microbiota, serum metabolites, and nutrient malabsorption following
+gastrectomy are still poorly understood. The purpose of this study is
+to illustrate the dynamics and metabolism of gut microbiota and serum
+metabolites after surgery and shed new light into postoperative
+nutrition intervention.
+```
+
+# `AIM` 
+
+```
+To investigate dynamic changes in gut microbiota and serum metabolites
+after gastrectomy and their association with malnutrition.
+```
+
+# `METHODS` 
+
+```
+This prospective observational cohort study enrolled three groups:
+Distal gastrectomy group (n = 38), total gastrectomy group (n = 34),
+and endoscopic submucosal dissection (ESD) group (n = 33). Fecal and
+fasting venous blood samples were collected at preoperative baseline
+(T0), 1-2 weeks postoperatively (T1), 3-6 months postoperatively (T2),
+and 12 months postoperatively (T3). High-throughput sequencing of the
+V3-V4 hypervariable region of the 16S rRNA gene was performed using
+the Illumina NovaSeq 6000 platform, and serum bile acid and amino acid
+concentrations were detected using ultra-high performance liquid
+chromatography-tandem mass spectrometry.
+```
+
+# `RESULTS` 
+
+```
+ 3 / 38
+```
+
+```
+Following gastrectomy, gut microbiota α-diversity significantly
+declines and β-diversity markedly changes (P < 0.05). In distal and
+total gastrectomy groups, pathogenic bacteria (Streptococcus,
+Veillonella) increase by 460%-634%, while beneficial bacteria
+[Faecalibacterium prausnitzii (F. prausnitzii), Bifidobacterium]
+decrease by 85%-98%; the ESD group remains stable (change < 6%). Serum
+total bile acids increase ~100% in gastrectomy groups but decrease
+11.1% in ESD; branched-chain amino acids consistently drop ~11%-13%
+across all groups. In severe malnutrition vs well-nourished patients
+at 12 months, Bifidobacterium is 40.9% lower, F. prausnitzii 24.1%
+lower, and Streptococcus 16.3% higher. Spearman correlation shows F.
+prausnitzii and Bifidobacterium positively correlate with body mass
+index, weight, and albumin (ρ = 0.21-0.25) and negatively with bile
+acids (ρ = -0.32 to -0.64); Streptococcus and Veillonella show
+opposite correlations.
+```
+
+# `CONCLUSION` 
+
+```
+Post-gastrectomy malnutrition is linked to gut dysbiosis and bile acid
+disturbances, with severity related to surgical extent. ESD,
+preserving gastric anatomy, maintains microbial homeostasis. Early
+microbiota shifts may predict long-term nutritional outcomes.
+```
+
+```
+Key Words: Gastric cancer; Gastrectomy; Gut microbiota; Serum
+metabolites; Bile acids; Malnutrition; Longitudinal study
+```
+
+```
+Li MX, Chen HC, Yu LL, Jin PS. Dynamic gut microbiota and serum
+metabolite changes post-gastrectomy affect nutrient absorption in
+gastric cancer patients. World J Gastrointest Oncol 2026; 00(0):
+124885
+```
+
+```
+URL: https://www.wjgnet.com/1948-5204/full/v/i/124885.htm
+DOI: https://doi.org/10.4251/wjgo.v.i.124885
+```
+
+```
+ 4 / 38
+```
+
+```
+Core Tip: This prospective longitudinal study compared the dynamic
+effects of distal gastrectomy, total gastrectomy, and endoscopic
+submucosal dissection on gut microbiota and serum metabolites in
+gastric cancer patients. A surgery-extent-dependent gradient of
+dysbiosis and bile acid metabolic disturbances was observed.
+endoscopic submucosal dissection preserved gastric integrity, thereby
+maintaining microbial homeostasis. Early postoperative Streptococcus
+overgrowth may serve as an early warning sign of long-term
+malnutrition.
+```
+
+# **<u>`INTRODUCTION`</u>** 
+
+```
+Gastric cancer is the fifth most common malignancy and the third
+leading cause of cancer-related death worldwide[1]. Although early
+diagnosis rates and comprehensive treatment outcomes have continuously
+improved in recent years, surgical resection remains the cornerstone
+of gastric cancer treatment[2]. Depending on the tumor location and
+invasion depth, surgical methods frequently performed are distal
+gastrectomy, total gastrectomy, and endoscopic submucosal dissection
+(ESD)[3,4]. Unfortunately, gastrectomy is often associated with
+serious nutritional complications in patients[5]. It has been reported
+that 30%-50% of the patients suffer from more than 10% weight loss
+during one year post-surgery[6], while hypoalbuminemia occurs in 20%-
+30% cases[7]. Malnutrition can affect patients’ quality of life
+adversely; it can lead to increased susceptibility to infections,
+extended hospitalization. Therefore, elucidating the mechanisms of
+postoperative nutrient absorption disorders and identifying effective
+intervention targets are of great clinical significance.
+```
+
+```
+In recent years, the gut microbiota has been recognized as an
+important “organ” regulating host nutrient metabolism[8]. The human
+intestine harbors trillions of microorganisms that influence nutrient
+```
+
+```
+ 5 / 38
+```
+
+```
+absorption through various pathways, including fermentation of dietary
+fiber to produce short-chain fatty acids, vitamin synthesis,
+participation in bile acid metabolism, and regulation of intestinal
+barrier function[9]. Of these, Faecalibacterium prausnitzii (F.
+prausnitzii) is one of the most significant species of butyrate-
+producing bacteria found in the human gut microbiome, which has anti-
+inflammatory effects and improves intestinal barrier function[10].
+Bifidobacterium and Bacteroides are two other significant groups of
+beneficial bacteria, participating in carbohydrate fermentation and
+immune regulation[11,12]. Several studies have demonstrated the link
+between gut dysbiosis and various disorders such as obesity, diabetes,
+and inflammatory bowel disease[13].
+```
+
+```
+Gastrectomy surgery can cause a lack of production of stomach acid,
+structural modifications, use of antibiotics, and changes in diet; all
+factors that can impact gut microbiota composition and activity[14].
+Several studies showed that there were noticeable changes in gut
+microbiota after gastrectomy surgery, with fewer good bacteria and
+more bad bacteria[15].
+```
+
+```
+Liang et al[16] first reported the impact of radical distal
+gastrectomy on fecal microbiota in gastric cancer patients, revealing
+marked changes in postoperative microbial structure. Erawijantari et
+al[17] further demonstrated the long-term effects of gastrectomy on
+fecal microbiome and metabolome profiles. Nonetheless, the majority of
+existing research is either cross-sectional in nature or involves only
+two points in time without systematically following microbial recovery
+patterns and making a comparison among different techniques (distal
+gastrectomy, total gastrectomy, and ESD)[18,19]. Furthermore, the link
+between changes in microbiome and the development of disorders in
+nutrient absorption post-surgery is unknown, and no information is
+provided on the changes in the gut microbiome-metabolite-nutrition
+axis after surgery[20-22].
+```
+
+```
+ 6 / 38
+```
+
+```
+In the current study, a prospective follow-up study design was used
+to recruit 105 subjects with gastric cancer (38 distal gastrectomy, 34
+total gastrectomy, and 33 ESD). Feces and blood samples were collected
+at T0 (preoperative baseline), T1 (1-2 weeks after operation), T2 (3-6
+months after operation), and T3 (12 months after operation). Gut
+microbiota was quantified using 16S rDNA sequencing, and serum
+metabolites including bile acids, amino acids, as well as nutrition
+indicators such as albumin, body mass index, and weight were
+determined. The purpose of the study is to explore the dynamic trends
+of diversity and composition of gut microbiota following gastrectomy,
+understand the differences among different operations regarding gut
+microbiota, explore the association between gut microbiota variation
+and metabolites/nutritional indicators, and find potential microbial
+targets for nutrition interventions post-operation.
+```
+
+
+
+# **<u>`MATERIALS AND METHODS`</u>** 
+
+# **_`Ample collection`_** 
+
+```
+All gastric cancer patients included in this study were enrolled
+between 2022 and 2025.
+```
+
+```
+Inclusion criteria: (1) Histopathologically confirmed primary gastric
+cancer by endoscopic biopsy; (2) Age 18-80 years; (3) All patients
+underwent curative distal gastrectomy, total gastrectomy, or ESD. All
+patients had tumor-node-metastasis stage I gastric cancer, and the
+choice among the three surgical approaches was based on current
+clinical guidelines, depending on tumor depth of invasion, location,
+and histological type; (4) Eastern Cooperative Oncology Group
+performance status score 0-2; and (5) Expected survival ≥ 12 months.
+```
+
+```
+Exclusion criteria: (1) Preoperative neoadjuvant chemotherapy or
+radiotherapy; (2) Use of antibiotics, probiotics, or proton pump
+```
+
+```
+ 7 / 38
+```
+
+```
+inhibitors within 4 weeks before surgery; (3) Concurrent chronic
+intestinal diseases such as inflammatory bowel disease or irritable
+bowel syndrome; (4) Concurrent severe liver or kidney dysfunction; and
+(5) Concurrent other malignancies. A total of 105 gastric cancer
+patients were finally enrolled, including 38 in the distal gastrectomy
+group, 34 in the total gastrectomy group, and 33 in the ESD group. The
+patient enrollment and sample collection process is illustrated in
+Figure 1.
+```
+
+```
+Fecal samples were self-collected by patients using sterile sample
+containers. Approximately 5-10 g of mid-portion fecal content was
+taken to avoid environmental contamination. Blood samples (5 mL) were
+collected via fasting venipuncture at the same time points. All
+samples were immediately placed on ice and transported to the
+laboratory. Fecal samples were frozen and stored at -80 °C. Blood
+samples were centrifuged at 3000 rpm for 15 minutes to separate serum,
+which was also stored at -80 °C for subsequent analyses.
+```
+
+```
+Sample collection was scheduled at four time points: T0 (baseline, 3-
+7 days before surgery), T1 (acute stress phase, 1-2 weeks
+postoperatively), T2 (adaptation and remodeling phase, 3-6 months
+postoperatively), and T3 (stable phase, 12 months postoperatively).
+For patients in the distal gastrectomy and total gastrectomy groups
+who received adjuvant chemotherapy based on pathological stage, sample
+collection during the chemotherapy period was arranged during the
+intervals between chemotherapy cycles. All patients received a
+standardized antibiotic prophylaxis regimen during the perioperative
+period. Postoperative dietary recovery followed the Enhanced Recovery
+After Surgery protocol under the uniform guidance of a nutritionist.
+During the study period, no additional interventions such as
+probiotics, prebiotics, or fecal microbiota transplantation were
+administered to the patients beyond conventional treatment.
+```
+
+```
+ 8 / 38
+```
+
+```
+The study protocol was approved by the Ethics Committee of Danyang
+People’s Hospital, approval No. 20260615.
+```
+
+# **_`DNA extraction and 16S rRNA gene amplification`_** 
+
+```
+Bacterial DNA was isolated from fecal samples collected at different
+time points (baseline, acute stress phase, adaptation and remodeling
+phase, and stable phase) from patients after gastrectomy using the
+MagPure Soil/Fecal DNA LQ Kit (Magen, Guangdong, China) according to
+the manufacturer’s instructions. DNA concentration was measured using
+a NanoDrop 2000 spectrophotometer (Thermo Fisher Scientific, Unitd
+States), and DNA integrity was assessed by 1% agarose gel
+electrophoresis.
+```
+
+```
+Polymerase chain reaction amplification of the V3-V4 hypervariable
+region of the bacterial 16S rRNA gene was performed using the
+universal primer pair (343F: 5’-tacggraggcagcag-3’; 798R: 5’-
+agggtatctaatcct-3’) in a 25 μL reaction system. The reverse primer
+contained a sample-specific barcode, and both primers were ligated
+with Illumina sequencing adapters. Polymerase chain reaction products
+were purified using AMPure XP magnetic beads and then subjected to
+paired-end 250 bp sequencing on the NovaSeq 6000 platform (Illumina,
+Unitd States).
+```
+
+# **_`Serum metabolite measurement`_** 
+
+```
+Fasting peripheral venous blood samples were collected at four
+postoperative time points. After standing at room temperature for 30
+minutes, serum was separated by centrifugation at 3000 rpm for 10
+minutes at 4 °C and stored at -80 °C until analysis. For sample
+pretreatment, protein precipitation was performed using a methanol-
+acetonitrile mixture (1:1, volume/volume) containing isotope-labeled
+internal standards. Briefly, 100 μL of serum was mixed with 400 μL of
+the extraction solvent, vortexed for 30 seconds, sonicated in an ice-
+```
+
+```
+ 9 / 38
+```
+
+```
+water bath for 10 minutes, incubated at -40 °C for 1 hour, and
+centrifuged at 12000 rpm for 15 minutes at 4 °C. The supernatant was
+collected for injection. Serum concentrations of amino acids (leucine,
+isoleucine, valine, tryptophan, kynurenine, glutamine), bile acids
+(total bile acid, cholic acid, chenodeoxycholic acid, deoxycholic
+acid, lithocholic acid), and free carnitine were measured using ultra-
+performance liquid chromatography-tandem mass spectrometry (UPLC-
+MS/MS, Waters ACQUITY UPLC I-Class/Xevo TQ-S, United States).
+Quantification was performed using isotope-labeled internal standard
+calibration, with standard curves constructed by plotting the peak
+area ratio of analyte to internal standard (1/χ2 weighted regression).
+The correlation coefficients (R2) for all metabolites exceeded 0.995.
+Quality control samples at low, medium, and high concentration levels
+were included in each analytical batch. The intra-batch precision
+(relative standard deviation) was < 10%, and the inter-batch precision
+(relative standard deviation) was < 15%. The limits of detection and
+quantification for all metabolites met the requirements for the actual
+sample concentration ranges.
+```
+
+# **_`Bioinformatics analysis`_** 
+
+```
+Paired-end reads from 16S rRNA gene sequencing were quality-controlled
+using Trimmomatic software (v0.39). Reads containing ambiguous bases
+(N) were discarded, and a sliding window approach (window size: 4 bp)
+was applied to trim bases with an average quality score below Q20.
+Quality-controlled reads were then paired-end assembled using FLASH
+software (v1.2.11) with the following parameters: Minimum overlap
+length of 10 bp, maximum overlap length of 200 bp, and maximum
+mismatch rate of 20%. Further filtering steps included: Discarding
+assembled reads containing ambiguous sequences, homopolymers, or those
+shorter than 200 bp; retaining reads with a base quality exceeding the
+Q20 threshold (set at 75%) using QIIME software (v1.8.0); and
+```
+
+```
+ 10 / 38
+```
+
+```
+detecting and removing chimeric sequences using VSEARCH (v2.13.4)
+against the Silva database (v132). Operational taxonomic units were
+generated by clustering sequences at a 97% similarity threshold using
+VSEARCH. Representative sequences from each operational taxonomic unit
+were selected and annotated using the ribosomal database project
+classifier (confidence threshold set at 70%) against the Silva
+database (v132). Alpha diversity indices, including the Chao1 index
+(assessing species richness) and the Shannon index (assessing species
+diversity), were calculated. Principal coordinate analysis based on
+the Bray-Curtis distance matrix was performed to evaluate differences
+in gut microbiota β-diversity across different time points.
+```
+
+# **_`Statistical analysis`_** 
+
+```
+All eligible patients who met the inclusion criteria during the study
+period were enrolled. Statistical analyses were performed using R
+software (v4.4.0). Continuous variables were analyzed as mean ± SD,
+and categorical variables as frequency (percentage). Patients were
+categorized by surgical procedure (distal gastrectomy, total
+gastrectomy, and ESD) and by time point (T0, T1, T2, T3). For
+nutritional outcome analysis, patients were further categorized into
+severe malnutrition (≥ 10% weight loss at 12 months) and well-
+nourished (< 10% weight loss) groups. Comparisons among three groups
+were conducted using the Kruskal-Wallis test, and between two groups
+using the Wilcoxon rank-sum test (Mann-Whitney U test). Comparisons of
+different time points within the same group were performed using the
+Wilcoxon signed-rank test. Categorical variables were compared using
+the χ2 test or Fisher’s exact test. PERMANOVA (with 999 permutations)
+based on the Bray-Curtis distance matrix was used to assess
+differences in β-diversity between groups. A two-sided P value < 0.05
+was considered statistically significant.
+```
+
+```
+ 11 / 38
+```
+
+# **<u>`RESULTS`</u>** 
+
+# **_`Baseline characteristics of patients`_** 
+
+```
+As shown in Table 1, there were no significant differences among the
+three groups in terms of age, sex, body mass index (BMI),
+comorbidities, Eastern Cooperative Oncology Group score, Lauren
+classification, tumor location, or baseline albumin level (P > 0.05),
+indicating good comparability among the groups. The operative duration
+in the Total group was significantly longer than that in the Distal
+group (261.0 ± 47.5 minutes vs 211.4 ± 34.2 minutes, P < 0.001). The
+length of hospital stay in the ESD group was significantly shorter
+than that in the gastrectomy groups (1.6 ± 0.5 days, P < 0.001), which
+is consistent with the clinical characteristics of the different
+surgical procedures.
+```
+
+# **_`Dynamic changes in gut microbiota following gastrectomy`_** 
+
+```
+The genus-level stacked bar chart (Figure 2A) showed that Bacteroides
+was the dominant genus in all groups. After gastrectomy,
+Faecalibacterium and Bifidobacterium levels dropped significantly,
+while those of Streptococcus and Veillonella rose, and the largest
+changes were seen in the total gastrectomy group. Chao1 index analysis
+(Figure 2B) and Shannon index analysis (Figure 2C) illustrated that
+alpha diversity declined significantly after surgery in all three
+groups. Total gastrectomy group had the largest decline and the
+slowest restoration, but ESD group had the smallest decline and the
+quickest restoration among all groups.
+```
+
+```
+According to the heatmap (Figure 3A), gastrectomy leads to
+considerable structural changes in the gut microbial communities, with
+the scale of the effect tightly correlated with the scale of the
+surgery. The abundance of helpful microbes decreased steadily among
+patients who underwent distal gastrectomy and total gastrectomy. In 12
+months after the surgery, the levels of F. prausnitzii and
+```
+
+```
+ 12 / 38
+```
+
+```
+Bifidobacteriumwere decreased by 85%-97%, while Bacteroides
+demonstrated a mild decrease. The abundance of potentially harmful
+bacteria increased dramatically; Streptococcus and Veillonella showed
+the biggest increase, rising up to 460%-634%. Lactobacillus
+represented an exception among helpful bacteria and increased by 41%-
+45% after the surgery, which may be attributed to the high
+physiological tolerance to acidic and bile environment. For the ESD
+group, the level of all bacteria did not change for 12 months and
+fluctuated by no more than 6%. The clear division of six major genera
+was shown through hierarchical clustering, where Bacteroides, F.
+prausnitzii, and Bifidobacterium belonged to the declining cluster
+while Lactobacillus, Streptococcus, and Veillonella were included in
+the increasing cluster. By using row clustering, it was observed that
+the time points of the ESD group all clustered together, while the T2
+time point in the gastrectomy groups became more distant, with T3
+gradually moving towards baseline levels.
+```
+
+```
+According to principal coordinate analysis trajectory plots (Figure
+3B-D), all three groups moved continuously in the negative direction
+of principal coordinate 1. Among the three, the distal gastrectomy
+group had the biggest immediate displacement between T0 and T1
+(0.619), followed by total gastrectomy group (0.336) and ESD group
+(0.249). The cumulative distance traveled also followed the same
+order: Distal group (1.740) > total group (1.357) > ESD group (0.561).
+At T3, the total deviation from the baseline was 1.674 for the distal
+group, 1.349 for total group, and 0.258 for ESD group. From the above
+data, it can be concluded that the magnitude of alteration in anatomy
+positively correlates with both intensity and persistence of gut
+dysbiosis. In the case of ESD, where the anatomy remains intact, the
+gut microbiota almost returns to the preoperative state.
+```
+
+# **_`Dynamic changes in serum metabolites following gastrectomy`_** 
+
+```
+ 13 / 38
+```
+
+```
+Figure 4 illustrates the dynamic changes in serum metabolites
+following gastrectomy, showing distinct patterns for total bile acids
+and branched-chain amino acids (BCAAs). As shown in Figure 4A, total
+bile acids exhibited a continuous upward trend in both the distal
+gastrectomy and total gastrectomy groups, increasing by 99.0% and
+100.0% at T3 compared to preoperative levels, respectively, while
+decreasing by 11.1% in the ESD group. This suggests that anatomical
+alterations, rather than surgical stress itself, are the primary cause
+of postoperative bile acid metabolic disturbances. In contrast, Figure
+4B demonstrates that BCAA levels showed a highly consistent reduction
+across all three groups (approximately 11%-13%), indicating a common
+metabolic alteration following gastrectomy that is independent of the
+extent of surgery.
+```
+
+# **_`Gut microbiota and postoperative nutrition`_** 
+
+```
+Figure 5 presents the gut genera abundance matrix stratified by 12-
+month weight loss after gastrectomy, with bubble size and color
+intensity representing mean relative abundance. Based on the degree of
+body weight loss at 12 months post-surgery (≥ 10% vs < 10%), patients
+were divided into a severe malnutrition group (n = 51) and a well-
+nourished group (n = 54). As shown in Figure 5, at T0, the abundances
+of all bacterial genera were generally comparable between the two
+groups (difference < 5%), except for Streptococcus, which was
+significantly lower (27.7%) in the severe malnutrition group (1.21% vs
+1.68%), suggesting that lower preoperative Streptococcus abundance may
+be a potential predictor of long-term malnutrition risk.
+```
+
+```
+T1 represented a critical node where the microbiota trajectories of
+the two groups began to diverge. In the severe malnutrition group,
+Streptococcus abundance sharply increased from 1.21% at T0 to 3.65%,
+which was 26.7% higher than that in the well-nourished group, while
+differences in other genera did not exceed 10%. Streptococcus was the
+```
+
+```
+ 14 / 38
+```
+
+```
+only genus showing a significant intergroup difference at T1,
+indicating that excessive proliferation of Streptococcus at 1-2 weeks
+post-surgery may serve as the earliest microbiological warning signal
+for long-term malnutrition.
+```
+
+```
+Over time, the intergroup differences continued to widen. By T2,
+beneficial bacteria (F. prausnitzii, Bifidobacterium) in the severe
+malnutrition group declined more rapidly, while Streptococcus and
+Veillonella continued to increase, further widening the gap with the
+well-nourished group. By T3, the two groups exhibited the most
+striking contrast in microbiota composition: Compared with the well-
+nourished group, the severe malnutrition group showed 40.9% lower
+Bifidobacterium (0.65% vs 1.11%), 24.1% lower F. prausnitzii (2.93% vs
+3.86%), 16.3% higher Streptococcus (7.86% vs 6.75%), and 15.1% higher
+Veillonella(4.05% vs3.52%). Differences in Bacteroidesand
+Lactobacillus between the two groups were minimal (< 5%).
+```
+
+```
+These findings indicate that patients who develop severe malnutrition
+after surgery exhibit a characteristic microbiota remodeling pattern:
+More severe depletion of beneficial bacteria (Bifidobacterium, F.
+prausnitzii) and more pronounced enrichment of potentially pathogenic
+bacteria (Streptococcus, Veillonella). Microbiota abnormalities begin
+as early as T1, suggesting that T1 represents a critical time window
+for identifying high-risk individuals and implementing microbiota-
+targeted interventions.
+```
+
+```
+As shown in Figure 6, Spearman correlation analysis revealed that gut
+dysbiosis was closely associated with bile acid metabolic
+disturbances, and bile acid metabolites showed significant
+correlations with nutritional indicators. Total bile acids and
+secondary bile acids [deoxycholic acid (DCA), lithocholic acid (LCA)]
+were significantly negatively correlated with nutritional indicators
+including BMI, body weight, albumin, and prealbumin (DCA vs BMI: Ρ = -
+0.20, P < 0.001; DCA vs albumin: Ρ = -0.22, P < 0.001; LCA vs albumin:
+```
+
+```
+ 15 / 38
+```
+
+```
+Ρ = -0.23, P < 0.001), while the proportion of glycine-conjugated bile
+acids was positively correlated with BMI and body weight (ρ = 0.16 and
+0.19, P < 0.01). Streptococcus and Veillonella were positively
+correlated with total bile acids, DCA, and LCA (ρ = 0.38-0.71, P <
+0.001) and negatively correlated with BMI and body weight (ρ = -0.25
+to -0.26, P < 0.001). In contrast, F. prausnitzii, Bifidobacterium,
+and microbial diversity showed opposite correlations: Negatively
+correlated with total bile acids, DCA, and LCA (ρ = -0.32 to -0.64, P
+< 0.001) and positively correlated with BMI and body weight (ρ = 0.21-
+0.25, P < 0.001). Hierarchical cluster analysis further divided 26
+variables into three clusters: Cluster 1 (beneficial bacteria-BCAA
+cluster) included F. prausnitzii, Bifidobacterium, Shannon index, and
+BCAAs; cluster 2 (opportunistic pathogen-bile acid cluster) included
+Streptococcus, Veillonella, total bile acids, deoxycholic acid, and
+lithocholic acid; cluster 3 (nutrition-inflammation cluster) included
+energy intake, protein intake, average daily step count, C-reactive
+protein (CRP) and interleukin-6 (IL-6). These findings indicate that
+post-gastrectomy gut dysbiosis may mediate malnutrition and
+inflammatory responses through effects on bile acid metabolism
+(particularly elevated secondary bile acids and reduced glycine
+conjugation ratio), with bile acid metabolites serving as a key bridge
+linking gut microbiota to postoperative nutritional status.
+```
+
+# **<u>`DISCUSSION`</u>** 
+
+```
+This study is the first to systematically compare the longitudinal
+effects of distal gastrectomy, total gastrectomy, and ESD on gut
+microbiota, serum metabolites, and nutritional indicators in gastric
+cancer patients, revealing the dynamic evolution of the microbiota-
+metabolite-nutrition axis under different extents of gastric
+resection. The core finding is that the greater the extent of
+resection, the more severe the gut dysbiosis and the slower the
+```
+
+```
+ 16 / 38
+```
+
+```
+recovery, whereas the ESD group, by preserving gastric anatomical
+integrity, largely maintained microbiota and metabolic homeostasis.
+```
+
+```
+Specifically, after distal and total gastrectomy, serum total bile
+acid levels increased by approximately 100%, accompanied by a sharp
+proliferation of bile acid-tolerant bacteria such as Streptococcus and
+Veillonella (relative abundance increased by 460%-634%), while bile
+acid-sensitive beneficial bacteria such as Bifidobacteriumand
+Faecalibacterium continued to decline (decreased by 85%-98%). Spearman
+correlation analysis further confirmed that total bile acid was
+strongly positively correlated with Streptococcus (ρ = 0.71) and
+Veillonella (ρ = 0.70), and strongly negatively correlated with
+Faecalibacterium (ρ = -0.63), Bifidobacterium (ρ = -0.60), and the
+Shannon diversity index (ρ = -0.64) (all P < 0.001). Notably,
+secondary bile acids (DCA and LCA) were significantly negatively
+correlated with nutritional indicators such as BMI, body weight,
+albumin, and prealbumin (ρ = -0.20 to -0.23, P < 0.001), and
+positively correlated with CRP and IL-6 (ρ = 0.26-0.28, P < 0.001),
+suggesting that secondary bile acids may serve as key metabolites
+linking gut dysbiosis, malnutrition, and inflammation. Hierarchical
+clustering analysis divided the 26 variables into three clusters:
+Cluster 1 (beneficial bacteria-BCAA cluster) included
+Faecalibacterium, Bifidobacterium, Shannon index, and BCAAs; cluster 2
+(opportunistic pathogen-bile acid cluster) included Streptococcus,
+Veillonella, total bile acid, DCA, and LCA; cluster 3 (nutrition-
+inflammation cluster) included energy intake, protein intake, daily
+steps, CRP, and IL-6, further validating the co-variation pattern of
+the microbiota-bile acid-nutrition axis.
+```
+
+```
+These highly synchronized changes suggest that bile acid
+dysregulation may play an important role in post-gastrectomy gut
+dysbiosis[17,23,24]. From a pathophysiological perspective, the loss
+of the gastric acid barrier and altered gastrointestinal anatomy
+```
+
+```
+ 17 / 38
+```
+
+```
+following gastrectomy may increase bile acid influx into the colon.
+Elevated colonic bile acid concentrations exert selective pressure on
+the gut microbiota, inhibiting bile acid-sensitive bacteria while
+promoting the proliferation of bile acid-tolerant species. The latter
+efficiently convert primary bile acids into cytotoxic secondary bile
+acids (DCA and LCA), which may further impair intestinal barrier
+function, forming a vicious cycle[25-28]. The ESD group, by preserving
+gastric integrity, may have avoided the initiating step of this
+cascade, thereby maintaining microbiota and metabolic homeostasis, a
+finding consistent with Seo et al[18] and Watanabe et al[29]. However,
+several issues remain to be addressed before these findings can be
+translated into meaningful clinical applications. This study only
+revealed the above associations through correlation analysis. As no
+functional metagenomic analysis, metabolite intervention experiments,
+or experimental validation were performed, causality cannot be
+established. Therefore, the “microbiota-bile acid axis” should be
+understood as a working hypothesis based on clinical observations. Its
+exact causal mechanisms - such as whether elevated secondary bile
+acids directly cause intestinal barrier damage, and whether gut
+dysbiosis is a cause or consequence of increased bile acid levels -
+require confirmation through functional metagenomics, targeted
+metabolite intervention, and germ-free animal model studies.
+```
+
+```
+Another important finding of this study is that early postoperative
+Streptococcus overgrowth may serve as an early warning signal for
+long-term malnutrition[30]. The dynamic evolution of the gut
+microbiota in the severe malnutrition group (≥ 10% body weight loss at
+12 months postoperatively) exhibited distinct stage-specific
+characteristics. At baseline, Streptococcus abundance was already
+significantly lower in the severe malnutrition group than in the well-
+nourished group (P = 0.010), suggesting that lower preoperative
+Streptococcus abundance may reflect differences in host susceptibility
+```
+
+```
+ 18 / 38
+```
+
+```
+to postoperative bile acid load. During the acute postoperative phase
+(T1), Streptococcus abundance increased sharply in the severe
+malnutrition group, exceeding that of the well-nourished group by
+26.7% (P = 0.021), and was the only genus showing a significant
+between-group difference at this time point. By 12 months
+postoperatively (T3), the severe malnutrition group exhibited a
+characteristic microbiota profile: Bifidobacterium abundance was 40.9%
+lower, Faecalibacterium 24.1% lower, Streptococcus 16.3% higher, and
+Veillonella 15.1% higher compared with the well-nourished group. This
+dynamic trajectory suggests that early postoperative Streptococcus
+overgrowth may reflect early signals of increased bile acid load and
+impaired intestinal barrier function, which ultimately manifest as
+significant body weight loss in the long term[31,32]. Although some
+between-group differences at T3 did not reach conventional statistical
+significance (partial P values ranging from 0.065 to 0.434), the
+effect sizes of 15%-41% carry clear clinical relevance. From a
+clinical translation perspective, these findings suggest that early
+postoperative Streptococcus monitoring has the potential to be
+incorporated into postoperative follow-up. Fecal samples could be
+routinely collected at 1-2 weeks postoperatively for Streptococcus
+abundance detection; large-scale cohort studies could establish
+optimal cut-off values and evaluate their sensitivity and specificity
+for identifying high-risk patients; and patients exceeding the
+threshold could receive intensive nutritional assessment or
+microbiota-guided intervention.
+```
+
+```
+It should be noted that microbiota monitoring and intervention should
+be viewed as only one component of postoperative nutritional
+management. Post-gastrectomy malnutrition is a complex clinical
+problem driven by multiple factors. Reduced gastric volume leads to a
+marked decrease in single-meal intake, and insufficient oral energy
+and protein intake is a fundamental contributor to
+```
+
+```
+ 19 / 38
+```
+
+```
+malnutrition[33,34]. Reduced or absent gastric acid and pepsin
+secretion impairs initial protein digestion and fat emulsification,
+thereby affecting the absorption of fat-soluble vitamins[35,36].
+Abnormal gastric emptying disrupts the coordinated mixing of chyme
+with bile and pancreatic juice, further reducing digestive
+efficiency[37]. In addition, gastrectomy disrupts the physiological
+secretion patterns of multiple gastrointestinal hormones, including
+ghrelin and glucagon-like peptide-1, affecting the central regulation
+of appetite and energy metabolism[38,39]. Pancreatic exocrine
+insufficiency is not uncommon after gastrectomy, and impaired mixing
+of pancreatic enzymes with chyme leads to fat and protein
+malabsorption[40]. Postoperative symptoms such as early satiety,
+dumping syndrome, reflux, and diarrhea also directly restrict
+patients’ eating behavior and dietary choices[41]. Against this
+complex background, the gut microbiota-bile acid changes observed in
+this study should be understood as one component within this
+pathophysiological network, and their relative contribution within
+this multifactorial system awaits quantification in future studies.
+This broader clinical perspective helps readers accurately understand
+the role of gut microbiota in the complex pathophysiology of post-
+gastrectomy malnutrition, rather than viewing it as the sole
+mechanism.
+```
+
+```
+Compared with previous studies, the present study differs in the
+following aspects. Liang et al[16] reported perioperative gut
+microbiota changes in gastric cancer patients, but their study
+included only two time points. The present study, with four time
+points, captured a dynamic “deviation-rebound” trajectory of the gut
+microbiota, with the degree of rebound inversely related to the extent
+of resection. Erawijantari et al[17] reported multi-omics changes
+after gastrectomy, but did not include a control group with preserved
+gastric integrity. By including an ESD group, the present study
+```
+
+```
+ 20 / 38
+```
+
+```
+provides reverse evidence that preserving gastric anatomy helps
+maintain gut microbiota and bile acid metabolic homeostasis. Seo et
+al[18] compared gut microbiota differences between surgical and
+endoscopic resection, and He et al[19] reported longitudinal changes
+in a single gastrectomy group. These studies primarily focused on
+changes in microbiota composition. Building on this, the present study
+integrated bile acid profiles and nutritional indicators, identified
+the association between early postoperative Streptococcus
+proliferation and long-term malnutrition, and proposed the microbiota-
+bile acid axis as a working hypothesis - aspects not addressed in
+previous studies. Furthermore, the trends of decreased Bacteroides and
+increased Streptococcus and Veillonella observed in this study are
+consistent with the above reports, serving as independent validation
+of existing evidence.
+```
+
+```
+This study has several limitations. Although all three groups
+consisted of patients with tumor-node-metastasis stage I gastric
+cancer and baseline demographic characteristics were well balanced,
+the clinical indications for ESD, distal gastrectomy, and total
+gastrectomy inherently differ based on factors such as tumor location
+and depth of invasion. Therefore, it remains difficult to fully
+distinguish the extent to which the observed postoperative microbiota
+and metabolic differences are attributable to the extent of resection
+itself vs the underlying disease characteristics that dictated the
+choice of procedure. In addition, the sample size was relatively
+small, particularly in the total gastrectomy group and after
+stratified analyses, which may have limited the statistical power for
+certain comparisons. Although adjuvant chemotherapy and dietary
+factors were partially controlled, their potential confounding effects
+cannot be completely excluded. The microbiota functional analysis was
+based on 16S rRNA gene sequencing rather than metagenomic sequencing,
+and the single-center design may limit the generalizability of the
+```
+
+```
+ 21 / 38
+```
+
+```
+findings. Future studies should integrate metagenomic sequencing,
+targeted metabolite intervention, and animal model experiments to
+functionally validate the microbiota-bile acid axis hypothesis
+proposed in this study.
+```
+
+```
+In summary, gastric cancer patients who develop severe malnutrition
+after gastrectomy exhibit a characteristic gut microbiota profile. A
+greater extent of resection is associated with more severe gut
+dysbiosis and bile acid metabolic disturbance. Early postoperative
+Streptococcus overgrowth may serve as an early warning signal for
+long-term malnutrition. Intervention strategies targeting bile acid
+metabolism regulation and microbiota reconstruction warrant further
+validation in future prospective clinical studies.
+```
+
+# **<u>`CONCLUSION`</u>** 
+
+```
+This study is the first to systematically compare the longitudinal
+effects of distal gastrectomy, total gastrectomy, and ESD on gut
+microbiota, metabolites, and nutritional indicators in gastric cancer
+patients. The results showed that the greater the extent of resection,
+the more severe the gut dysbiosis and the slower the recovery, whereas
+the ESD group, by preserving gastric anatomical integrity, largely
+maintained microbiota and metabolic homeostasis. In the distal and
+total gastrectomy groups, the marked increase in total bile acid was
+strongly positively correlated with the explosive proliferation of
+Streptococcus and Veillonella (ρ = 0.71 and 0.70, respectively) and
+strongly negatively correlated with the progressive depletion of
+Bifidobacteriumand Faecalibacterium(ρ = -0.60 and -0.63,
+respectively), suggesting a significant association between elevated
+secondary bile acids and postoperative gut dysbiosis, although the
+causal direction remains to be experimentally validated. Furthermore,
+early postoperative Streptococcus overgrowth may serve as an early
+warning signal for long-term malnutrition, and patients with severe
+```
+
+```
+ 22 / 38
+```
+
+```
+malnutrition exhibited a characteristic microbiota profile with more
+pronounced depletion of beneficial bacteria and enrichment of
+opportunistic pathogens. These findings provide preliminary clinical
+evidence for the “microbiota-bile acid axis” hypothesis and offer new
+intervention targets for postoperative nutritional management:
+Strategies targeting bile acid metabolism regulation and microbiota
+reconstruction warrant further clinical validation.
+```
+
+# **`REFERENCES`** 
+
+```
+1 Jin Z, Zhang C, Shen L, Cao Y. Harnessing exosomes: From tumor
+immune escape to therapeutic innovation in gastric cancer
+immunotherapy. Cancer Lett 2025; 626: 217792 [PMID: 40409451 DOI:
+10.1016/j.canlet.2025.217792]
+```
+
+```
+2 Rosa F, Schena CA, Laterza V, Quero G, Fiorillo C, Strippoli A,
+Pozzo C, Papa V, Alfieri S. The Role of Surgery in the Management of
+Gastric Cancer: State of the Art. Cancers (Basel) 2022; 14: 5542
+[PMID: 36428634 DOI: 10.3390/cancers14225542]
+```
+
+```
+3 Bechara R, Takasu A, Hatta W, Kogure H, Gotoda T. Interpreting risk
+scores after gastric ESD: insights from recent validation. J
+Gastroenterol 2026; 61: 673-674 [PMID: 41634389 DOI: 10.1007/s00535-
+026-02352-1]
+```
+
+```
+4 Wang FH, Zhang XT, Li YF, Tang L, Qu XJ, Ying JE, Zhang J, Sun LY,
+Lin RB, Qiu H, Wang C, Qiu MZ, Cai MY, Wu Q, Liu H, Guan WL, Zhou AP,
+Zhang YJ, Liu TS, Bi F, Yuan XL, Rao SX, Xin Y, Sheng WQ, Xu HM, Li
+GX, Ji JF, Zhou ZW, Liang H, Zhang YQ, Jin J, Shen L, Li J, Xu RH. The
+Chinese Society of Clinical Oncology (CSCO): Clinical guidelines for
+the diagnosis and treatment of gastric cancer, 2021. Cancer Commun
+(Lond) 2021; 41: 747-795 [PMID: 34197702 DOI: 10.1002/cac2.12193]
+```
+
+```
+5 Kikuchi S, Takata N, Kakiuchi Y, Kuroda S, Kashima H, Tanabe S, Noma
+K, Takahashi A, Kagawa S, Fujiwara T. Effect of Oral Nutritional
+Supplements Composed of High Protein on Body Weight Loss After
+```
+
+```
+ 23 / 38
+```
+
+```
+Gastrectomy. In Vivo2025; 39: 426-432 [PMID: 39740898 DOI:
+10.21873/invivo.13845]
+```
+
+```
+6 Han DS, Han M, Ahn HS. Postoperative weight loss and survival after
+curative resection for gastric cancer in elderly patients. BMC Surg
+2026; 26: 312 [PMID: 41896819 DOI: 10.1186/s12893-026-03698-2]
+```
+
+```
+7 Akad F, Stan CI, Zugun-Eloae F, Peiu SN, Akad N, Crauciuc DV, Moraru
+MC, Popa CG, Gavril LC, Sufaru RF, Preda C, Mocanu V. Nutritional and
+Biochemical Outcomes After Total Versus Subtotal Gastrectomy: Insights
+into Early Postoperative Prognosis. Nutrients 2025; 17: 2146 [PMID:
+40647250 DOI: 10.3390/nu17132146]
+```
+
+```
+8 Sasso JM, Ammar RM, Tenchov R, Lemmel S, Kelber O, Grieswelle M,
+Zhou QA. Gut Microbiome-Brain Alliance: A Landscape View into Mental
+and Gastrointestinal Health and Disorders. ACS Chem Neurosci 2023; 14:
+1717-1763 [PMID: 37156006 DOI: 10.1021/acschemneuro.3c00127]
+```
+
+```
+9 Valdes AM, Walter J, Segal E, Spector TD. Role of the gut microbiota
+in nutrition and health. BMJ 2018; 361: k2179 [PMID: 29899036 DOI:
+10.1136/bmj.k2179]
+```
+
+```
+10 Leylabadlo HE, Ghotaslou R, Feizabadi MM, Farajnia S, Moaddab SY,
+Ganbarov K, Khodadadi E, Tanomand A, Sheykhsaran E, Yousefi B, Kafil
+HS. The critical role of Faecalibacterium prausnitzii in human health:
+An overview. Microb Pathog 2020; 149: 104344 [PMID: 32534182 DOI:
+10.1016/j.micpath.2020.104344]
+```
+
+```
+11 Alessandri G, Ossiprandi MC, MacSharry J, van Sinderen D, Ventura
+M. Bifidobacterial Dialogue With Its Human Host and Consequent
+Modulation of the Immune System. Front Immunol 2019; 10: 2348 [PMID:
+31632412 DOI: 10.3389/fimmu.2019.02348]
+```
+
+```
+12 Wu X, Mu B, Li G, Du R, Park S. Gut Microbial Composition,
+Oxidative Stress, and Immunity in Metabolic Disease: Toward
+Personalized Interventions. Antioxidants (Basel) 2026; 15: 175 [PMID:
+41750556 DOI: 10.3390/antiox15020175]
+```
+
+```
+ 24 / 38
+```
+
+```
+13 Guo X, Zhao Y, Pan Y, Huang J, Wang Z, Li P, Yuan W, He Y, Qiu J,
+Dong J, Yan Z, Zhang X, Wang L, Guo C, An Y, Lv S. Deciphering
+influence and therapeutic significance of gut microbiota and its
+metabolites on metabolic diseases and inflammatory bowel disease.
+Clinical Nutrition ESPEN2025; 70: 434-451 [DOI:
+10.1016/j.clnesp.2025.10.021]
+```
+
+```
+14 Komori E, Kato-Kogoe N, Imai Y, Sakaguchi S, Taniguchi K, Omori M,
+Ohmichi M, Hamada W, Nakamura S, Nakano T, Lee SW, Ueno T.
+Gastrectomy-induced alterations in gut microbiota linked to changes in
+oral and gastric microbiota. Front Microbiol 2025; 16: 1599503 [PMID:
+40606163 DOI: 10.3389/fmicb.2025.1599503]
+```
+
+```
+15 Tang X, Wang X, Man C, Zhang S, Gong D, Lang Y, Fan Y. The role of
+gut microbiota in the perioperative management of gastric cancer and
+intervention methods: A systematic review. Eur J Surg Oncol 2025; 51:
+110343 [PMID: 40795526 DOI: 10.1016/j.ejso.2025.110343]
+```
+
+```
+16 Liang W, Yang Y, Wang H, Wang H, Yu X, Lu Y, Shen S, Teng L. Gut
+microbiota shifts in patients with gastric cancer in perioperative
+period. Medicine (Baltimore) 2019; 98: e16626 [PMID: 31464899 DOI:
+10.1097/MD.0000000000016626]
+```
+
+```
+17 Erawijantari PP, Mizutani S, Shiroma H, Shiba S, Nakajima T,
+Sakamoto T, Saito Y, Fukuda S, Yachida S, Yamada T. Influence of
+gastrectomy for gastric cancer treatment on faecal microbiome and
+metabolome profiles. Gut 2020; 69: 1404-1415 [PMID: 31953253 DOI:
+10.1136/gutjnl-2019-319188]
+```
+
+```
+18 Seo H, Park JY, You HS, Kim BJ, Kim JG. Comparative Changes in
+Fecal Microbiome After Endoscopic Resection and Surgical Resection in
+Gastric Cancer Patients. J Pers Med 2025; 15: 144 [PMID: 40278323 DOI:
+10.3390/jpm15040144]
+```
+
+```
+19 He Y, Gao S, Jiang L, Yang J. Changes in gut microbiota after
+gastric cancer surgery: a prospective longitudinal study. Front Oncol
+2024; 14: 1533816 [PMID: 39911821 DOI: 10.3389/fonc.2024.1533816]
+```
+
+```
+ 25 / 38
+```
+
+```
+20 Oh CA. Postoperative gut dysbiosis and its clinical implications,
+with an emphasis on probiotic strategies in gastric cancer patients
+undergoing gastrectomy: a narrative review. Ann Clin Nutr Metab 2025;
+17: 114-124 [DOI: 10.15747/acnm.25.0023]
+```
+
+```
+21 Raoul P, Maccauro V, Cintoni M, Scarpellini E, Ianiro G, Gasbarrini
+A, Mele MC, Rinninella E. Microbiota-Gastric Cancer Interactions and
+the Potential Influence of Nutritional Therapies. Int J Mol Sci 2024;
+25: 1679 [PMID: 38338956 DOI: 10.3390/ijms25031679]
+```
+
+```
+22 Zheng Z, Liu G, Wang Y, Li J, Zhang C, Zhang Y, Ye X, Kang W.
+Perioperative Oral Immunonutrient Regulation of Intestinal Barrier and
+Gut Microbiota in Patients with Gastric Cancer, a Randomized
+Controlled Clinical Trial. Biomedicines 2025; 13: 2163 [PMID: 41007726
+DOI: 10.3390/biomedicines13092163]
+```
+
+```
+23 Koneru G, Noureddine L, Mokadem M. Unraveling the enterohepatic
+paradigm in sleeve gastrectomy: bile acids lead, microbiome follows.
+Am J Physiol Regul Integr Comp Physiol 2025; 329: R586-R588 [PMID:
+40965590 DOI: 10.1152/ajpregu.00204.2025]
+```
+
+```
+24 Chen Y, Chaudhari SN, Harris DA, Roberts CF, Moscalu A, Mathur V,
+Zhao L, Tavakkoli A, Devlin AS, Sheu EG. A small intestinal bile acid
+modulates the gut microbiome to improve host metabolic phenotypes
+following bariatric surgery. Cell Host Microbe 2024; 32: 1315-1330.e5
+[PMID: 39043190 DOI: 10.1016/j.chom.2024.06.014]
+```
+
+```
+25 Tian Y, Gui W, Koo I, Smith PB, Allman EL, Nichols RG, Rimal B, Cai
+J, Liu Q, Patterson AD. The microbiome modulating activity of bile
+acids. Gut Microbes2020; 11: 979-996 [PMID: 32138583 DOI:
+10.1080/19490976.2020.1732268]
+```
+
+```
+26 Bustos AY, Taranto MP. Interaction between lactic acid bacteria and
+bile acids: Molecular and biophysical insights. Chem Phys Lipids 2025;
+270: 105513 [PMID: 40523463 DOI: 10.1016/j.chemphyslip.2025.105513]
+```
+
+```
+27 Ghosh S, Whitley CS, Haribabu B, Jala VR. Regulation of Intestinal
+Barrier Function by Microbial Metabolites. Cell Mol Gastroenterol
+```
+
+```
+ 26 / 38
+```
+
+```
+Hepatol2021; 11: 1463-1482 [PMID: 33610769 DOI:
+```
+
+```
+10.1016/j.jcmgh.2021.02.007]
+```
+
+```
+28 Yang R, Qian L. Research on Gut Microbiota-Derived Secondary Bile
+Acids in Cancer Progression. Integr Cancer Ther2022; 21:
+15347354221114100 [PMID: 35880833 DOI: 10.1177/15347354221114100]
+```
+
+```
+29 Watanabe T, Nadatani Y, Suda W, Higashimori A, Otani K, Fukunaga S,
+Hosomi S, Tanaka F, Nagami Y, Taira K, Tanigawa T, Nakatsu G, Hattori
+M, Fujiwara Y. Long-term persistence of gastric dysbiosis after
+eradication of Helicobacter pylori in patients who underwent
+endoscopic submucosal dissection for early gastric cancer. Gastric
+Cancer 2021; 24: 710-720 [PMID: 33201352 DOI: 10.1007/s10120-020-
+01141-w]
+```
+
+```
+30 Tanaka T, Fujii T, Takahashi H, Kuramitsu K, Funasaka K, Ohno E,
+Akimoto S, Nakauchi M, Shibasaki S, Uyama I, Hirooka Y, Suda K, Tochio
+T. Association between Microbiome Dysbiosis and Postoperative
+Disorders before and after Gastrectomy. Digestion 2025; 106: 437-449
+[PMID: 40203813 DOI: 10.1159/000545678]
+```
+
+```
+31 He Z, Xiong H, Liu L, Li Q, Wu K, Deng X, Yang L, Xiao Q, Deng X.
+Influence of Postoperative Insulin Resistance on Short-Term Outcomes
+of Radical Gastrectomy for Gastric Cancer: A Microbiome and
+Metabolome-Based Prospective Cohort Study. Ann Surg Oncol 2024; 31:
+8638-8650 [PMID: 39222298 DOI: 10.1245/s10434-024-16125-8]
+```
+
+```
+32 Yan M, Lin Z, Chen R, Liu Y, Jian J, Zhuo C. Identification of
+postoperative weight loss trajectories and development of a machine
+learning-based tool for predicting malnutrition in gastric cancer
+patients. Front Nutr2025; 12: 1678879 [PMID: 41041132 DOI:
+10.3389/fnut.2025.1678879]
+```
+
+```
+33 Kubota T, Shoda K, Konishi H, Okamoto K, Otsuji E. Nutrition update
+in gastric cancer surgery. Ann Gastroenterol Surg 2020; 4: 360-368
+[PMID: 32724879 DOI: 10.1002/ags3.12351]
+```
+
+```
+ 27 / 38
+```
+
+```
+34 Bae JM, Park JW, Yang HK, Kim JP. Nutritional status of gastric
+cancer patients after total gastrectomy. World J Surg 1998; 22: 254-
+60; discussion 260-1 [PMID: 9494417 DOI: 10.1007/s002689900379]
+```
+
+```
+35 Schubert ML, Peura DA. Control of gastric acid secretion in health
+and disease. Gastroenterology 2008; 134: 1842-1860 [PMID: 18474247
+DOI: 10.1053/j.gastro.2008.05.021]
+```
+
+```
+36 Semba RD, Bloem MW. The anemia of vitamin A deficiency:
+epidemiology and pathogenesis. Eur J Clin Nutr 2002; 56: 271-281
+[PMID: 11965502 DOI: 10.1038/sj.ejcn.1601320]
+```
+
+```
+37 Tack J, Arts J, Caenepeel P, De Wulf D, Bisschops R.
+Pathophysiology, diagnosis and management of postoperative dumping
+syndrome. Nat Rev Gastroenterol Hepatol 2009; 6: 583-590 [PMID:
+19724252 DOI: 10.1038/nrgastro.2009.148]
+```
+
+```
+38 Jeon TY, Lee S, Kim HH, Kim YJ, Son HC, Kim DH, Sim MS. Changes in
+plasma ghrelin concentration immediately after gastrectomy in patients
+with early gastric cancer. J Clin Endocrinol Metab 2004; 89: 5392-5396
+[PMID: 15531487 DOI: 10.1210/jc.2004-0872]
+```
+
+```
+39 Takachi K, Doki Y, Ishikawa O, Miyashiro I, Sasaki Y, Ohigashi H,
+Murata K, Nakajima H, Hosoda H, Kangawa K, Sasakuma F, Imaoka S.
+Postoperative ghrelin levels and delayed recovery from body weight
+loss after distal or total gastrectomy. J Surg Res 2006; 130: 1-7
+[PMID: 16182310 DOI: 10.1016/j.jss.2005.08.003]
+```
+
+```
+40 Catarci M, Berlanda M, Grassi GB, Masedu F, Guadagni S. Pancreatic
+enzyme supplementation after gastrectomy for gastric cancer: a
+randomized controlled trial. Gastric Cancer 2018; 21: 542-551 [PMID:
+28804801 DOI: 10.1007/s10120-017-0757-y]
+```
+
+```
+41 Davis JL, Ripley RT. Postgastrectomy Syndromes and Nutritional
+Considerations Following Gastric Surgery. Surg Clin North Am 2017; 97:
+277-293 [PMID: 28325187 DOI: 10.1016/j.suc.2016.11.005]
+```
+
+```
+ 28 / 38
+```
+
+# **`Footnotes`** 
+
+```
+Institutional review board statement: This study was approved by the
+Medical Ethics Committee of the Danyang People’s Hospital, approval No.
+20260615.
+```
+
+```
+Informed consent statement: All research participants or their legal
+guardians provided written informed consent prior to study
+registration.
+```
+
+```
+Conflict-of-interest statement: All the authors report no relevant
+conflicts of interest for this article.
+```
+
+```
+Data sharing statement: No other data available.
+```
+
+```
+STROBE statement: The authors have read the STROBE Statement-checklist
+of items, and the manuscript was prepared and revised according to the
+STROBE Statement-checklist of items.
+```
+
+```
+AI contribution statement: ChatGPT and DeepSeek were used as editorial
+aids for language polishing and formatting assistance. All AI-assisted
+content was critically reviewed and revised by the authors, who take
+full responsibility for the accuracy, originality, and integrity of
+the manuscript.
+```
+
+```
+Open-Access: This article is an open access article distributed under
+the terms and conditions of the Creative Commons Attribution-
+NonCommercial (CC BY-NC 4.0) license. No commercial re-use. See
+Permissions. Published by Baishideng Publishing Group Inc.
+```
+
+```
+Peer review: Externally peer reviewed.
+```
+
+```
+Peer-review model: Single blind
+```
+
+```
+ 29 / 38
+```
+
+```
+Specialty type: Oncology
+```
+
+```
+Country of origin: China
+```
+
+```
+Peer-review report’s classification
+```
+
+```
+Scientific quality: Grade B, Grade C
+```
+
+```
+Novelty: Grade C, Grade C
+```
+
+```
+Creativity or innovation: Grade B, Grade B
+```
+
+```
+Scientific significance: Grade B, Grade C
+```
+
+```
+P-Reviewer: Coriat R, PhD, France; Karadag I, MD, PhD, United States
+```
+
+```
+S-Editor: Bai Y L-Editor: A P-Editor:
+```
+
+```
+ 30 / 38
+```
+
+# **`Figures and Tables`** 
+
+
+
+```
+Figure 1 Study flowchart of patient enrollment and sample collection.
+PPI: Proton pump inhibitor; ESD: Endoscopic submucosal dissection.
+```
+
+```
+ 31 / 38
+```
+
+
+
+```
+Figure 2 Gut microbiota composition and α-diversity after gastrectomy.
+A: Genus-level stacked bar plots showing relative abundance of six
+core genera at four time points across three surgical groups (distal,
+total, endoscopic submucosal dissection); B: Chao1 index; C: Shannon
+index. Data are presented as mean ± SD. ESD: Endoscopic submucosal
+dissection.
+```
+
+```
+ 32 / 38
+```
+
+
+
+```
+Figure 3 Dynamic changes in gut microbiota following gastrectomy. A:
+Heatmap of core genus abundance. Average relative abundances (Z-score
+normalized) of six genera across three surgical procedures and four
+time points are shown. Rows and columns were clustered using
+hierarchical clustering. Red indicates high abundance, and blue
+indicates low abundance; B-D: Principal coordinates analysis
+trajectory plots based on Bray-Curtis distance. Dynamic changes in gut
+microbiota β-diversity are shown for the distal gastrectomy group
+(Figure 3B), total gastrectomy group (Figure 3C), and endoscopic
+submucosal dissection group (Figure 3D). Arrows indicate the direction
+of time (T0 → T1 → T2 → T3). Principal coordinate 1 and principal
+coordinate 2 explain 68.29% and 19.27% of the community variation,
+respectively. ESD: Endoscopic submucosal dissection; PCo1: Principal
+coordinate 1; PCo2: Principal coordinate 2.
+```
+
+```
+ 33 / 38
+```
+
+
+
+```
+Figure 4 Dynamic changes in serum metabolites following gastrectomy. A:
+Total bile acids; B: Branched-chain amino acids (leucine + isoleucine
++ valine). ESD: Endoscopic submucosal dissection; BCAAA: Branched-
+chain amino acids.
+```
+
+
+
+```
+ 34 / 38
+```
+
+
+
+```
+Figure 5 Gut genera abundance matrix stratified by 12-month weight
+loss after gastrectomy. Patients were classified into severe weight
+loss group (weight loss ≥ 10%, n = 51) and weight stable group (weight
+loss < 10%, n = 54). Bubble size and color intensity represent mean
+relative abundance. The X-axis is arranged by time point, with the two
+groups juxtaposed within each time point. Vertical dashed lines
+separate consecutive time points.
+```
+
+```
+ 35 / 38
+```
+
+
+
+```
+Figure 6 Correlation heatmap of gut microbiota, bile acid metabolites,
+and nutritional parameters. Orange, positive correlation; blue,
+negative correlation. Hierarchical clustering was applied to rows and
+columns. Color bars on the left and top indicate variable categories
+(legend). Spearman correlation analysis was performed among gut
+microbiota (6 genera and Shannon index), bile acid metabolites (total
+bile acids, cholic acid, chenodeoxycholic acid, deoxycholic acid,
+lithocholic acid, glycine conjugation ratio), amino acid metabolites
+(branched-chain amino acids, tryptophan, kynurenine, glutamine),
+nutritional status (body mass index, weight, albumin, prealbumin,
+transferrin), inflammatory markers (CRP, IL-6), and lifestyle factors
+(energy intake, protein intake, daily steps). BCAA: Branched-chain
+amino acid; CRP: C-reactive protein; IL-6: Interleukin-6.
+```
+
+```
+ 36 / 38
+```
+
+```
+Table 1 Comparison of baseline clinical characteristics among the
+three patient groups, n (%)/mean ± SD
+```
+
+|**`Variable`**<br>**`Distal group (`****_`n`_**|**`=`**<br>**`Total group (`****_`n`_**|**`=`**<br>**`ESD group`**|**`(`****_`n`_****`=`**<br>**_`P`_****`value`**|
+|---|---|---|---|
+|**`38)`**|**`34)`**|**`33)`**||
+|`Demographic characteristics`||||
+|`Age (years)`<br>`61.1 ± 9.6`|`61.6 ± 8.7`|`60.6 ± 10.7`|`0.891`|
+|`Gender`<br>`-`|`-`|`-`|`0.602`|
+|`Male`<br>`29 (76.3)`|`22 (64.7)`|`23 (69.7)`|`-`|
+|`Female`<br>`9 (23.7)`|`12 (35.3)`|`10 (30.3)`|`-`|
+|`BMI (kg/m`<sup>`2`</sup>`)`<br>`22.9 ± 2.7`|`22.5 ± 3.1`|`22.9 ± 2.5`|`0.756`|
+|`Comorbidities`||||
+|`Diabetes`<br>`7 (18.4)`|`4 (11.8)`|`2 (6.1)`|`0.296`|
+|`Hypertension`<br>`7 (18.4)`|`7 (20.6)`|`8 (24.2)`|`0.825`|
+|`Functional status`||||
+|`ECOG score`<br>`-`|`-`|`-`|`0.180`|
+|`0`<br>`31 (81.6)`|`23 (67.6)`|`22 (66.7)`|`-`|
+|`1`<br>`7 (18.4)`|`11(32.4)`|`11 (33.3)`|`-`|
+|`Tumor characteristics`||||
+|`Lauren classification`<br>`-`|`-`|`-`|`0.316`|
+|`Intestinal type`<br>`18 (47.4)`|`16 (47.1)`|`20 (60.6)`|`-`|
+|`Mixed type`<br>`20 (52.6)`|`18 (52.9)`|`13 (39.4)`|`-`|
+|`Tumor location`<br>`-`|`-`|`-`|`0.756`|
+|`Lower third`<br>`18 (47.4)`|`17 (50.0)`|`17 (51.5)`|`-`|
+|`Middle third`<br>`6 (15.8)`|`3 (8.8)`|`7 (21.2)`|`-`|
+|`Upper third`<br>`14 (36.8)`|`14 (41.2)`|`9 (27.3)`|`-`|
+|`Nutritional indicators`||||
+|`Albumin (g/L)`<br>`42.3 ± 2.0`|`41.8 ± 2.3`|`41.5 ± 2.1`|`0.245`|
+|`Surgery-related indicators`||||
+|`Operative`<br>`duration`<br>`(minute)`<br>`211 ± 34`|`261 ± 48`|`-`|`< 0.001`|
+
+
+
+```
+ 37 / 38
+```
+
+```
+Hospital stay (days)
+```
+
+```
+8.0 ± 1.5
+```
+
+```
+9.5 ± 1.9
+```
+
+```
+1.6 ± 0.5
+```
+
+```
+< 0.001
+```
+
+```
+ESD: Endoscopic submucosal dissection; BMI: Body mass index; ECOG:
+Eastern Cooperative Oncology Group.
+```
+
+
+
+```
+ 38 / 38
+```

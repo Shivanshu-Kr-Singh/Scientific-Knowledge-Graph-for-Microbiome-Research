@@ -1,0 +1,409 @@
+**Name of Journal:** _World Journal of Gastrointestinal Oncology_ **Manuscript NO:** 123706 
+
+
+
+**Manuscript Type:** ORIGINAL ARTICLE 
+
+# **_Basic Study_** 
+
+**Gut microbiota derived butyrate suppresses colorectal cancer** **_via_ phosphoinositide three kinase and protein kinase B signaling** 
+
+Ge Y _et al_ . Butyrate suppresses CRC 
+
+Yu Ge, Long Qian, Wen Jiang, Lei Zheng, Jin Wang, Mao-Kun Feng, Yi-Mei Zhu, MengJun Wang, Sha-Sha Sun, Jing Rui, Mao-Qi Xu 
+
+**Yu Ge, Long Qian, Wen Jiang, Lei Zheng, Jin Wang, Mao-Kun Feng, Yi-Mei Zhu, Meng-Jun Wang, Sha-Sha Sun, Jing Rui,** Department of General Surgery, Wuhu Hospital of Traditional Chinese Medicine Affiliated to Anhui College of Traditional Chinese Medicine, Wuhu 241000, Anhui Province, China 
+
+**Mao-Qi Xu,** Department of General Surgery, Anhui Wannan Rehabilitation Hospital, Fifth People’s Hospital of Wuhu, Wuhu 241000, Anhui Province, China 
+
+**Author contributions:** Ge Y conceived and designed the study, developed the methodology, performed the experiments, validated the results, conducted the formal and statistical analyses, and drafted the manuscript; Qian L, Jiang W, and Zheng L contributed to the study design and methodology and critically revised the manuscript; Wang J, Feng MK, and Zhu YM contributed to conceptualization, data curation, resources, supervision, and revision of the manuscript; Wang MJ and Sun SS performed the experiments and validated the results; Rui J and Xu MQ contributed to conceptualization, resources, project administration, supervision, funding acquisition, 
+
+1 / 31 
+
+and critical revision of the manuscript; and all authors have read and approved the final manuscript. 
+
+**Supported by** the Natural Science Research Project of Higher Education Institutions of Anhui Province, China, No. 2023AH053197; and the Key Project of the Wuhu Municipal Health Commission, China, No. WHWJ2023y044. 
+
+**Corresponding author: Mao-Qi Xu, Chief Physician, Professor,** Department of General Surgery, Anhui Wannan Rehabilitation Hospital, Fifth People’s Hospital of Wuhu, No. 3 Zheshan East Road, Jinghu District, Wuhu 241000, Anhui Province, China. xumaoqi2020@163.com 
+
+**Received:** June 23, 2026 **Revised:** July 20, 2026 
+
+2 / 31 
+
+# **Abstract** 
+
+# BACKGROUND 
+
+Colorectal cancer (CRC) remains a major cause of cancer-related morbidity and mortality. _Faecalibacterium prausnitzii_ (FP) is a major butyrate-producing intestinal bacterium, and sodium butyrate (NaB) has recognized epigenetic and antitumor effects. However, whether FP extract and NaB exert comparable effects on CRC cells and whether these effects are associated with histone deacetylase activity and phosphoinositide 3-kinase (PI3K)/protein kinase B (AKT) signaling remain unclear. We hypothesized that both treatments suppress CRC growth and promote apoptosis through histone deacetylase-associated molecular changes. 
+
+# AIM 
+
+To determine the antitumor effects of FP extract and NaB and their associated molecular changes. 
+
+# METHODS 
+
+Six CRC cell lines and two normal colorectal cell lines were treated with FP extract or NaB. Cell viability, apoptosis, and apoptosis-related and PI3K/AKT proteins were assessed. SW480 cells were used for detailed analyses with inhibitor of trichostatin A-1. Eighteen nude mice were allocated to control, FP, or FP plus inhibitor groups. Student’s _t_ test or one-way analysis of variance was used. 
+
+# RESULTS 
+
+Both treatments reduced viability and increased apoptosis in all six CRC cell lines, without significant effects in normal colorectal cells. In SW480 cells, apoptosis was 5.28% ± 0.78% in controls, 37.94% ± 2.49% after FP extract, and 47.15% ± 0.94% after NaB treatment ( _P_ < 0.05). Both treatments increased cleaved caspase-3 and B-cell lymphoma 2-associated X protein and decreased B-cell lymphoma 2, PI3K, and phosphorylated AKT ( _P_ < 0.05); inhibitor of trichostatin A-1 partially reversed these changes. In mice, FP 
+
+3 / 31 
+
+reduced final tumor volume (2.37 ± 0.15 mm<sup>3</sup> _vs_ 0.43 ± 0.05 mm<sup>3</sup> ) and weight (1.13 ± 0.13 _vs P_ g 0.25 ± 0.04 g; < 0.05), whereas inhibitor treatment attenuated these effects. 
+
+# CONCLUSION 
+
+FP extract and NaB suppress CRC cells, while FP reduces tumor growth in mice through associated epigenetic and signaling changes. 
+
+**Key Words:** Colorectal cancer; _Faecalibacterium prausnitzii_ ; Sodium butyrate; Apoptosis; Histone deacetylase activity; Phosphoinositide 3-kinase/protein kinase B signaling 
+
+Ge Y, Qian L, Jiang W, Zheng L, Wang J, Feng MK, Zhu YM, Wang MJ, Sun SS, Rui J, Xu MQ. Gut microbiota derived butyrate suppresses colorectal cancer via phosphoinositide three kinase and protein kinase B signaling. _World J Gastrointest Oncol_ 2026; 00(0): 123706 
+
+**URL:** https://www.wjgnet.com/1948-5204/full/v/i/123706.htm **DOI:** https://doi.org/10.4251/wjgo.v.i.123706 
+
+**Core Tip:** _Faecalibacterium prausnitzii_ extract and sodium butyrate selectively inhibited proliferation and promoted apoptosis in six colorectal cancer cell lines without significantly affecting normal colorectal cells. _Faecalibacterium prausnitzii_ also reduced tumor growth in mice. Inhibitor of trichostatin A-1 partially reversed these effects, linking the observed responses to histone deacetylase activity and phosphoinositide 3- kinase/protein kinase B-related signaling changes. However, the findings remain associative and do not establish a direct causal pathway. 
+
+# **<u>INTRODUCTION</u>** 
+
+Colorectal cancer (CRC) is one of the most prevalent and lethal malignancies worldwide. According to global cancer statistics, CRC is the third most commonly diagnosed cancer and the second leading cause of cancer-related deaths. The incidence 
+
+4 / 31 
+
+of CRC varies significantly across different countries and regions. Developed nations, such as the United States, Europe, and Australia, have higher incidence rates, which are closely linked to dietary patterns, lifestyle choices, and higher screening rates. In contrast, the incidence is lower in developing countries, including those in Asia and Africa. However, as economic development, lifestyle changes, and population aging progress, the incidence of CRC is rising in these regions[1-4]. 
+
+In China, the incidence of CRC has steadily increased in recent years, particularly in urban areas, with a noticeable trend toward younger age groups. According to the Chinese Cancer Registry Annual Report, CRC has become one of the most common malignancies in terms of both incidence and mortality. The age-standardized incidence rate of CRC in China is 20.83 per 100000, which is significantly higher than it was two decades ago. Factors influencing the epidemiological characteristics of CRC include dietary habits (high-fat, high-protein, low-fiber diets), lack of physical activity, smoking, alcohol consumption, and genetic predisposition[5,6]. 
+
+The human gut microbiota refers to the microbial community residing in the intestines, primarily consisting of bacteria, with additional fungi and viruses. The gut microbiota exists in a mutually beneficial symbiotic relationship with the human body, contributing to various physiological functions such as food digestion, vitamin synthesis, immune regulation, and intestinal barrier protection. The metabolites of the gut microbiota, particularly short-chain fatty acids (SCFAs) such as acetate, propionate, and butyrate, play a crucial role in maintaining intestinal health. SCFAs not only promote the proliferation and repair of intestinal epithelial cells but also inhibit the growth of harmful bacteria, prevent intestinal inflammation, and influence systemic immunity and metabolism through the bloodstream[7-9]. Recent studies have revealed that during the progression of CRC, plasma oleic acid is significantly enriched and promotes tumor growth by binding to the enolase 1 receptor and activating the phosphoinositide 3-kinase (PI3K)/protein kinase B (AKT) signaling pathway. In contrast, deoxycholic acid is markedly reduced; it exerts an inhibitory effect on tumor growth by binding to the fragile X messenger ribonucleoprotein 1 receptor and 
+
+5 / 31 
+
+suppressing the mitogen-activated protein kinase signaling pathway. Furthermore, a diagnostic panel consisting of 17 plasma metabolites has been established, which can accurately distinguish CRC patients, adenoma patients, and healthy controls[10]. 
+
+Dysbiosis of the gut microbiota is closely associated with the development of various diseases, including CRC. Certain pathogenic bacteria, such as _Fusobacterium nucleatum_ and the enterotoxigenic _Bacteroides fragilis_ , induce intestinal inflammation by secreting toxins, leading to mutations in intestinal epithelial cells and promoting carcinogenesis. Furthermore, gut microbiota metabolites, including excess bile acids and aromatic amino acids, may trigger oxidative stress, damage DNA, and increase the risk of carcinogenesis[11-13]. 
+
+Probiotics and microbiota-derived metabolites are increasingly investigated as experimental approaches for CRC prevention and treatment. In this study, _Faecalibacterium prausnitzii_ (FP) was selected because it is a major butyrate-producing member of the healthy intestinal microbiota. Previous studies have associated FP with intestinal homeostasis and immune regulation, while experimental evidence suggests that selected strains or preparations may suppress CRC-cell proliferation[14,15]. 
+
+Although the anti-cancer properties of butyrate and the potential benefits of FP are increasingly recognized, the precise mechanisms remain incompletely defined. The present study integrated _in vitro_ and _in vivo_ models to evaluate the antitumor effects of FP extract and sodium butyrate (NaB) and used the histone deacetylase activator inhibitor of trichostatin A-1 (ITSA-1), to explore whether histone deacetylase-associated responses coincided with changes in PI3K/AKT signaling. Because pathway-specific interventions and direct butyrate quantification were not included, the study was designed to identify associations rather than establish a definitive causal pathway. 
+
+# **<u>MATERIALS AND METHODS</u>** 
+
+# **_Bacterial strains and extract preparation_** 
+
+The FP strain (Mingzhoubio, Zhejiang, China) was incubated under anaerobic conditions (Microbiological Workstation, Shanghai, China) at 37 °C. The cell suspension 
+
+6 / 31 
+
+was centrifuged, washed twice, and resuspended in cold phosphate buffered saline (PBS). The cells were subjected to sonication using a sonicator (Shanghai Shengxi Ultrasonic Instrument Co., Ltd., Shanghai, China), followed by centrifugation at 12000 × _g_ for 20 minutes. The supernatant, containing the FP extract, was collected. The total protein concentration of the extract was determined using a bicinchoninic acid protein assay kit (Beyotime, China). The extract was stored at -70 °C until used for further analysis. 
+
+# **_Cell culture and grouping_** 
+
+Mammalian normal colorectal cell lines (FHC, NCM460) and CRC cell lines (CT26, MC38, HT-29, HCT-116, HCT-8, and SW480) were purchased from the Cell Bank of the Chinese Academy of Sciences (Shanghai, China). All cell lines were authenticated using short tandem repeat profiling by the cell bank. The cells were cultured in Dulbecco’s Modified Eagle’s Medium (BI, Kibbutz Beit Haemek Israel), Roswell Park Memorial Institute Medium 1640 (BI), or Dulbecco’s Modified Eagle’s Medium/F12 (SigmaAldrich, St. Louis, MO, United States) supplemented with 100 mL/L fetal bovine serum and incubated at 37 °C in an atmosphere containing 50 mL/L CO2. 
+
+FP extract and NaB were evaluated as separate experimental treatments rather than as an experimentally verified producer-metabolite pair. The following groups were established: (1) FP experiment: Untreated group and FP group (FP extract at a final total-protein concentration of 50 μg/mL, selected from preliminary dose-response experiments); (2) NaB experiment: Untreated group and NaB group (2 mmol/L; Beyotime, Shanghai, China); and (3) ITSA-1 experiment: Untreated SW480 cells, FPtreated SW480 cells, and FP plus ITSA-1-treated SW480 cells (ITSA-1, 50 μM; MedChemExpress, Shanghai, China). Butyrate concentrations in the FP preparation were not measured; therefore, the effects of FP extract cannot be attributed specifically to butyrate. 
+
+# **_Cell counting kit-8 assay_** 
+
+7 / 31 
+
+Cell viability was assessed using the cell counting kit-8 assay. Cells were seeded in 96well plates at a density of approximately 5 × 10<sup>3</sup> cells/well and incubated at 37 °C with 5% CO2 for 24 hours to allow attachment. Subsequently, different concentrations of the test compounds or solvent controls were added to each well, and the cells were cultured for an additional 48 hours to assess cell proliferation or toxicity. After treatment, 10 μL of cell counting kit-8 reagent were added to each well and the mixture was incubated for 2 hours. Once the reaction produced the orange-colored formazan dye, absorbance was measured at 450 nm using a microplate reader. The effect of different treatments on cell proliferation was evaluated by comparing the optical density values to that of the control group, and cell viability was calculated to reflect the cytotoxicity of the compounds. 
+
+# **_Flow cytometry_** 
+
+Cells were seeded in 6-well plates at 2 × 10<sup>5</sup> cells per well and cultured to approximately 80% confluence. They were then treated according to the experimental grouping described above. After treatment, cells were collected, washed twice with phosphate-buffered saline, and resuspended in binding buffer. Annexin V-fluorescein isothiocyanate (5 μL) and propidium iodide (5 μL) were added according to the manufacturer’s instructions (Beyotime, China), and the samples were incubated for 1520 minutes at room temperature in the dark. Fluorescence was measured using a BD FACS-Canto II flow cytometer (BD Biosciences, United States) equipped with a 488-nm laser. Early and late apoptotic populations were identified from the Annexin V/propidium iodide plots, and the total apoptotic fraction was calculated using FlowJo version 10.0. Three independent experiments were performed for each condition. 
+
+# **_Western blot_** 
+
+Following the indicated treatments, total protein was extracted from cultured cells or tumor tissues using radioimmunoprecipitation assay buffer. Protein concentrations were determined, and equal amounts of protein (20-50 μg/lane) were separated by 
+
+8 / 31 
+
+sodium dodecyl sulfate-polyacrylamide gel electrophoresis and transferred to polyvinylidene difluoride membranes. Membranes were blocked with 50 g/L non-fat milk and incubated overnight at 4 °C with primary antibodies against cleaved caspase3, B-cell lymphoma 2 (BCL2)-associated X protein (BAX), BCL-2, PI3K, AKT, phosphorylated AKT, and β-actin (1:1000; Cell Signaling Technology, Danvers, MA, United States). After washing with Tris-buffered saline containing Tween-20, membranes were incubated with horseradish peroxidase-conjugated secondary antibodies for 1 hour at room temperature. Protein bands were visualized using an enhanced chemiluminescence substrate, captured with a chemiluminescence imaging system, and quantified relative to β-actin or total AKT, as appropriate. The experiments were independently repeated three times, and quantitative data are presented as the mean ± SE. 
+
+# **_Tumor models_** 
+
+Nude mice (Qinglongshan, Nanjing, China) were used for tumorigenesis experiments with MC38 cells. First, the MC38 murine CRC cell line was cultured to the logarithmic phase, collected, and adjusted to a cell density of 1 × 10<sup>7</sup> cells/mL. Cells were then washed with cold PBS, and the culture medium was removed by centrifugation. Resuspend the cells in PBS and subcutaneously inject cells containing 1 × 10<sup>6</sup> cells in 100 μL phosphate-buffered saline into the subcutaneous tissue on the dorsal surface of the right forelimb of each nude mouse. Animal health and behavior were monitored daily throughout the study period. Tumor dimensions were measured twice weekly using digital calipers, and volumes were calculated as (length × width<sup>2</sup> ) × 0.5. Humane endpoints were pre-established and included the following criteria: (1) Tumor volume exceeding 2000 mm<sup>3</sup> ; (2) Tumor ulceration or infection; (3) Significant body weight loss (> 20%); (4) Evident signs of pain or distress; or (5) Impaired ability to access food or water. No animals met these humane endpoints during the course of the study. Following the procedure, euthanasia was performed by administration of an overdose of pentobarbital sodium (Shanghai Jixiang Biotechnology Co., Ltd, Shanghai, China, 150 
+
+9 / 31 
+
+mg/kg, i.p.). Death was confirmed by absence of heartbeat and respiration, and cervical dislocation was applied as a secondary measure to ensure death. 
+
+To evaluate the _in vivo_ effect of FP, 18 mice were allocated by body weight to three groups _(n_ = 6 per group): Control group (MC38 + PBS by oral gavage + PBS by intraperitoneal injection for 14 consecutive day), FP + PBS group (MC38 + FP by oral gavage + PBS by intraperitoneal injection), and FP + ITSA-1 group [MC38 + FP by oral gavage + ITSA-1 by intraperitoneal injection (0.5 mg/kg every 2 days)]. No NaB-only animal group was included; therefore, the animal experiment evaluated the _in vivo_ effect of FP but not that of NaB. The ITSA-1 regimen was selected based on the manufacturer’s recommendation and preliminary laboratory observations[16]. ITSA-1 was dissolved initially in a minimal volume of dimethyl sulfoxide and diluted with PBS; the final dimethyl sulfoxide concentration was ≤ 1 mL/L. Tumor measurements were performed by an investigator blinded to group allocation. 
+
+# **_Immunohistochemistry_** 
+
+Transplanted tumor tissues were embedded in paraffin, dewaxed, hydrated with xylene and graded alcohol solutions, and washed for 3 minutes with PBS. A primary antibody against BAX (1:1000, Abcam, Waltham, MA, United States) was added, and the tumor tissues were refrigerated overnight. Secondary antibody was added, and the tumor tissues were incubated at room temperature for 30 minutes. Fresh diaminobenzidine and haematoxylin solution were added for staining. After dehydration, photographs were taken under a microscope at 400 ×. 
+
+# **_Statistical analysis_** 
+
+Statistical analysis was performed using GraphPad Prism version 6.0 software (San _n_ Diego, CA, United States). The data are presented as the mean ± SE. The sample size ( ) represents the number of independent biological replicates (mice) per group. To assess differences between groups, we applied either Student’s _t_ -test or one-way analysis of variance depending on the nature of the data. A _P_ value < 0.05 was considered to 
+
+10 / 31 
+
+indicate statistical significance, suggesting a meaningful difference between the groups under comparison. All statistical tests were conducted with appropriate assumptions and methods to ensure the robustness and accuracy of the results. 
+
+# **<u>RESULTS</u>** 
+
+# **_Effects of FP and NaB on cell lines_** 
+
+FP and NaB (2 mmol/L) significantly reduced the proliferation of CT26, MC38, HT29, HCT-116, HCT-8, and SW480 cells ( _P_ < 0.05), whereas neither treatment significantly affected FHC or NCM460 cells (Figure 1). Flow cytometry showed increased apoptosis in all six CRC cell lines after FP or NaB treatment ( _P_ < 0.05), with no significant change in the two normal colorectal cell lines (Figures 2 and 3). SW480 cells were selected for subsequent mechanistic experiments because this human CRC cell line showed clear and reproducible responses to both FP and NaB in the screening assays and was suitable for the planned molecular analyses. 
+
+# **_Effects of FP on apoptotic markers_** 
+
+FP significantly increased the expression of cleaved caspase-3 and BAX and significantly decreased the levels of BCL-2 ( _P_ < 0.05) (Figure 4). 
+
+# **_Effects of NaB on apoptotic markers and pathways_** 
+
+NaB significantly increased the expression of cleaved caspase-3 and BAX while markedly reducing the levels of BCL-2 ( _P_ < 0.05) (Figure 5). 
+
+# **_Effects of ITSA-1 on FP-associated cellular responses_** 
+
+The addition of the histone deacetylase activator ITSA-1 partially reversed the FPassociated changes in cell proliferation, apoptosis, apoptosis-related proteins, PI3K, and phosphorylated AKT ( _P_ < 0.05) (Figure 6). These findings indicate an association with histone deacetylase activity but do not establish PI3K/AKT as a direct molecular target. 
+
+11 / 31 
+
+# **_Effects of FP on tumorigenesis in vivo_** 
+
+FP significantly reduced tumor volume and tumor weight, whereas ITSA-1 attenuated these effects ( _P_ < 0.05). Tumors from FP-treated mice showed increased cleaved caspase-3 and BAX expression and decreased BCL-2, PI3K, and phosphorylated AKT expression; ITSA-1 partially reversed these changes. Immunohistochemistry supported the BAX findings (Figure 7). Because no NaB-only group was included, these results support an _in vivo_ antitumor effect of FP under the tested conditions but do not demonstrate an _in vivo_ effect of NaB. 
+
+# **<u>DISCUSSION</u>** 
+
+In this study, FP extract and NaB inhibited proliferation and promoted apoptosis across six CRC cell lines without significantly affecting the two normal colorectal cell lines examined. In SW480 cells, these responses were accompanied by increased cleaved caspase-3 and BAX, decreased BCL-2, and reduced PI3K and phosphorylated AKT expression. ITSA-1 partially reversed these changes. In the animal experiment, FP reduced tumor volume and tumor weight, whereas ITSA-1 attenuated these effects. Collectively, the findings show coordinated changes in apoptosis-related proteins, histone deacetylase-associated responses, and PI3K/AKT signaling proteins; however, they do not establish PI3K/AKT as a direct target or causal mediator. 
+
+A strength of this study is the use of multiple CRC and normal colorectal cell lines together with an _in vivo_ FP treatment model. The pharmacological reversal observed with ITSA-1 suggests that histone deacetylase activity may contribute to the observed responses. Nevertheless, ITSA-1 is not a PI3K/AKT-specific intervention, and changes in PI3K and phosphorylated AKT expression remain correlative. Direct pathwayspecific inhibitors, agonists, or genetic interventions are required to determine whether PI3K/AKT signaling is necessary or sufficient for the antitumor responses. 
+
+Dysbiosis of the gut microbiota is closely associated with the development of various diseases, including inflammatory bowel disease, diabetes, and metabolic syndrome, and it is also considered to be one of the etiological factors in CRC[17-22]. The gut 
+
+12 / 31 
+
+microbiota plays a crucial role in maintaining intestinal immune homeostasis, intestinal barrier integrity, and systemic metabolism[23,24]. In recent years, increasing attention has been focused on the interactions between the gut microbiota and host health. The metabolites produced by gut microbes, such as SCFAs, aromatic amino acids, and bile acids, are of particular interest. These metabolites influence the onset and progression of diseases through their interactions with the host’s immune and metabolic systems[2528]. 
+
+FP is a major butyrate-producing member of the intestinal microbiota and has been associated with intestinal homeostasis and anti-inflammatory effects. Previous studies have also reported that FP can suppress proliferation in CRC cell models[29-33]. These observations provided the biological rationale for evaluating FP extract in the present study. 
+
+NaB has immunomodulatory and anti-proliferative properties and can influence apoptosis and epigenetic regulation[34-37]. In the present study, NaB suppressed CRC cell growth and increased apoptosis _in vitro_ . However, because butyrate production by the FP preparation was not directly quantified, the relationship between the cellular effects of FP and NaB remains inferential rather than experimentally demonstrated. 
+
+The initial screening across multiple CRC and normal colorectal cell lines showed that the anti-proliferative and pro-apoptotic responses were selective for the CRC cell lines examined. SW480 cells were subsequently used for molecular analyses because they showed clear and reproducible responses to both treatments. The nude mouse experiment demonstrated that FP, but not NaB, was evaluated _in vivo_ and reduced both tumor volume and tumor weight. ITSA-1 attenuated the FP-associated effects. Accordingly, the animal findings support an _in vivo_ effect of FP but should not be interpreted as direct evidence of an _in vivo_ antitumor effect of NaB[38]. 
+
+Caspase-3 is a key executioner of apoptosis, whereas BAX and BCL-2 regulate mitochondrial apoptotic signaling[39,40]. FP and NaB increased cleaved caspase-3 and BAX expression and decreased BCL-2 expression in CRC cells, consistent with 
+
+13 / 31 
+
+enhanced apoptotic signaling. These findings support the observed changes in apoptosis but do not, by themselves, establish clinical efficacy. 
+
+The PI3K/AKT signaling pathway regulates tumor-cell proliferation, survival, and apoptosis[41-43]. In the present study, FP and NaB were associated with reduced PI3K and phosphorylated AKT expression, and ITSA-1 partially reversed these molecular changes. The observed downregulation may therefore be related to altered histone deacetylase activity, but it remains unclear whether PI3K/AKT is directly targeted or changes secondarily to broader epigenetic effects. This uncertainty is particularly relevant because no PI3K- or AKT-specific inhibitor, agonist, or genetic intervention was included. Our findings also differ from those of Xu _et al_ [44], who reported that intratumoral microbiome-derived butyrate promoted chemoresistance through PI3K/AKT activation. Differences in butyrate concentration, exposure duration, microbial source, cell context, and the tumor microenvironment may contribute to the divergent observations. Future experiments should combine direct butyrate quantification with pathway-specific interventions to determine causality. In addition, although no visible toxicity or abnormal behavior was observed at the ITSA-1 dose used in this study, its toxicity profile in mice has not been established and should be assessed systematically. 
+
+In summary, the present cellular and animal data provide preliminary evidence that FP and NaB can influence CRC-cell proliferation, apoptosis, and proteins associated with PI3K/AKT signaling. The animal experiment specifically supports an antitumor effect of FP under the tested conditions. These findings warrant further mechanistic studies incorporating butyrate quantification, NaB-only animal groups, pathwayspecific interventions, and formal toxicological assessment before any clinical or preventive application can be considered. 
+
+# **<u>CONCLUSION</u>** 
+
+FP extract and NaB inhibited CRC cell proliferation and promoted apoptosis _in vitro_ . FP also reduced tumor growth _in vivo_ . These findings indicate that histone deacetylase- 
+
+14 / 31 
+
+associated responses and PI3K/AKT-related molecular changes may contribute to the observed anti-tumor activity. Further mechanistic and translational studies are required. 
+
+# **REFERENCES** 
+
+1 **Patel SG** , Karlitz JJ, Yen T, Lieu CH, Boland CR. The rising tide of early-onset colorectal cancer: a comprehensive review of epidemiology, clinical features, biology, risk factors, prevention, and early detection. _Lancet Gastroenterol Hepatol_ 2022; **7** : 262-274 [PMID: 35090605 DOI: 10.1016/S2468-1253(21)00426-X] 
+
+2 **Santucci C** , Boffetta P, Levi F, La Vecchia C, Negri E, Malvezzi M. Colorectal Cancer Mortality in Young Adults Is Rising in the United States, Canada, United Kingdom, and Australia but Not in Europe and Asia. _Gastroenterology_ 2021; **160** : 1860-1862.e2 [PMID: 33417934 DOI: 10.1053/j.gastro.2020.12.070] 
+
+3 **Voigtländer S** , Hakimhashemi A, Grundmann N, Meyer M, Müller-Nordhorn J. Comparison of trends in early-onset colorectal cancer in North America and Europe. _Lancet Gastroenterol Hepatol_ 2022; **7** : 505-506 [PMID: 35550050 DOI: 10.1016/S24681253(22)00094-2] 
+
+4 **Thanikachalam K** , Khan G. Colorectal Cancer and Nutrition. _Nutrients_ 2019; **11** : 164 [PMID: 30646512 DOI: 10.3390/nu11010164] 
+
+5 **Cao W** , Chen HD, Yu YW, Li N, Chen WQ. Changing profiles of cancer burden worldwide and in China: a secondary analysis of the global cancer statistics 2020. _Chin Med J (Engl)_ 2021; **134** : 783-791 [PMID: 33734139 DOI: 10.1097/CM9.0000000000001474] 
+
+6 **Xia C** , Dong X, Li H, Cao M, Sun D, He S, Yang F, Yan X, Zhang S, Li N, Chen W. Cancer statistics in China and United States, 2022: profiles, trends, and determinants. _Chin Med J (Engl)_ 2022; **135** : 584-590 [PMID: 35143424 DOI: 10.1097/CM9.0000000000002108] 
+
+7 **Huang J** , Wang X, Zhang J, Li Q, Zhang P, Wu C, Jia Y, Su H, Sun X. Fecal microbiota transplantation alleviates food allergy in neonatal mice via the PD-1/PD-L1 pathway 
+
+15 / 31 
+
+and change of the microbiota composition. _World Allergy Organ J_ 2024; **17** : 100969 [PMID: 39403173 DOI: 10.1016/j.waojou.2024.100969] 
+
+8 **Peng D** , Wang Y, Yao Y, Yang Z, Wu S, Zeng K, Hu X, Zhao Y. Long-chain polyunsaturated fatty acids influence colorectal cancer progression via the interactions between the intestinal microflora and the macrophages. _Mol Cell Biochem_ 2024; **479** : 2895-2906 [PMID: 38217838 DOI: 10.1007/s11010-023-04904-y] 
+
+9 **Zhou B** , Yuan Y, Zhang S, Guo C, Li X, Li G, Xiong W, Zeng Z. Intestinal Flora and Disease Mutually Shape the Regional Immune System in the Intestinal Tract. _Front Immunol_ 2020; **11** : 575 [PMID: 32318067 DOI: 10.3389/fimmu.2020.00575] 
+
+10 **Cheng X** , Zhao W, Ren D, Xia X, Lu S, Chen D, Wang X, Li Q, Lu Q, Gu Y, Bian X, Yu P, Dong W. RNA transcription assisted universal CRISPR/Cas12a system for programmable analysis of multiple colorectal cancer-associated microRNAs. _Talanta_ 2025; **282** : 126960 [PMID: 39362038 DOI: 10.1016/j.talanta.2024.126960] 
+
+11 **Alon-Maimon T** , Mandelboim O, Bachrach G. Fusobacterium nucleatum and cancer. _Periodontol 2000_ 2022; **89** : 166-180 [PMID: 35244982 DOI: 10.1111/prd.12426] 
+
+12 **Quaglio AEV** , Grillo TG, De Oliveira ECS, Di Stasi LC, Sassaki LY. Gut microbiota, inflammatory bowel disease and colorectal cancer. _World J Gastroenterol_ 2022; **28** : 40534060 [PMID: 36157114 DOI: 10.3748/wjg.v28.i30.4053] 
+
+13 **Yang Y** , Weng W, Peng J, Hong L, Yang L, Toiyama Y, Gao R, Liu M, Yin M, Pan C, Li H, Guo B, Zhu Q, Wei Q, Moyer MP, Wang P, Cai S, Goel A, Qin H, Ma Y. Fusobacterium nucleatum Increases Proliferation of Colorectal Cancer Cells and Tumor Development in Mice by Activating Toll-Like Receptor 4 Signaling to Nuclear FactorκB, and Up-regulating Expression of MicroRNA-21. _Gastroenterology_ 2017; **152** : 851866.e24 [PMID: 27876571 DOI: 10.1053/j.gastro.2016.11.018] 
+
+14 **Gao Y** , Xu P, Sun D, Jiang Y, Lin XL, Han T, Yu J, Sheng C, Chen H, Hong J, Chen Y, Xiao XY, Fang JY. Faecalibacterium prausnitzii Abrogates Intestinal Toxicity and Promotes Tumor Immunity to Increase the Efficacy of Dual CTLA4 and PD-1 Checkpoint Blockade. _Cancer Res_ 2023; **83** : 3710-3725 [PMID: 37602831 DOI: 10.1158/0008-5472.CAN-23-0605] 
+
+16 / 31 
+
+15 **Mohebali N** , Weigel M, Hain T, Sütel M, Bull J, Kreikemeyer B, Breitrück A. Faecalibacterium prausnitzii, Bacteroides faecis and Roseburia intestinalis attenuate clinical symptoms of experimental colitis by regulating Treg/Th17 cell balance and intestinal barrier integrity. _Biomed Pharmacother_ 2023; **167** : 115568 [PMID: 37793274 DOI: 10.1016/j.biopha.2023.115568] 
+
+16 **Zhang C** , Wei H, Zhang Q, Zhan H, Lu Y, Li Y, Li B, Huang W, Nian F, Liu R, Hu C, Chen J. The Histone Deacetylase Activator ITSA-1 Improves the Prognosis of Cardiac Arrest Rats by Alleviating Systemic Inflammatory Responses Following Cardiopulmonary Resuscitation. _Mediators Inflamm_ 2025; **2025** : 8156593 [PMID: 40151316 DOI: 10.1155/mi/8156593] 
+
+17 **Lavelle A** , Sokol H. Gut microbiota-derived metabolites as key actors in inflammatory bowel disease. _Nat Rev Gastroenterol Hepatol_ 2020; **17** : 223-237 [PMID: 32076145 DOI: 10.1038/s41575-019-0258-z] 
+
+18 **Patterson E** , Ryan PM, Cryan JF, Dinan TG, Ross RP, Fitzgerald GF, Stanton C. Gut microbiota, obesity and diabetes. _Postgrad Med J_ 2016; **92** : 286-300 [PMID: 26912499 DOI: 10.1136/postgradmedj-2015-133285] 
+
+19 **Song X** , Wang W, Liu L, Zhao Z, Shen X, Zhou L, Zhang Y, Peng D, Nian S. Poria cocos Attenuated DSS-Induced Ulcerative Colitis via NF-κB Signaling Pathway and Regulating Gut Microbiota. _Molecules_ 2024; **29** : 2154 [PMID: 38731645 DOI: 10.3390/molecules29092154] 
+
+20 **Tilg H** , Adolph TE, Gerner RR, Moschen AR. The Intestinal Microbiota in Colorectal Cancer. _Cancer Cell_ 2018; **33** : 954-964 [PMID: 29657127 DOI: 10.1016/j.ccell.2018.03.004] 
+
+21 **Wang PX** , Deng XR, Zhang CH, Yuan HJ. Gut microbiota and metabolic syndrome. _Chin Med J (Engl)_ 2020; **133** : 808-816 [PMID: 32106124 DOI: 10.1097/CM9.0000000000000696] 
+
+22 **Zeng SL** , Li SZ, Xiao PT, Cai YY, Chu C, Chen BZ, Li P, Li J, Liu EH. Citrus polymethoxyflavones attenuate metabolic syndrome by regulating gut microbiome and amino acid metabolism. _Sci Adv_ 2020; **6** : eaax6208 [PMID: 31922003 DOI: 10.1126/sciadv.aax6208] 
+
+17 / 31 
+
+23 **Kayama H** , Okumura R, Takeda K. Interaction Between the Microbiota, Epithelia, and Immune Cells in the Intestine. _Annu Rev Immunol_ 2020; **38** : 23-48 [PMID: 32340570 DOI: 10.1146/annurev-immunol-070119-115104] 
+
+24 **Wang J** , Zhu N, Su X, Gao Y, Yang R. Gut-Microbiota-Derived Metabolites Maintain Gut and Systemic Immune Homeostasis. _Cells_ 2023; **12** : 793 [PMID: 36899929 DOI: 10.3390/cells12050793] 
+
+25 **Cai J** , Sun L, Gonzalez FJ. Gut microbiota-derived bile acids in intestinal immunity, inflammation, and tumorigenesis. _Cell Host Microbe_ 2022; **30** : 289-300 [PMID: 35271802 DOI: 10.1016/j.chom.2022.02.004] 
+
+26 **Coker OO** , Liu C, Wu WKK, Wong SH, Jia W, Sung JJY, Yu J. Altered gut metabolites and microbiota interactions are implicated in colorectal carcinogenesis and can be non-invasive diagnostic biomarkers. _Microbiome_ 2022; **10** : 35 [PMID: 35189961 DOI: 10.1186/s40168-021-01208-5] 
+
+27 **Dang AT** , Marsland BJ. Microbes, metabolites, and the gut-lung axis. _Mucosal Immunol_ 2019; **12** : 843-850 [PMID: 30976087 DOI: 10.1038/s41385-019-0160-6] 
+
+28 **Liu Y** , Hou Y, Wang G, Zheng X, Hao H. Gut Microbial Metabolites of Aromatic Amino Acids as Signals in Host-Microbe Interplay. _Trends Endocrinol Metab_ 2020; **31** : 818-834 [PMID: 32284282 DOI: 10.1016/j.tem.2020.02.012] 
+
+29 **Dikeocha IJ** , Al-Kabsi AM, Chiu HT, Alshawsh MA. Faecalibacterium prausnitzii Ameliorates Colorectal Tumorigenesis and Suppresses Proliferation of HCT116 Colorectal Cancer Cells. _Biomedicines_ 2022; **10** : 1128 [PMID: 35625865 DOI: 10.3390/biomedicines10051128] 
+
+30 **Hu W** , Gao W, Liu Z, Fang Z, Wang H, Zhao J, Zhang H, Lu W, Chen W. Specific Strains of Faecalibacterium prausnitzii Ameliorate Nonalcoholic Fatty Liver Disease in Mice in Association with Gut Microbiota Regulation. _Nutrients_ 2022; **14** : 2945 [PMID: 35889903 DOI: 10.3390/nu14142945] 
+
+31 **Leylabadlo HE** , Ghotaslou R, Feizabadi MM, Farajnia S, Moaddab SY, Ganbarov K, Khodadadi E, Tanomand A, Sheykhsaran E, Yousefi B, Kafil HS. The critical role of 
+
+18 / 31 
+
+Faecalibacterium prausnitzii in human health: An overview. _Microb Pathog_ 2020; **149** : 104344 [PMID: 32534182 DOI: 10.1016/j.micpath.2020.104344] 
+
+32 **Lopez-Siles M** , Duncan SH, Garcia-Gil LJ, Martinez-Medina M. Faecalibacterium prausnitzii: from microbiology to diagnostics and prognostics. _ISME J_ 2017; **11** : 841-852 [PMID: 28045459 DOI: 10.1038/ismej.2016.176] 
+
+33 **Moon J** , Lee AR, Kim H, Jhun J, Lee SY, Choi JW, Jeong Y, Park MS, Ji GE, Cho ML, Park SH. Faecalibacterium prausnitzii alleviates inflammatory arthritis and regulates IL-17 production, short chain fatty acids, and the intestinal microbial flora in experimental mouse model for rheumatoid arthritis. _Arthritis Res Ther_ 2023; **25** : 130 [PMID: 37496081 DOI: 10.1186/s13075-023-03118-3] 
+
+34 **Sun J** , Chen J, Xie Q, Sun M, Zhang W, Wang H, Liu N, Wang Q, Wang M. Sodium butyrate alleviates R97-116 peptide-induced myasthenia gravis in mice by improving the gut microbiota and modulating immune response. _J Inflamm (Lond)_ 2023; **20** : 37 [PMID: 37924056 DOI: 10.1186/s12950-023-00363-w] 
+
+35 **Yin B** , Liu H, Tan B, Dong X, Chi S, Yang Q, Zhang S. MHC II-PI(3)K/Akt/mTOR Signaling Pathway Regulates Intestinal Immune Response Induced by Soy Glycinin in Hybrid Grouper: Protective Effects of Sodium Butyrate. _Front Immunol_ 2020; **11** : 615980 [PMID: 33537033 DOI: 10.3389/fimmu.2020.615980] 
+
+36 **Kushwaha V** , Rai P, Varshney S, Gupta S, Khandelwal N, Kumar D, Nilkanth Gaikwad A. Sodium butyrate reduces endoplasmic reticulum stress by modulating CHOP and empowers favorable anti-inflammatory adipose tissue immune-metabolism in HFD fed mice model of obesity. _Food Chem (Oxf)_ 2022; **4** : 100079 [PMID: 35415672 DOI: 10.1016/j.fochms.2022.100079] 
+
+37 **Wen S** , He L, Zhong Z, Zhao R, Weng S, Mi H, Liu F. Stigmasterol Restores the Balance of Treg/Th17 Cells by Activating the Butyrate-PPARγ Axis in Colitis. _Front Immunol_ 2021; **12** : 741934 [PMID: 34691046 DOI: 10.3389/fimmu.2021.741934] 
+
+38 **Guo J** , Meng F, Hu R, Chen L, Chang J, Zhao K, Ren H, Liu Z, Hu P, Wang G, Tai J. Inhibition of the NF-κB/HIF-1α signaling pathway in colorectal cancer by tyrosol: a gut 
+
+19 / 31 
+
+microbiota-derived metabolite. _J Immunother Cancer_ 2024; **12** : e008831 [PMID: 39343509 DOI: 10.1136/jitc-2024-008831] 
+
+39 **Gu Q** , Jiao S, Duan K, Wang YX, Petralia RS, Li Z. The BAD-BAX-Caspase-3 Cascade Modulates Synaptic Vesicle Pools via Autophagy. _J Neurosci_ 2021; **41** : 1174-1190 [PMID: 33303681 DOI: 10.1523/JNEUROSCI.0969-20.2020] 
+
+40 **Wang K** , Liu H, Sun W, Guo J, Jiang Z, Xu S, Miao Z. Eucalyptol alleviates avermectin exposure-induced apoptosis and necroptosis of grass carp hepatocytes by regulating ROS/NLRP3 axis. _Aquat Toxicol_ 2023; **264** : 106739 [PMID: 37918148 DOI: 10.1016/j.aquatox.2023.106739] 
+
+41 **He Y** , Sun MM, Zhang GG, Yang J, Chen KS, Xu WW, Li B. Targeting PI3K/Akt signal transduction for cancer therapy. _Signal Transduct Target Ther_ 2021; **6** : 425 [PMID: 34916492 DOI: 10.1038/s41392-021-00828-5] 
+
+42 **Stefani C** , Miricescu D, Stanescu-Spinu II, Nica RI, Greabu M, Totan AR, Jinga M. Growth Factors, PI3K/AKT/mTOR and MAPK Signaling Pathways in Colorectal Cancer Pathogenesis: Where Are We Now? _Int J Mol Sci_ 2021; **22** : 10260 [PMID: 34638601 DOI: 10.3390/ijms221910260] 
+
+43 **Wang X** , Liu J, Xi S, Pan X, Fang X. Exploring the Mechanism of KLF15 on the Biological Activity and Autophagy of Gastric Cancer Cells Based on PI3K/Akt/Mtor Signaling Pathway. _Comb Chem High Throughput Screen_ 2025; **28** : 1515-1523 [PMID: 38591199 DOI: 10.2174/0113862073255591231213053101] 
+
+44 **Xu L** , Hu B, He J, Fu X, Liu N. Intratumor microbiome-derived butyrate promotes chemo-resistance in colorectal cancer. _Front Pharmacol_ 2024; **15** : 1510851 [PMID: 39881872 DOI: 10.3389/fphar.2024.1510851] 
+
+20 / 31 
+
+# **Footnotes** 
+
+**Institutional animal care and use committee statement:** All procedures involving animals were reviewed and approved by the Institutional Animal Care and Use Committee of The Wuhu Traditional Chinese Medicine Hospital, approval No. YW2025-091. 
+
+**Conflict-of-interest statement:** All the authors report no relevant conflicts of interest for this article. 
+
+**Data sharing statement:** No other data available. 
+
+**ARRIVE guidelines statement:** The authors have read the ARRIVE guidelines, and the manuscript was prepared and revised according to the ARRIVE guidelines. 
+
+**AI contribution statement:** ChatGPT (GPT-5.6, OpenAI) was used solely to assist with English-language polishing, grammatical correction, formatting consistency, and limited structural refinement during manuscript preparation. The AI tool was not used to design the study, generate or analyse research data, perform statistical analyses, interpret the results, formulate the discussion or conclusions, select or verify references, or make scientific decisions. The extent of AI involvement was limited to providing language- and presentation-related suggestions based on text supplied by the authors. All AI-assisted content was manually reviewed, verified, and revised by the authors. The authors take full responsibility for the accuracy, originality, scientific integrity, and final content of the manuscript in accordance with the guidelines of the International Committee of Medical Journal Editors and the Committee on Publication Ethics. 
+
+**Open-Access:** This article is an open access article distributed under the terms and conditions of the <u>Creative Commons Attribution-NonCommercial</u> (CC BY-NC 4.0) 
+
+21 / 31 
+
+license. No commercial re-use. See <u>Permissions.</u> **Published by** Baishideng Publishing Group Inc. 
+
+**Peer review:** Externally peer reviewed. 
+
+**Peer-review model:** Single blind 
+
+**Specialty type:** Oncology 
+
+**Country of origin:** China 
+
+**Peer-review report’s classification** 
+
+**Scientific quality:** Grade B, Grade C 
+
+**Novelty:** Grade B, Grade C 
+
+**Creativity or innovation:** Grade B, Grade B 
+
+**Scientific significance:** Grade C, Grade C 
+
+**P-Reviewer:** Aguiar SJ, PhD, Brazil; Jaiswal V, MD, Italy **S-Editor:** Bai Y **L-Editor:** A **P-** 
+
+# **Editor:** 
+
+
+
+22 / 31 
+
+# **Figures and Tables** 
+
+
+
+**Figure 1 Effects of** **_Faecalibacterium prausnitzii_ and sodium butyrate on cell proliferation rates.**<sup>a</sup> _P_ < 0.05,<sup>b</sup> _P_ < 0.01,<sup>c</sup> _P_ < 0.001 untreated _vs Faecalibacterium prausnitzii_ ;<sup>d</sup> _P_ < 0.05,<sup>e</sup> _P_ < 0.01,<sup>f</sup> _P_ < 0.001 untreated _vs_ sodium butyrate. Data are presented as the mean ± SE of three independent experiments, each with technical _n_ triplicates ( = 3). A and B: Statistical analysis of the proliferation rates of various cell lines treated with _Faecalibacterium prausnitzii_ and sodium butyrate, respectively. FP: . _Faecalibacterium prausnitzii_ 
+
+
+
+23 / 31 
+
+
+
+24 / 31 
+
+
+
+**Figure 2 Effects of** **_Faecalibacterium prausnitzii_ on apoptosis in colorectal cancer and normal colorectal cell lines.**<sup>a</sup> _P_ < 0.01,<sup>b</sup> _P_ < 0.001 untreated _vs Faecalibacterium prausnitzii_ . A-P: Flow cytometry plots; Q-X: Statistical analysis of apoptosis rates in various cell lines treated with _Faecalibacterium prausnitzii_ . FP: _Faecalibacterium prausnitzii_ ; FITC-A: Fluorescein isothiocyanate fluorescence area; PE-A: Phycoerythrin fluorescence area; Q1-LL: Quadrant 1, lower left; Q1-LR: Quadrant 1, lower right. 
+
+25 / 31 
+
+
+
+26 / 31 
+
+
+
+**Figure 3 Effects of sodium butyrate on apoptosis in colorectal cancer and normal colorectal cell lines.**<sup>a</sup> _P_ < 0.01,<sup>b</sup> _P_ < 0.01,<sup>c</sup> _P_ < 0.001 untreated _vs_ sodium butyrate. A-P: Flow cytometry plots; Q-X: Statistical analysis of apoptosis rates in various cell lines treated with sodium butyrate. NaB: Sodium butyrate; FITC-A: Fluorescein isothiocyanate fluorescence area; PE-A: Phycoerythrin fluorescence area; Q2-LL: Quadrant 2, lower left; Q2-LR: Quadrant 1, lower right. 
+
+27 / 31 
+
+
+
+**Figure 4 Effects of** **_Faecalibacterium prausnitzii_ on apoptosis-related protein expression in SW480 cells.**<sup>a</sup> _P_ < 0.001 untreated _vs Faecalibacterium prausnitzii_ . Data in bar graphs are presented as the mean ± SE of three independent experiments ( _n_ = 3). A: Protein diagram; B-D: Statistical chart. FP: _Faecalibacterium prausnitzii_ ; BCL-2: B-cell lymphoma 2. 
+
+28 / 31 
+
+
+
+**Figure 5 Effects of sodium butyrate on apoptosis-related protein expression in SW480 cells.**<sup>a</sup> _P_ < 0.05,<sup>b</sup> _P_ < 0.001 untreated _vs_ sodium butyrate. A: Protein diagram; B-D: Statistical chart. NaB: Sodium butyrate; BCL-2: B-cell lymphoma 2. 
+
+29 / 31 
+
+
+
+**Figure 6 Effects of inhibitor of trichostatin A-1 on** **_Faecalibacterium prausnitzii_ - associated cellular responses in SW480 cells.**<sup>a</sup> _P_ < 0.01,<sup>b</sup> _P_ < 0.001 untreated _vs Faecalibacterium prausnitzii_ (FP);<sup>c</sup> _P_ < 0.05,<sup>d</sup> _P_ < 0.01,<sup>e</sup> _P_ < 0.001 FP _vs_ FP + inhibitor of trichostatin A-1. A: Cell proliferation; B-D: Representative flow cytometry plots; E: Quantification of apoptosis; F: Representative western blot images; G-K: Quantification of apoptosis-related proteins, phosphoinositide 3-kinase, and phosphorylated protein kinase B. FP: _Faecalibacterium prausnitzii_ ; ITSA-1: Inhibitor of trichostatin A-1; PI3K: Phosphoinositide 3-kinase; AKT: Protein kinase B; p-AKT: Phosphorylated protein kinase B; FITC-A: Fluorescein isothiocyanate fluorescence area; PE-A: Phycoerythrin fluorescence area; Q2-LL: Quadrant 2, lower left; Q2-LR: Quadrant 1, lower right. 
+
+30 / 31 
+
+
+
+**Figure 7 Effects of** **_Faecalibacterium prausnitzii_ on tumor growth in the MC38 xenograft mouse model.**<sup>a</sup> _P_ < 0.01,<sup>b</sup> _P_ < 0.001 untreated _vs Faecalibacterium prausnitzii_ (FP);<sup>c</sup> _P_ < 0.05, FP + phosphate-buffered saline _vs_ FP + inhibitor of trichostatin A-1. Data _n_ are presented as the mean ± SE ( = 6 mice per group). A: Excised tumors; B: Representative western blot images; C: Quantification of cleaved caspase-3; D: Tumor volume; E: Tumor weight; F and I: Quantification of  B-cell lymphoma 2-associated X protein, B-cell lymphoma 2, phosphoinositide 3-kinase, and phosphorylated protein kinase B, respectively. FP: _Faecalibacterium prausnitzii_ ; ITSA-1: Inhibitor of trichostatin A- 1; PI3K: Phosphoinositide 3-kinase; AKT: Protein kinase B; PBS: Phosphate-buffered saline; p-AKT: Phosphorylated protein kinase B; BCL-2: B-cell lymphoma 2. 
+
+31 / 31

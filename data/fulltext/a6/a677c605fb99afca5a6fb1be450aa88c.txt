@@ -1,0 +1,477 @@
+**Name of Journal:** _World Journal of Gastrointestinal Oncology_ 
+
+
+
+**Manuscript NO:** 123043 
+
+**Manuscript Type:** ORIGINAL ARTICLE 
+
+# **_Retrospective Study_** 
+
+**Preoperative gut dysbiosis and its correlation with postoperative infectious complications and tumor recurrence in colorectal cancer patients** 
+
+Luo R _et al_ . Gut dysbiosis predicts CRC surgical outcomes 
+
+Rui Luo, Hai-Fen Ji, Lin-Ding Wang 
+
+
+
+**Rui Luo,** Department of Clinical Laboratory, The Third Affiliated Hospital of Anhui Medical University (Hefei First People’s Hospital), Hefei 230061, Anhui Province, China 
+
+**Rui Luo, Hai-Fen Ji, Lin-Ding Wang,** Department of Microbiology, Anhui Medical University, Hefei 230032, Anhui Province, China 
+
+**Co-first authors:** Rui Luo and Hai-Fen Ji. 
+
+**Author contributions:** Luo R was responsible for study design, data collection, and manuscript drafting; Ji HF contributed to sample processing, sequencing data analysis, and manuscript preparation; Wang LD supervised the study, provided critical manuscript revision, and obtained ethical approval. All authors approved the final manuscript. Luo R and Ji HF contributed equally to this work as co-first authors. 
+
+1 / 28 
+
+**Corresponding author: Lin-Ding Wang,** Department of Microbiology, Anhui Medical University, No. 81 Meishan Road, Shushan District, Hefei 230032, Anhui Province, China. 2035010018@stu.ahmu.edu.cn 
+
+**Received:** June 10, 2026 
+
+**Revised:** July 24, 2026 
+
+**Accepted:** October 28, 2026 
+
+# **Published online:** 
+
+
+
+2 / 28 
+
+# **Abstract** 
+
+# BACKGROUND 
+
+Postoperative infectious complications and tumor recurrence have been observed to occur at high rates in colorectal cancer (CRC). Gut dysbiosis is associated with CRC tumorigenesis and immune dysregulation but whether preoperative microbiome status independently predicts adverse surgical outcomes remains unresolved. The aim of this study was to analyze the association between preoperative gut dysbiosis and 30-day infectious complications and 2-year recurrence-free survival (RFS) in CRC patients undergoing curative resection. 
+
+# AIM 
+
+To determine whether the presence of preoperative gut dysbiosis in CRC patients is associated with postoperative infectious complications and tumor recurrence, and assess the potential predictive value of combining gut microbiome diversity metrics with inflammatory biomarkers for adverse postoperative outcomes. 
+
+# METHODS 
+
+Using a retrospective design, we enrolled 152 CRC patients, who underwent curative resection between February 2022 and April 2025. Fecal specimens collected preoperatively were sequenced using 16S rRNA gene sequencing. Based on the Shannon diversity index and Dysbiosis Index (DI), patients were stratified into the dysbiosis group ( _n_ = 94) and the normal microbiome group ( _n_ = 58). The inflammatory biomarkers measured were C-reactive protein (CRP), procalcitonin (PCT), interleukin-6 and fecal calprotectin. The main endpoint was the 30-day postoperative infectious complication rate; the secondary endpoint was 2-year RFS. Independent predictors were identified using logistic regression and Cox proportional hazards models. 
+
+3 / 28 
+
+# RESULTS 
+
+Gut dysbiosis occurred in 61.8% (94/152) of patients preoperatively. The rate of infectious complications was significantly higher in the dysbiosis group (37.2% _vs_ 17.2%, _P_ = 0.008), as were postoperative length of stay and duration of antibiotic usage (both _P_ < 0.001). The 2-year rate of tumor recurrence was also significantly higher in the dysbiosis group (35% _vs_ 16.7%, _P_ = 0.016), and the 2-year RFS rate was markedly lower (65.1% _vs_ 84 %, Logrank _P_ = 0.016). Multivariable analyses verified that the presence of preoperative gut dysbiosis was an independent risk factor for both infectious complications [odds ratio = 2.85, 95% confidence interval (CI): 1.32-6.15, _P_ = 0.008] and tumor recurrence (hazard ratio = 2.42, 95%CI: 1.04-5.63, _P_ = 0.041). 
+
+# CONCLUSION 
+
+Our results show that preoperative gut dysbiosis is an independent predictor of postoperative infectious complications and 2-year tumor recurrence in CRC patients. A combined biomarker model integrating the DI, CRP, and PCT achieved an area under the curve of 0.82 (sensitivity 78.0%, specificity 74.6%) for predicting postoperative infectious complications, suggesting a clinically actionable risk stratification tool. More evidence is required to incorporate gut microbiome assessment in perioperative management. 
+
+**Key Words:** Colorectal cancer; Gut dysbiosis; Infectious complications; Tumor recurrence; 16S rRNA sequencing; Perioperative management 
+
+Luo R, Ji HF, Wang LD. Preoperative gut dysbiosis and its correlation with postoperative infectious complications and tumor recurrence in colorectal cancer patients. _World J Gastrointest Oncol_ 2026; 00(0): 123043 
+
+**URL:** https://www.wjgnet.com/1948-5204/full/v/i/123043.htm **DOI:** https://doi.org/10.4251/wjgo.v.i.123043 
+
+4 / 28 
+
+**Core Tip:** Preoperative gut dysbiosis, defined by Shannon diversity index < 3.0 or Dysbiosis Index (DI) ≥ 2, was identified in 61.8% of colorectal cancer (CRC) patients undergoing curative resection. Dysbiosis independently predicted 30-day postoperative infectious complications (odds ratio = 2.85) and 2-year tumor recurrence (hazard ratio = 2.42) after multivariable adjustment. A combined biomarker model integrating the DI, C- reactive protein, and procalcitonin achieved area under the curve = 0.82 for infectious complication prediction. These findings support routine preoperative gut microbiome assessment as a clinically actionable risk stratification tool in perioperative CRC management. 
+
+# **<u>INTRODUCTION</u>** 
+
+Colorectal cancer (CRC) is the third most commonly diagnosed neoplasm and the second leading cause of cancer-related death globally, with an estimated 1.9 million new cases and 935000 deaths worldwide in 2020[1,2]. In China, the incidence of CRC has been increasing continuously over the past 20 years[3]. Although radical surgical resection is still the mainstay of curative treatment, post-operative infectious complications and tumor recurrence continue to be the two key determinants of perioperative morbidity as well as long-term prognosis[4]. 
+
+Postoperative infectious complications such as surgical site infection (SSI), intraabdominal abscess, pulmonary infection and sepsis are seen in 15%-30% of CRC patients after resection and are found to be associated with prolonged hospital stay, increased health system costs, adverse long-term oncologic outcomes[4,5]. At the same time, tumor recurrence occurs within five years in approximately 40%-50% of patients, with early recurrence being more common within the first two years, when the host immune system is susceptible[6,7]. 
+
+5 / 28 
+
+The gut microbiota, an important microbial ecosystem resident in the gut, also plays critical roles in immune homeostasis, mucosal barrier integrity, and tumor microenvironmental regulation[8,9]. Gut dysbiosis-imbalance of the normal compositional and functional state of the intestinal microbiota-has been associated with CRC tumorigenesis, including enrichment of pathobionts such as _Fusobacterium nucleatum_ ( _F. nucleatum_ )[10-12] and depletion of beneficial species like _Lactobacillus_ and _Bifidobacterium_ [3,13]. 
+
+Despite increasing evidence connecting the gut microbiome to cancer biology, the role of preoperative gut dysbiosis on clinical outcomes after CRC surgery remains poorly defined. Indeed, most studies to date have compared the microbiome composition of patients with CRC and healthy controls, whereas little attention has been paid to whether preoperative dysbiosis predicts postoperative outcomes[7,14]. Most importantly, the mechanistic route whereby preoperative microbiome perturbations could affect tumor recurrence-and perhaps guide modulation of perioperative immune surveillance-has yet to be systematically addressed[8,15]. In addition, combining clinical laboratory markers [C-reactive protein (CRP), procalcitonin (PCT), interleukin-6 (IL-6), fecal calprotectin] with microbiome sequencing data for perioperative risk stratification needs further investigation[16-18]. 
+
+This retrospective study thus sought to: (1) Characterize the prevalence and features of preoperative gut dysbiosis; (2) Test the association between preoperative dysbiosis and 30-day infectious complications as well as 2-year recurrence-free survival (RFS); (3) Identify independent predictors for each outcome; and (4) Assess the diagnostic performance characteristics of gut dysbiosis metrics combined with routine inflammatory biomarkers for perioperative risk assessment. 
+
+# **<u>MATERIALS AND METHODS</u>** 
+
+# **_Settings and participants_** 
+
+6 / 28 
+
+Patients with CRC who underwent an elective curative resection at the Department of Gastrointestinal Surgery, Hefei First People’s Hospital from February 2022 to April 2025 were analyzed retrospectively. The study protocol was approved by the Ethics Committee of Hefei First People’s Hospital (Ethics Approval No. 2026-140-01); since this was a retrospective design, a waiver of informed consent was applied for and approved. 
+
+**Inclusion criteria:** Patients were eligible if they: (1) Had histopathologically confirmed colorectal adenocarcinoma; (2) Underwent elective radical resection with R0 intent; (3) Were aged 18-80 years; (4) Had undergone preoperative fecal 16S rRNA gene sequencing within 7 days before surgery; (5) Had complete clinical, surgical, and follow-up data; and (6) Had a minimum follow-up of 24 months or noted recurrence within the first 24 months. 
+
+**Exclusion criteria:** (1) Undergoing emergency surgery; (2) Use of antibiotics or probiotics in the 2 weeks preceding surgery; (3) A diagnosis of an active inflammatory bowel disease; (4) A diagnosis of unresectable distant metastasis; (5) Neoadjuvant therapy within 2 months before data collection; (6) Having had prior bowel surgery; (7) Dying from noncancer causes, and/or (8) Loss to follow-up. 
+
+# **_Preoperative gut microbiome assessment_** 
+
+Fresh fecal samples (≈ 0.5 g) were obtained 3-7 days prior to surgery and immediately stored at -80 °C for analysis. The extraction of genomic DNA was performed using the QIAamp PowerFecal Pro DNA Kit, and then amplification of the V3-V4 hypervariable region of the 16S rRNA gene was performed and sequenced on an Illumina MiSeq platform (2 × 250 bp). QIIME2 was used to process raw data, ASVs were generated using DADA2 and taxonomically annotated against the SILVA 138 database. Alpha diversity was assessed by means of Shannon diversity index and Chao1 species richness; beta 
+
+7 / 28 
+
+diversity by Bray-Curtis dissimilarity–based PCoA. Gut dysbiosis was defined as Shannon diversity index < 3.0 or Dysbiosis Index (DI) ≥ 2, either of which was sufficient for classification[6,7]. The DI was calculated using data from the GA-map Dysbiosis Test (Genetic Analysis AS, Oslo, Norway), based on weighted probe signals for specific bacterial taxa and quantifying deviation in the microbiota composition between a patient sample and a validated healthy reference profile; DI is scaled from 1 (little dysbiosis) to 5 (severe dysbiosis), where DI ≥ 2 indicates clinically significant dysbiosis. The _Firmicutes_ / _Bacteroidetes_ ratio was calculated for each sample by dividing the relative abundance of _Firmicutes_ by that of _Bacteroidetes_ , based on 16S rRNA sequencing data. _F. nucleatum_ was quantitatively assessed by qPCR directed against the fadA virulence gene, with a threshold cycle (Ct) cutoff set to 35 for positivity, _via_ fecal DNA extracts. 
+
+# **_Preoperative laboratory measurements_** 
+
+Preoperative laboratory workup included several inflammatory biomarkers-CRP (immunoturbidimetry), PCT (electrochemiluminescence; reference < 0.1 ng/mL)[16,18], IL-6 (chemiluminescence)[19]; routine complete blood count (five-part differential); fecal tests, including routine fecal examination, quantitative fecal occult blood test, and fecal calprotectin [ELISA (Bühlmann Laboratories AG, Schönenbuch, Switzerland; reference range: Normal < 50 μg/g; elevated ≥ 50 μg/g)][17]; tumor markers-carcinoembryonic antigen (CEA) and CA19-9 for all patients. All tests were conducted according to standardized institutional protocols. 
+
+# **_Outcome definitions_** 
+
+The primary outcome was any of the following infectious complications within 30 days of surgery: SSI was defined per CDC/NHSN 2017 criteria (superficial, deep, or organ/space); intra-abdominal infection/abscess required computed tomography (CT)confirmed fluid collection with or without positive microbiological culture; pulmonary 
+
+8 / 28 
+
+infection was defined by the combination of new radiographic infiltrate, fever (> 38.3 °C), purulent sputum, and leukocytosis; urinary tract infection (midstream urine culture ≥ 10<sup>5</sup> CFU/mL) or sepsis (Sepsis-3 criteria). Diagnoses of infection were validated by attending surgeons and infectious disease specialists[5,18,20]. The secondary outcomes were 2-year recurrence-free survival (RFS) and tumor recurrence. RFS was defined as the interval from surgery to the first documented tumor recurrence or death from any cause, whichever occurred first. Tumor recurrence was confirmed by histopathology or two separate imaging modalities. All patients followed a standardized institutional surveillance protocol: Serum CEA and CA19-9 every 3 months for the first 2 years; CT of the chest, abdomen, and pelvis every 6 months; and colonoscopy at 1 year postoperatively. Recurrence was classified as locoregional vs distant metastasis. 
+
+# **_Statistical analysis_** 
+
+All statistical analyses were performed using SPSS 26.0 and R version 4.3.0. Normally distributed continuous variables are reported as mean ± SD and compared using _t_ -tests; non-normally distributed variables as median (interquartile range) by the Mann-Whitney _U_ test. _χ_<sup>2</sup> tests or Fisher’s exact tests were used for categorical variables. Multivariable logistic regression analysis was performed to identify independent predictors of infectious complications, and the Cox proportional hazards model was used to determine independent predictors of recurrence. All variables with _P_ < 0.10 on univariable analysis were included in multivariable models. RFS was estimated by Kaplan-Meier curves and differences between groups compared with log-rank tests. Receiver operating characteristic (ROC) curves were used to assess continuous predictors, with comparisons of area under the curve (AUC) performed using the DeLong method. The combined DICRP-PCT biomarker model was constructed using multivariable logistic regression; predicted probabilities from the final model were used to generate the composite ROC curve. Two-sided _P_ < 0.05 was statistically significant. 
+
+9 / 28 
+
+# **<u>RESULTS</u>** 
+
+# **_Patient characteristics_** 
+
+One hundred fifty-two eligible CRC patients were included (89 men, 58.6%; mean age 62.3 ± 10.5 years). Tumor location: Colon, 96 (63.2%); rectum, 56 (36.8%). TNM staging: Stage I, 22 (14.5%); stage II, 58 (38.2%); stage III, 62 (40.8%); stage IV, 10 (6.6%). Gut dysbiosis preoperatively was present in 94 patients (61.8%). Both groups were equivalent in age, sex, body mass index (BMI), surgical approach and tumor location (all _P_ > 0.05). _vs_ When TNM staging was dichotomized (stage I-II III-IV), the dysbiosis group showed a significantly higher proportion of advanced disease (stage III/IV: 52.1% _vs_ 39.7%, _P_ = 0.043). The dysbiosis cohort exhibited a significant increase in stage III/IV disease ( _P_ = 0.043), preoperative CEA ( _P_ = 0.031), and dramatically increased CRP, PCT, and IL-6 levels (all _P_ < 0.001). The Shannon diversity index was significantly lower in the dysbiosis group (2.8 ± 0.6 _vs_ 4.2 ± 0.5, _P_ < 0.001). Specific baseline characteristics are summarized in Table 1. 
+
+# **_Postoperative infectious complications_** 
+
+Within 30 days, infectious complications developed in 45 of the 152 patients (29.6%). The dysbiosis group had a markedly higher complication rate than the normal microbiome group (37.2% _vs_ 17.2%, _P_ = 0.008). The most common complication was SSI (22 cases, 14.5%), followed by intra-abdominal infection/abscess (9 cases, 5.9%) and pulmonary _vs P_ infection (8 cases, 5.3%). Length of postoperative stay (12.5 ± 5.1 days 8.4 ± 3.2 days, < 0.001) and duration of antibiotics received (8.1 ± 4.2 days _vs_ 3.8 ± 2.1 days, _P_ < 0.001) were both significantly prolonged in the dysbiosis group (Table 2). 
+
+On multivariable logistic regression (Table 3), preoperative gut dysbiosis was an independent predictor of infectious complications after controlling for age, BMI, comorbidities and surgical approach [odds ratio (OR) = 2.85, 95% confidence interval (CI): 
+
+10 / 28 
+
+1.32-6.15; _P_ = 0.008]. Shannon diversity index < 3, when analyzed as a discrete (binary) variable, was also an independent predictor (OR = 2.64, 95%CI: 1.25-5.58, _P_ = 0.011). 
+
+# **_Two-year tumor recurrence_** 
+
+Ten patients with incomplete follow-up were excluded from the recurrence analysis; 142 patients (dysbiosis: _n_ = 88; normal: _n_ = 54) were analyzed. Median follow-up was 26.4 months. Forty patients (28.2%) experienced tumor recurrence. The 2-year recurrence rates were significantly higher in the dysbiosis group (35.2% _vs_ 16.7%, _P_ = 0.016) and the 2-year _vs P_ = RFS rate was significantly lower for the dysbiosis group (65.1% 84.0%, Log-rank 0.016). 
+
+The details of recurrence patterns and RFS data are shown in Table 4. In Cox multivariable analysis (Table 5), preoperative gut dysbiosis was independently associated with 2-year recurrence after adjusting for TNM stage, CEA level, lymphovascular invasion and other prognostic covariates [hazard ratio (HR) = 2.42; 95%CI: 1.04-5.63; _P_ = 0.041]. 
+
+# **_Features of gut microbiome and inflammatory biomarkers_** 
+
+Compared with the normal microbiome group, the dysbiosis group showed higher relative abundances of Firmicutes (58.3% _vs_ 45.2%, _P_ < 0.001) and Proteobacteria (14.8% _vs_ 8.2%, _P_ < 0.001), but a lower relative abundance of Bacteroidetes (18.6% _vs_ 28.4%, _P_ < 0.001) (Table 6). In addition, higher abundances of _Firmicutes_ (58.3% _vs_ 45.2%, _P_ < 0.001) and Proteobacteria (14.8% _vs_ 8.2%, _P_ < 0.001), and a lower abundance of _Bacteroidetes_ (18.6% _vs_ 28.4%, _P_ < 0.001), were also observed in the dysbiosis group compared with controls; however this is consistent with other reports highlighting phylum level differences in microbiome composition between patients with disease and healthy individuals (Figure 1). The rate of _F. nucleatum_ positivity was significantly higher in the dysbiosis group (42.6% _vs_ 13.8%, _P_ < 0.001). Fecal calprotectin levels were over three-fold 
+
+11 / 28 
+
+_vs P_ elevated within the dysbiosis group (186.4 μg/g 62.3 μg/g, < 0.001). ROC analysis demonstrated that the Shannon diversity index provided an AUC of 0.74 (95%CI: 0.650.83) and 0.68 (95%CI: 0.58-0.78) for prediction of infectious complications and two-year recurrence, respectively (Figure 2). 
+
+# **<u>DISCUSSION</u>** 
+
+In this study, we present systematic evidence for an independent relationship between preoperative gut dysbiosis and postoperative infectious complications (OR = 2.85) and 2- year tumor recurrence (HR = 2.42) in surgical patients with CRC. This association remains significant even after adjustment for conventional confounders (TNM stage, comorbidities and surgical approach), pointing to the independent prognostic value of the gut microbiome[3,8]. Liu _et al_ [6] reported that patients with preoperative intestinal dysbacteriosis had significantly higher rates of postoperative complications, with the incidence increasing progressively with the severity of dysbiosis. Tsalikidis _et al_ [7] also highlighted the potential relationship between microbiome-related factors and adverse outcomes following colorectal surgery. Tsalikidis _et al_ [7] also observed HRs of recurrence-related outcomes between 1.6 and 2.1. Our estimates (OR = 2.85 for infectious complications; HR = 2.42 for tumor recurrence) are somewhat higher and likely due to a more conservative dual-threshold dysbiosis definition (Shannon index < 3.0 or DI ≥ 2) vs a cohort with more stage III/IV disease. 
+
+The much higher rate of preoperative dysbiosis in our cohort (61.8%) compared to estimates derived from healthy populations (< 20%-30%)[9] reinforces the bidirectionality that CRC and the intestinal ecosystem enforce. The tumor microenvironment, characterized by low oxygen levels, immunosuppression and metabolic shift, disrupts normal microbial colonization thereby initiating a vicious inflammatory-dysbiotic cycle[8,13]. In our cohort, preoperative CRP, PCT, and IL-6 levels were significantly higher in the dysbiosis group than in the normal microbiome group (all _P_ < 0.001; Table 
+
+12 / 28 
+
+1), suggesting an association between gut dysbiosis and a more pronounced systemic inflammatory profile. Previous studies have linked elevated preoperative PCT to poorer cancer-specific overall survival and postoperative IL-6 to shorter disease-free survival in patients with CRC[16,19]. Among the dysbiosis group, _F. nucleatum_ was particularly high at 42.6% positivity; this organism contributes to epithelial-mesenchymal transition as well as impaired gut barrier function and has been associated with chemotherapy resistance and poor prognosis[10-12]. 
+
+Gut dysbiosis induces infectious complications _via_ varied mechanisms. A combined study of the gut microbiome and its impact on the systemic immune system has identified several mechanisms that seem to lead to pathobionate overgrowth, bacterial translocation through a compromised mucosal barrier under surgical stress[21-23], where depletion of certain commensal bacteria is another known mechanism. Second, SCFA are important → mediators of gut homeostasis and Firmicutes diversity impaired production of SCFA diminishes colonic epithelial tight-junction integrity and butyrate-mediated regulatory T-cell induction, thus retarding early postoperative immune recovery[15,24,25]. Third, there is an increase in fecal calprotectin from the dysbiosis group which also represents an objective qualitative marker of intestinal inflammatory activity and risk of bacterial translocation from gut to bloodstream[17]. These signals suggest that preoperative gut dysbiosis is acting synergistically to simultaneously decrease thresholds for any postoperative infectious events by impairing mucosal defenses and increasing inflammatory response emanating from surgical trauma[26,27]. 
+
+Several mechanisms may underlie the independent association between preoperative gut dysbiosis and 2-year tumor recurrence (HR = 2.42, _P_ = 0.041). The gut microbiome has been shown to shape multiple axes of antitumor immunity: Certain commensal bacteria license dendritic cells to activate cytotoxic CD8<sup>+</sup> T lymphocytes and natural killer cells[8,15]. In a surgical context, it is conceivable that this dysbiotic microenvironment of diminished immune surveillance may facilitate survival of residual cancer cells and the 
+
+13 / 28 
+
+establishment of distant metastases. Moreover, prolonged activation of NF-κB induced by translocation of endotoxin from a leaky gut can generate a pro-oncogenic inflammatory response state[13]. The finding that postoperative infectious complications were associated with recurrence when analyzed independently, but not in the multivariable model, suggests that at least some of this association is mediated through microbiome status; this would align well with prior literature suggesting that anastomotic leak has a cancer-modulating effect on long-term oncologic outcomes[22,23]. 
+
+From a translational point of view, the integrated DI-CRP-PCT biomarker model demonstrated an AUC of 0.82 in predicting infectious complications (Figure 2B), far exceeding any single marker. In centers without access to 16S rRNA sequencing, measurements of CRP and PCT (which are easily available with routine laboratory protocols[18]) can serve as surrogate markers to identify high-risk patients. Fecal calprotectin is inexpensive and noninvasive, appearing as yet another candidate for routine preoperative evaluation in light of its correlational strength with dysbiosis status[17]. The clinical implications are straightforward: Preoperatively identified highrisk patients with gut dysbiosis should be targeted for perioperative probiotic/synbiotic supplementation[27], individualized mechanical bowel preparation + oral antibiotics[26], nutritional optimization[13], and more aggressive oncologic follow-up/surveillance[6,7]. It must be acknowledged, however, that routine 16S rRNA sequencing remains costly and logistically challenging in many clinical settings. In resource-limited centers, the CRP-PCT-fecal calprotectin panel represents a more accessible and immediately actionable first-line screening tool for identifying high-risk patients, with microbiome sequencing reserved for centers with appropriate infrastructure and research protocols. 
+
+Limitations included a retrospective design; single-center setting limiting external generalizability; sample size that limited subgroup analyses; 16S rRNA sequencing that provided only limited functional resolution; dynamic postoperative changes in the microbiome not captured; and incomplete control of covariates including but not limited 
+
+14 / 28 
+
+to adjuvant therapy. Future multicenter randomized trials are needed to assess the impact of preoperative microbiome-directed interventions on postoperative infectious complications and recurrence[21,27]. 
+
+# **<u>CONCLUSION</u>** 
+
+We conclude that preoperative gut dysbiosis is an independent predictor of postoperative infectious complications (OR = 2.85) and 2-year tumor recurrence (HR = 2.42) in CRC patients who undergo curative resection. The integration of gut microbiome diversity metrics with standard inflammatory biomarkers (CRP, PCT, IL-6, fecal calprotectin) paves the way toward a clinically actionable risk stratification framework. Preoperative gut dysbiosis was independently associated with postoperative infectious complications (OR = 2.85) and 2-year tumor recurrence (HR = 2.42) in CRC patients undergoing curative resection. The combination of gut microbiome characteristics and inflammatory biomarkers may provide additional information for perioperative risk assessment. Further prospective multicenter studies are needed to validate these findings and determine whether microbiome-guided interventions can improve postoperative and long-term oncologic outcomes. 
+
+# **REFERENCES** 
+
+1 **Sung H** , Ferlay J, Siegel RL, Laversanne M, Soerjomataram I, Jemal A, Bray F. Global Cancer Statistics 2020: GLOBOCAN Estimates of Incidence and Mortality Worldwide for 36 Cancers in 185 Countries. _CA Cancer J Clin_ 2021; **71** : 209-249 [PMID: 33538338 DOI: 10.3322/caac.21660] 
+
+- 2 **Siegel RL** , Giaquinto AN, Jemal A. Cancer statistics, 2024. _CA Cancer J Clin_ 2024; **74** : 1249 [PMID: 38230766 DOI: 10.3322/caac.21820] 
+
+3 **Wong CC** , Yu J. Gut microbiota in colorectal cancer development and therapy. _Nat Rev Clin Oncol_ 2023; **20** : 429-452 [PMID: 37169888 DOI: 10.1038/s41571-023-00766-x] 
+
+15 / 28 
+
+4 **Schmitt FCF** , Schneider M, Mathejczyk W, Weigand MA, Figueiredo JC, Li CI, Shibata D, Siegel EM, Toriola AT, Ulrich CM, Ulrich AB, Boutin S, Gigic B. Postoperative Complications Are Associated with Long-Term Changes in the Gut Microbiota Following Colorectal Cancer Surgery. _Life (Basel)_ 2021; **11** : 246 [PMID: 33809741 DOI: 10.3390/life11030246] 
+
+5 **Bona D** , Danelli P, Sozzi A, Sanzi M, Cayre L, Lombardo F, Bonitta G, Cavalli M, Campanelli G, Aiolfi A. C-reactive Protein and Procalcitonin Levels to Predict Anastomotic Leak After Colorectal Surgery: Systematic Review and Meta-analysis. _J Gastrointest Surg_ 2023; **27** : 166-179 [PMID: 36175720 DOI: 10.1007/s11605-022-05473-z] 
+
+6 **Liu Y** , He W, Yang J, He Y, Wang Z, Li K. The effects of preoperative intestinal dysbacteriosis on postoperative recovery in colorectal cancer surgery: a prospective cohort study. _BMC Gastroenterol_ 2021; **21** : 446 [PMID: 34823504 DOI: 10.1186/s12876-02102035-6] 
+
+7 **Tsalikidis C** , Mitsala A, Mentonis VI, Romanidis K, Pappas-Gogos G, Tsaroucha AK, Pitiakoudis M. Predictive Factors for Anastomotic Leakage Following Colorectal Cancer Surgery: Where Are We and Where Are We Going? _Curr Oncol_ 2023; **30** : 3111-3137 [PMID: 36975449 DOI: 10.3390/curroncol30030236] 
+
+8 **Kim J** , Lee HK. Potential Role of the Gut Microbiome In Colorectal Cancer Progression. _Front Immunol_ 2021; **12** : 807648 [PMID: 35069592 DOI: 10.3389/fimmu.2021.807648] 
+
+9 **Rebersek M** . Gut microbiome and its role in colorectal cancer. _BMC Cancer_ 2021; **21** : 1325 [PMID: 34895176 DOI: 10.1186/s12885-021-09054-2] 
+
+10 **Kim Y** , Cho NY, Kang GH. Prognostic and clinicopathological significance of Fusobacterium nucleatum in colorectal cancer: a systemic review and meta-analysis. _J Pathol Transl Med_ 2022; **56** : 144-151 [PMID: 35581731 DOI: 10.4132/jptm.2022.03.13] 
+
+11 **Löwenmark T** , Löfgren-Burström A, Zingmark C, Ljuslinder I, Dahlberg M, Edin S, Palmqvist R. Tumour Colonisation of Parvimonas micra Is Associated with Decreased 
+
+16 / 28 
+
+Survival in Colorectal Cancer Patients. _Cancers (Basel)_ 2022; **14** : 5937 [PMID: 36497419 DOI: 10.3390/cancers14235937] 
+
+12 **Xie Y** , Jiao X, Zeng M, Fan Z, Li X, Yuan Y, Zhang Q, Xia Y. Clinical Significance of Fusobacterium nucleatum and Microsatellite Instability in Evaluating Colorectal Cancer Prognosis. _Cancer Manag Res_ 2022; **14** : 3021-3036 [PMID: 36262751 DOI: 10.2147/CMAR.S382464] 
+
+13 **Kumar A** , Ali A, Kapardar RK, Dar GM, Nimisha, Apurva, Sharma AK, Verma R, Sattar RSA, Ahmad E, Mahajan B, Saluja SS. Implication of gut microbes and its metabolites in colorectal cancer. _J Cancer Res Clin Oncol_ 2023; **149** : 441-465 [PMID: 36572792 DOI: 10.1007/s00432-022-04422-2] 
+
+14 **Zhou P** , Yang D, Sun D, Zhou Y. Gut microbiome: New biomarkers in early screening of colorectal cancer. _J Clin Lab Anal_ 2022; **36** : e24359 [PMID: 35312122 DOI: 10.1002/jcla.24359] 
+
+15 **Dong Y** , Zhang K, Wei J, Ding Y, Wang X, Hou H, Wu J, Liu T, Wang B, Cao H. Gut microbiota-derived short-chain fatty acids regulate gastrointestinal tumor immunity: a novel therapeutic strategy? _Front Immunol_ 2023; **14** : 1158200 [PMID: 37122756 DOI: 10.3389/fimmu.2023.1158200] 
+
+16 **Miyake T** , Iida H, Shimizu T, Ueki T, Kojima M, Ohta H, Yamaguchi T, Kaida S, Mekata E, Endo Y, Tani M. The Elevation in Preoperative Procalcitonin Is Associated with a Poor Prognosis for Patients Undergoing Resection for Colorectal Cancer. _Dig Surg_ 2021; **38** : 80-86 [PMID: 33242873 DOI: 10.1159/000511908] 
+
+17 **Ross FA** , Park JH, Mansouri D, Little C, Di Rollo DG, Combet E, Van Wyk H, Horgan PG, McMillan DC, Roxburgh CSD. The role of faecal calprotectin in the identification of colorectal neoplasia in patients attending for screening colonoscopy. _Colorectal Dis_ 2022; **24** : 188-196 [PMID: 34614299 DOI: 10.1111/codi.15942] 
+
+17 / 28 
+
+18 **Tian BWCA** , Agnoletti V, Ansaloni L, Coccolini F, Bravi F, Sartelli M, Vallicelli C, Catena F. Management of Intra-Abdominal Infections: The Role of Procalcitonin. _Antibiotics (Basel)_ 2023; **12** : 1406 [PMID: 37760703 DOI: 10.3390/antibiotics12091406] 
+
+19 **Feng S** , Li Z, Liu M, Ye Q, Xue T, Yan B. Postoperative serum interleukin-6 levels correlate with survival in stage I-III colorectal cancer. _BMC Gastroenterol_ 2023; **23** : 156 [PMID: 37194025 DOI: 10.1186/s12876-023-02800-9] 
+
+20 **Yeung DE** , Peterknecht E, Hajibandeh S, Hajibandeh S, Torrance AW. C-reactive protein can predict anastomotic leak in colorectal surgery: a systematic review and metaanalysis. _Int J Colorectal Dis_ 2021; **36** : 1147-1162 [PMID: 33555423 DOI: 10.1007/s00384-02103854-5] 
+
+21 **Hajjar R** , Richard C, Santos MM. The gut barrier as a gatekeeper in colorectal cancer treatment. _Oncotarget_ 2024; **15** : 562-572 [PMID: 39145528 DOI: 10.18632/oncotarget.28634] 22 **Boatman S** , Kohn J, Jahansouz C. The Influence of the Microbiome on Anastomotic Leak. _Clin Colon Rectal Surg_ 2023; **36** : 127-132 [PMID: 36844711 DOI: 10.1055/s-00431760718] 
+
+23 **Liu Y** , Li B, Wei Y. New understanding of gut microbiota and colorectal anastomosis leak: A collaborative review of the current concepts. _Front Cell Infect Microbiol_ 2022; **12** : 1022603 [PMID: 36389160 DOI: 10.3389/fcimb.2022.1022603] 
+
+24 **Hou H** , Chen D, Zhang K, Zhang W, Liu T, Wang S, Dai X, Wang B, Zhong W, Cao H. Gut microbiota-derived short-chain fatty acids and colorectal cancer: Ready for clinical translation? _Cancer Lett_ 2022; **526** : 225-235 [PMID: 34843863 DOI: 10.1016/j.canlet.2021.11.027] 
+
+25 **Nakashima M** , Suga N, Ikeda Y, Yoshikawa S, Matsuda S. Relevant MicroRNAs of MMPs and TIMPs with Certain Gut Microbiota Could Be Involved in the Invasiveness and Metastasis of Malignant Tumors. _Innov Discov_ 2024; **1** : 10 [DOI: 10.53964/id.2024010] 
+
+18 / 28 
+
+26 **Weaver L** , Troester A, Jahansouz C. The Impact of Surgical Bowel Preparation on the Microbiome in Colon and Rectal Surgery. _Antibiotics (Basel)_ 2024; **13** : 580 [PMID: 39061262 DOI: 10.3390/antibiotics13070580] 
+
+27 **Pitsillides L** , Pellino G, Tekkis P, Kontovounisios C. The Effect of Perioperative Administration of Probiotics on Colorectal Cancer Surgery Outcomes. _Nutrients_ 2021; **13** : 1451 [PMID: 33922897 DOI: 10.3390/nu13051451] 
+
+
+
+19 / 28 
+
+# **Footnotes** 
+
+**Institutional review board statement:** The study was reviewed and approved by the Ethics Committee of Hefei First People’s Hospital, No. 2026-140-01. 
+
+**Informed consent statement:** The requirement for written informed consent was waived by the Ethics Committee of Hefei First People’s Hospital because of the retrospective nature of the study. 
+
+**Conflict-of-interest statement:** All authors declare that they have no conflicts of interest to disclose. 
+
+**Data sharing statement:** The datasets generated and analyzed during the current study are available from the corresponding author upon reasonable request. 
+
+**AI contribution statement:** In accordance with the journal’s AI Tool Usage Policy, the authors declare that no AI tools were used in the preparation of this manuscript, including study design, data collection, data analysis, interpretation of results, or manuscript writing. The authors assume full responsibility and accountability for the content of the manuscript. 
+
+**Open-Access:** This article is an open access article distributed under the terms and conditions of the <u>Creative Commons Attribution-NonCommercial</u> (CC BY-NC 4.0) license. No commercial re-use. See <u>Permissions.</u> **Published by** Baishideng Publishing Group Inc. 
+
+**Peer review:** Externally peer reviewed. 
+
+**Peer-review model:** Single blind 
+
+20 / 28 
+
+**Specialty type:** Oncology 
+
+**Country of origin:** China 
+
+**Peer-review report’s classification** 
+
+**Scientific quality:** Grade B, Grade C 
+
+**Novelty:** Grade C, Grade C 
+
+**Creativity or innovation:** Grade B, Grade B 
+
+**Scientific significance:** Grade B, Grade C 
+
+**P-Reviewer:** Isidoro AR, PhD, Portugal; Matsui R, PhD, Japan **S-Editor:** Qu XL **L-Editor:** 
+
+A **P-Editor:** Lei YY 
+
+21 / 28 
+
+# **Figures and Tables** 
+
+
+
+**Figure 1 Kaplan-Meier recurrence-free survival curves stratified by preoperative gut microbiome status.** Kaplan-Meier curves comparing 2-year recurrence-free survival _n_ (RFS) between the dysbiosis group (red, = 88) and the normal microbiome group (blue, _n_ = 54) among the 142 patients with complete follow-up. The dysbiosis group showed significantly inferior RFS (2-year RFS: 65.1% _vs_ 84.0%; Log-rank _P_ = 0.016). On multivariable Cox proportional hazards analysis, preoperative gut dysbiosis was an independent predictor of tumor recurrence (hazard ratio = 2.42, 95% confidence interval: 1.04-5.63, _P_ = 0.041). Dashed horizontal lines indicate 2-year RFS rates for each group; the vertical dotted line marks the 24-month time point. Numbers at risk are shown in the atrisk table below. HR: Hazard ratio; CI: Confidence interval. 
+
+22 / 28 
+
+
+
+**Figure 2 Infectious complication rates by complication type and receiver operating characteristic analysis of predictive biomarkers.** A: Grouped bar chart depicting the incidence rates (%) of each infectious complication category in the dysbiosis group (red) and the normal microbiome group (blue). The overall infectious complication rate was significantly higher in the dysbiosis group (37.2% _vs_ 17.2%, _P_ = 0.008). Significance bracket shown above the “Any Infection” category. Intra-abdominal = intra-abdominal infection or abscess; B: Receiver operating characteristic curves illustrating the discriminative ability of individual and combined biomarkers for predicting postoperative infectious complications. The combined model [purple; area under the curve (AUC) = 0.82]-incorporating the Dysbiosis Index (DI), C-reactive protein (CRP), and procalcitonin (PCT)-outperformed any single marker. The DI yielded AUC = 0.74, followed by CRP (AUC = 0.70) and PCT (AUC = 0.67). SSI: Surgical site infection; AUC: Area under the curve; CRP: C-reactive protein; PCT: Procalcitonin. 
+
+23 / 28 
+
+**Table 1 Baseline characteristics of the study population (** **_n_ = 152),** **_n_ (%)** 
+
+|**Characteristic**|**Total (****_n_ =**|**Dysbiosis (****_n_**|**Normal (****_n_ = 58)**|**_P_ value**|
+|---|---|---|---|---|
+||**152)**|**= 94)**|||
+|Age (years), mean ± SD|62.3 ± 10.5|63.1 ± 10.8|61.0 ± 10.1|0.218|
+|Male sex|89 (58.6)|54 (57.4)|35 (60.3)|0.722|
+|BMI (kg/m²), mean ± SD|23.8 ± 3.2|24.2 ± 3.4|23.1 ± 2.8|0.053|
+|Colon cancer|96 (63.2)|59 (62.8)|37 (63.8)|0.896|
+|Rectal cancer|56 (36.8)|35 (37.2)|21 (36.2)|0.896|
+|TNM stage I|22 (14.5)|10 (10.6)|12 (20.7)||
+|TNM stage II|58 (38.2)|35 (37.2)|23 (39.7)||
+|TNM stage III|62 (40.8)|42 (44.7)|20 (34.5)||
+|TNM stage IV|10 (6.6)|7 (7.4)|3 (5.2)|0.043|
+|Diabetes mellitus|38 (25.0)|27 (28.7)|11 (19.0)|0.175|
+|Hypertension|52 (34.2)|33 (35.1)|19 (32.8)|0.762|
+|Preoperative CEA (ng/mL),|8.4 (3.2-42.6)|12.3<br>(4.1-|5.8 (2.5-28.4)|0.031|
+|median (IQR)||58.7)|||
+|Preoperative CRP (mg/L),|14.2 ± 11.8|18.5 ± 12.3|8.2 ± 6.1|< 0.001|
+|mean ± SD|||||
+|Preoperative PCT (ng/mL),|0.13<br>(0.07-|0.18<br>(0.09-|0.08 (0.05-0.14)|< 0.001|
+|median (IQR)|0.22)|0.32)|||
+|Preoperative IL-6 (pg/mL),|33.2 ± 24.6|42.5 ± 28.3|18.6 ± 12.4|< 0.001|
+|mean ± SD|||||
+|Laparoscopic surgery|98 (64.5)|60 (63.8)|38 (65.5)|0.832|
+|Shannon<br>diversity<br>index,<br>mean ± SD|3.4 ± 0.9|2.8 ± 0.6|4.2 ± 0.5|< 0.001|
+
+
+
+24 / 28 
+
+Firmicutes/Bacteroidetes ratio, mean ± SD 
+
+3.1 ± 1.3 
+
+3.8 ± 1.2 2.1 ± 0.8 < 0.001 
+
+BMI: Body mass index; CEA: Carcinoembryonic antigen; CRP: C-reactive protein; IQR: Interquartile range; IL-6: Interleukin-6; PCT: Procalcitonin. 
+
+**Table 2 Postoperative infectious complications by gut microbiome status,** **_n_ (%)** 
+
+|**Complication**|**Total (****_n_ =**|**Dysbiosis**|**Normal (****_n_ =**|**_P_ value**|
+|---|---|---|---|---|
+||**152)**|**(****_n_ = 94)**|**58)**||
+|Any infectious complication|45 (29.6)|35 (37.2)|10 (17.2)|0.008|
+|SSI|22 (14.5)|17 (18.1)|5 (8.6)|0.101|
+|Superficial SSI|12 (7.9)|9 (9.6)|3 (5.2)|0.330|
+|Deep SSI|10 (6.6)|8 (8.5)|2 (3.4)|0.218|
+|Intra-abdominal|9 (5.9)|8 (8.5)|1 (1.7)|0.082|
+|infection/abscess|||||
+|Pulmonary infection|8 (5.3)|6 (6.4)|2 (3.4)|0.433|
+|Urinary tract infection|4 (2.6)|3 (3.2)|1 (1.7)|0.585|
+|Sepsis|2 (1.3)|1 (1.1)|1 (1.7)|0.729|
+|Postoperative<br>LOS<br>(days),|10.8 ± 4.6|12.5 ± 5.1|8.4 ± 3.2|< 0.001|
+|mean ± SD|||||
+|Duration of antibiotics (days),|6.3 ± 3.8|8.1 ± 4.2|3.8 ± 2.1|< 0.001|
+|mean ± SD|||||
+|ICU admission|8 (5.3)|7 (7.4)|1 (1.7)|0.127|
+
+
+
+ICU: Intensive care unit; LOS: Length of stay; SSI: Surgical site infection. 
+
+25 / 28 
+
+**Table 3 Logistic regression analysis of risk factors for infectious complications** 
+
+|**Variable**|**Univariable**|**_P_**|**Multivariable**|**_P_ value**|
+|---|---|---|---|---|
+||**OR (95%CI)**|**(univariable)**|**OR (95%CI)**||
+|Preoperative<br>gut|2.85 (1.32-6.15)|0.008|2.85 (1.32-6.15)|0.008|
+|dysbiosis|||||
+|Age > 65 years|1.68 (0.84-3.36)|0.141|1.52 (0.74-3.12)|0.254|
+|BMI ≥ 25 kg/m²|1.92 (0.96-3.84)|0.065|1.74 (0.85-3.55)|0.129|
+|Diabetes mellitus|2.24 (1.06-4.73)|0.035|2.01 (0.92-4.39)|0.079|
+|TNM stage III/IV|1.86 (0.94-3.68)|0.075|1.64 (0.81-3.32)|0.168|
+|Preoperative CRP >|2.46 (1.23-4.92)|0.011|1.85 (0.88-3.89)|0.105|
+|10 mg/L|||||
+|Preoperative PCT >|2.18 (1.09-4.36)|0.027|1.62 (0.78-3.37)|0.194|
+|0.1 ng/mL|||||
+|Open<br>surgery<br>(_vs_|1.54 (0.76-3.12)|0.229|1.42 (0.69-2.92)|0.342|
+|laparoscopic)|||||
+|Shannon index < 3.0<br>MI: Body mass index;|3.12 (1.52-6.41)<br>CI: Confidence in|0.002<br>terval; CRP: C-r|2.64 (1.25-5.58)<br>eactive protein; O|0.011<br>R: Odds ra|
+
+
+
+BMI: Body mass index; CI: Confidence interval; CRP: C-reactive protein; OR: Odds ratio; PCT: Procalcitonin. 
+
+**Table 4 Two-year tumor recurrence analysis (10 patients excluded due to incomplete follow-up),** **_n_ (%)** 
+
+|**Recurrence pattern**|**Total (****_n_  **|**=**<br>**Dysbiosis (****_n_  **|**=**<br>**Normal (****_n_**|**_P_ value**|
+|---|---|---|---|---|
+||**142)**<sup>**1**</sup>|**88)**|**= 54)**||
+|2-year overall recurrence|40 (28.2)|31 (35.2)|9 (16.7)|0.016|
+|Local recurrence|18 (12.7)|14 (15.9)|4 (7.4)|0.137|
+
+
+
+26 / 28 
+
+|Distant metastasis|22 (15.5)|17 (19.3)|5 (9.3)|0.105|
+|---|---|---|---|---|
+|Liver metastasis|14 (9.9)|11 (12.5)|3 (5.6)|0.176|
+|Lung metastasis|6 (4.2)|4 (4.5)|2 (3.7)|0.804|
+|Peritoneal metastasis|2 (1.4)|2 (2.3)|0 (0.0)|0.243|
+|Median RFS (months)|NR|24.1 (18.6-30.2)|NR|< 0.001|
+|1-year RFS rate (%)|79.6|72.3|91.2|0.012|
+|2-year RFS rate (%)|72.8|65.1|84.0|0.016|
+
+
+
+1Ten patients were excluded from the recurrence analysis because of incomplete followup; therefore, 142 patients were included in this analysis. 
+
+
+
+NR: Not reached; RFS: Recurrence-free survival. 
+
+|**able 5 Cox propor**<br>**Variable**|**tiona**|**l hazards model**<br>**Univariable**|**for predictors o**<br>**_P_**|**f 2-year tumor rec**<br>**Multivariable**|**urrence**<br>**_P_ value**|
+|---|---|---|---|---|---|
+|||**HR (95%CI)**|**(univariable)**|**HR (95%CI)**||
+|Preoperative|gut|2.42 (1.04-5.63)|0.041|2.42 (1.04-5.63)|0.041|
+|dysbiosis||||||
+|TNM stage III/IV||3.12 (1.54-6.32)|0.002|2.96 (1.45-6.04)|0.003|
+|Preoperative CEA|> 5|2.24 (1.08-4.65)|0.031|1.98 (0.94-4.17)|0.072|
+|ng/mL||||||
+|Postoperative||2.08 (1.02-4.24)|0.044|1.87 (0.90-3.88)|0.094|
+|infectious||||||
+|complication||||||
+|Lymphovascular||2.56 (1.24-5.28)|0.011|2.31 (1.10-4.85)|0.027|
+|invasion||||||
+
+
+
+**Table 5 Cox proportional hazards model for predictors of 2-year tumor recurrence** 
+
+27 / 28 
+
+|Age > 65 years|1.42 (0.72-2.80)|0.312|1.28 (0.64-2.56)|0.488|
+|---|---|---|---|---|
+|Shannon index < 3.0|2.18 (1.06-4.48)|0.034|1.76 (0.84-3.69)|0.134|
+|_Firmicutes_/_Bacteroidetes_<br>ratio ≥ 3.5|2.06 (1.00-4.24)|0.050|1.68 (0.80-3.53)|0.170|
+
+
+
+CEA: Carcinoembryonic antigen; CI: Confidence interval; HR: Hazard ratio. 
+
+**Table 6 Gut microbiome features and inflammatory biomarkers by group, mean ± SD** 
+
+|**Feature**|**Dysbiosis (****_n_ = 94)**|**Normal (****_n_ = 58)**|**_P_ value**|
+|---|---|---|---|
+|Shannon diversity index|2.8 ± 0.6|4.2 ± 0.5|< 0.001|
+|Chao1 richness|168.4 ± 42.3|256.8 ± 58.6|< 0.001|
+|Firmicutes (%)|58.3 ± 12.4|45.2 ± 8.6|< 0.001|
+|Bacteroidetes (%)|18.6 ± 8.2|28.4 ± 7.8|< 0.001|
+|Proteobacteria (%)|14.8 ± 6.5|8.2 ± 4.3|< 0.001|
+|_F. nucleatum_positive,_n_(%)|40 (42.6)|8 (13.8)|< 0.001|
+|Firmicutes/Bacteroidetes ratio|3.8 ± 1.2|2.1 ± 0.8|< 0.001|
+|Fecal<br>calprotectin<br>(μg/g),|186.4 (98.2-312.5)|62.3 (28.6-108.4)|< 0.001|
+|median (IQR)||||
+|Fecal PCT (ng/mL), median|0.18 (0.09-0.32)|0.08 (0.05-0.14)|< 0.001|
+|(IQR)||||
+
+
+
+_F. nucleatum_ : _Fusobacterium nucleatum_ ; IQR: Interquartile range; PCT: Procalcitonin. 
+
+28 / 28

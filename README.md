@@ -2,9 +2,6 @@
 
 A scientific knowledge graph system that transforms microbiome research literature into a queryable graph database enabling evidence-based discovery. The system extracts semantic relationships with complete provenance tracking, aggregates evidence across studies, and answers specific research questions about disease-microbiome associations, intervention effectiveness, and data availability.
 
-<!-- TODO: replace with a real screenshot or GIF -->
-![Demo screenshot or GIF](docs/demo.gif)
-
 **Live demo:** [https://your-app-name.streamlit.app](https://your-app-name.streamlit.app) <!-- TODO: replace with the URL Streamlit Cloud gives you -->
 
 The demo is a Streamlit app in [`demo/`](demo/streamlit_app.py) with two modes:
@@ -13,6 +10,39 @@ The demo is a Streamlit app in [`demo/`](demo/streamlit_app.py) with two modes:
 - **Live Neo4j queries**: runs the five research queries against a Neo4j database you connect.
 
 See [Deploy the demo](#deploy-the-demo).
+
+## Screenshots
+
+The screenshots come from the demo app, which uses synthetic papers.
+
+### Interactive knowledge graph with evidence
+Clicking an edge shows each supporting paper's source sentence, p-value and confidence.
+
+![Interactive knowledge graph: click an edge to read the evidence sentences behind it](docs/screenshots/05-edge-evidence.png)
+
+### Layer 2: NLP enrichment
+Article type, named entities, study design and data availability extracted from each paper.
+
+![Layer 2: NLP enrichment](docs/screenshots/02-layer2-nlp.png)
+
+### Layer 3: relationships with provenance
+Every extracted relationship keeps its source sentence, section, method and confidence. Matching edges are reified into claims, and opposite claims are flagged as conflicts.
+
+![Layer 3: relationships with provenance](docs/screenshots/03-layer3-graph.png)
+
+<details>
+<summary>More screenshots</summary>
+
+**Layer 1: collection and relevance filtering** (deduplication, MeSH and rule-based filters)
+![Layer 1](docs/screenshots/01-layer1-collection.png)
+
+**Knowledge graph overview**
+![Knowledge graph](docs/screenshots/04-knowledge-graph.png)
+
+**Queries over the graph**
+![Queries](docs/screenshots/06-queries.png)
+
+</details>
 
 ## Features
 
@@ -749,7 +779,7 @@ Cache hit rate: ~75% for common queries (24-hour TTL)
 
 ## What I'd Add Next
 
-- A web UI for exploring the graph and running the five queries without writing code
+- Align the five research queries with the graph schema the Neo4j loader writes, and deduplicate nodes on load, so the live Neo4j mode in the demo returns results on a freshly built graph
 - Full-text coverage for more papers, plus automatic periodic re-collection to keep the graph current
 
 ---

@@ -533,7 +533,7 @@ The sample papers in `demo/sample_papers.json` are synthetic. They are not real 
 
 **Deploy to Streamlit Community Cloud.** Push to GitHub. On [share.streamlit.io](https://share.streamlit.io) create a new app from this repo with main file `demo/streamlit_app.py`. Under Advanced settings, choose Python 3.11. The pipeline walkthrough works with no secrets. To enable the Neo4j mode, paste the contents of `demo/secrets.toml.example` (with real values) into Secrets. Then copy the app URL into the **Live demo** line at the top of this README.
 
-Aura Free pauses after a few days of inactivity, so resume it from the Aura console if the Neo4j mode shows a connection error.
+**Keep the demo awake.** Aura Free pauses after a few days of inactivity and Streamlit Cloud puts idle apps to sleep. The workflow `.github/workflows/keep-demo-alive.yml` runs every 8 hours: it opens the app in a headless browser (clicking "wake up" if needed) and runs `RETURN 1` on Neo4j. Add these repository secrets under Settings, Secrets and variables, Actions: `APP_URL`, `NEO4J_URI`, `NEO4J_USER`, `NEO4J_PASSWORD` (and optionally `NEO4J_DATABASE`). You can run it by hand from the Actions tab to check it. GitHub disables scheduled workflows after 60 days without repository activity, so re-enable it if that happens. If Aura is already paused, resume it from the Aura console first.
 
 ---
 

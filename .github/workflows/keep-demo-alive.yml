@@ -1,0 +1,39 @@
+name: Keep demo alive
+
+# Opens the Streamlit demo and runs a trivial query on Neo4j Aura so neither
+# goes to sleep or gets paused. Add these repository secrets first
+# (Settings -> Secrets and variables -> Actions):
+#   APP_URL, NEO4J_URI, NEO4J_USER, NEO4J_PASSWORD   (NEO4J_DATABASE optional)
+
+on:
+  schedule:
+    - cron: "17 */8 * * *"   # every 8 hours
+  workflow_dispatch:          # lets you run it manually from the Actions tab
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          pip install "neo4j>=5.20,<6" playwright
+          playwright install --with-deps chromium
+
+      - name: Ping app and database
+        env:
+          APP_URL: ${{ secrets.APP_URL }}
+          NEO4J_URI: ${{ secrets.NEO4J_URI }}
+          NEO4J_USER: ${{ secrets.NEO4J_USER }}
+          NEO4J_PASSWORD: ${{ secrets.NEO4J_PASSWORD }}
+          NEO4J_DATABASE: ${{ secrets.NEO4J_DATABASE }}
+        run: python demo/keep_alive.py

@@ -5,7 +5,7 @@ A scientific knowledge graph system that transforms microbiome research literatu
 <!-- TODO: replace with a real screenshot or GIF -->
 ![Demo screenshot or GIF](docs/demo.gif)
 
-**Live demo:** [(https://your-app-name.streamlit.app)](https://microbiome-kg.streamlit.app/)
+**Live demo:** (https://microbiome-kg.streamlit.app/)
 
 The demo is a Streamlit app in [`demo/`](demo/streamlit_app.py) with two modes:
 

@@ -2,7 +2,11 @@
 
 A scientific knowledge graph system that transforms microbiome research literature into a queryable graph database enabling evidence-based discovery. The system extracts semantic relationships with complete provenance tracking, aggregates evidence across studies, and answers specific research questions about disease-microbiome associations, intervention effectiveness, and data availability.
 
-**Live demo:** [https://your-app-name.streamlit.app](https://your-app-name.streamlit.app) <!-- TODO: replace with the URL Streamlit Cloud gives you -->
+=======
+![Demo screenshot or GIF](docs/demo.gif)
+
+**Live demo:** (https://microbiome-kg.streamlit.app/)
+>>>>>>> 00de3621ada8db3d662a95b05f7a342be0f957f6
 
 The demo is a Streamlit app in [`demo/`](demo/streamlit_app.py) with two modes:
 
